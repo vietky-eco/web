@@ -1,6 +1,6 @@
 import { loadCatalog } from "../core/catalog-loader.js";
 import { loadContent } from "../core/content-loader.js";
-import { loadTimelineEvents, renderTimeline } from "../features/timeline.js";
+import { sortEvents, renderTimeline } from "../features/timeline.js";
 
 const $ = selector => document.querySelector(selector);
 const list = $("#timeline");
@@ -8,9 +8,9 @@ const count = $("#event-count");
 const rail = $(".periods");
 const dots = $(".dots");
 const slots = 4;
-const preview = (["localhost", "127.0.0.1", "[::1]"].includes(location.hostname) &&
-  new URLSearchParams(location.search).get("preview") === "1") ||
-  /^vietky-git-feature-ie104-21-tim-[^.]+\.vercel\.app$/.test(location.hostname);
+const canPreview = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname) ||
+  /^vietky-[a-z0-9-]+\.vercel\.app$/.test(location.hostname);
+const preview = canPreview && new URLSearchParams(location.search).get("preview") === "1";
 const visible = record => preview || record.status === "published";
 let periods = [];
 let placesById = new Map();
@@ -94,6 +94,7 @@ function select(index) {
 }
 
 async function init() {
+  $("#timeline-preview-note").hidden = !preview;
   try {
     const catalog = (await loadCatalog()).filter(visible);
     placesById = new Map(catalog.filter(record => record.type === "place").map(place => [place.id, place]));
@@ -103,7 +104,13 @@ async function init() {
       count.textContent = "Chưa có thời kỳ được công bố.";
       return;
     }
-    events = (await loadTimelineEvents(catalog.filter(r => r.type === "event").map(r => r.id))).filter(visible);
+    const loadedEvents = await Promise.all(
+      catalog.filter(record => record.type === "event").map(record => loadContent(record.id))
+    );
+    // Giữ dữ liệu chưa xác định năm ngoài trục, không suy ra năm từ tiêu đề.
+    events = sortEvents(loadedEvents.filter(event =>
+      visible(event) && Number.isInteger(event.time?.sortYear)
+    ));
     if (periods.length > slots) {
       for (const period of periods) {
         const dot = document.createElement("span");

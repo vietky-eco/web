@@ -29,21 +29,6 @@
       "body": "Hoa Lư tiếp tục là kinh đô dưới triều Tiền Lê. Khi Lý Công Uẩn lên ngôi năm 1009, triều đình vẫn đặt tại đây. Đến năm 1010, Lý Thái Tổ quyết định dời đô ra Đại La, tức Thăng Long. Trong Chiếu dời đô, nhà vua nhấn mạnh vị trí trung tâm, địa thế rộng và bằng phẳng của nơi đặt kinh đô mới.\n\nTừ đó, Hoa Lư trở thành cố đô. Những dấu tích nền móng và vật liệu kiến trúc còn lại là tư liệu để tìm hiểu thời kỳ nơi này từng giữ vai trò trung tâm đất nước. Ảnh cổng Đông Môn ở đầu bài ghi lại khu di tích hiện nay; phần tư liệu khảo cổ giúp người đọc tìm hiểu sâu hơn về kinh đô thế kỷ X."
     }
   ],
-  "sourceIds": [
-    "src0001",
-    "src0043",
-    "src0037",
-    "src0036",
-    "src0004",
-    "src0042"
-  ],
-  "editorialNotes": "Rà soát 2026-11-28. Bối cảnh và sec001 đối chiếu src0001 (mốc 968), src0043 (căn cứ, phòng thủ, giao thông). Sec002 đối chiếu src0037 (báo cáo 2010 về khai quật bắt đầu 2009, móng tường hơn 30m, cọc, đất nện, vật liệu), src0036 (gạch thế kỷ X). Sec003 đối chiếu src0004 (1009, 1010) và bản Chiếu dời đô trên Cổng TTĐT Chính phủ: https://thanglong.chinhphu.vn/english/the-royal-edict-on-the-transfer-of-the-capital-of-thang-long-in-the-year-1010-110109.htm . Ảnh bìa img0001 là cổng khu di tích hiện nay, không xác định niên đại xây dựng cổng. Ảnh img0002 là ảnh hiện vật minh họa loại gạch, không khẳng định chính viên gạch trong ảnh xuất lộ ở đợt khai quật 2009. Giữ draft chờ nhóm duyệt. Không có tệp audio riêng cho bài này.\nBiên tập lại theo loại bài địa danh: phần tóm tắt dùng từ thực thể; bỏ context riêng để mẫu trang tự ẩn mục Bối cảnh lịch sử. Sec001 tập trung địa thế theo src0043. Sec002 giữ trọng tâm khảo cổ theo src0037/src0036. Sec003 chỉ nhắc ngắn mốc dời đô theo src0004 và Chiếu dời đô; ảnh hiện nay theo hồ sơ img0001/src0034. Diễn biến thống nhất nằm ở evt0001, liên kết qua related. Không đổi schema hoặc frontend.\nBổ sung sec004 theo nghiên cứu của Iannone và cộng sự (2026), ảnh Hình 9 chụp năm 2024. Phân biệt địa điểm Bà Ngô với khu trung tâm khai quật 2009. Ảnh img0007 theo CC BY-NC-ND 4.0, phạm vi sử dụng đồ án phi thương mại. Bố cục frontend giao AGY.",
-  "coverImageId": "img0001",
-  "references": [
-    {
-      "citation": "Cổng Thông tin điện tử Chính phủ (2010). The royal edict on the transfer of the capital of Thăng Long in the year 1010.",
-      "url": "https://thanglong.chinhphu.vn/english/the-royal-edict-on-the-transfer-of-the-capital-of-thang-long-in-the-year-1010-110109.htm",
-      "locator": "Lời dẫn về năm 1010 và bản dịch Chiếu dời đô, đoạn mô tả địa thế Đại La."
-    }
-  ]
+  "sourceIds": ["src0001", "src0004", "src0043", "src0036", "src0037"],
+  "editorialNotes": "Bản nháp địa danh Hoa Lư. src0037 là báo cáo kết quả khai quật bước đầu. Ảnh img0002 minh họa loại hiện vật mô tả trong bài."
 }

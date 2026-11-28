@@ -103,6 +103,7 @@
 .timeline-page-events-empty { margin-top: var(--vk-space-4); padding-block: var(--vk-space-6); border-block: 1px solid var(--vk-line); }
 .timeline-page-events-empty h3 { margin: 0; font: 600 var(--vk-type-h3)/1.2 var(--vk-serif); }
 .timeline-page-events-empty p { margin: .4rem 0 0; color: var(--vk-text-muted); }
+.timeline-page-note { color: var(--vk-text-muted); font-size: var(--vk-type-label); }
 .timeline-page [hidden] { display:none; }
 @media(max-width:660px){
   .timeline-page-hero, .timeline-page-overview, .timeline-page-events { width:92%; }
