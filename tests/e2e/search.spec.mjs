@@ -402,11 +402,17 @@ for (const width of [390, 1440]) {
     await expect(popup.locator(".sr-result")).toHaveCount(10);
     const pagination = popup.getByRole("navigation", { name: "Phân trang kết quả" });
     await expect(pagination.getByRole("button", { name: "Trang 1", exact: true })).toHaveAttribute("aria-current", "page");
-    await popup.getByRole("button", { name: "Trang sau" }).click();
-    await expect(popup.locator(".sr-result")).toHaveCount(Math.min(10, queryCount - 10));
+    const nextPage = pagination.getByRole("button", { name: "Trang sau" });
+    const previousPage = pagination.getByRole("button", { name: "Trang trước" });
+    const totalPages = Math.ceil(queryCount / 10);
+    for (let pageIndex = 1; pageIndex < totalPages; pageIndex++) {
+      await nextPage.click();
+      await expect(popup.locator(".sr-result")).toHaveCount(Math.min(10, queryCount - pageIndex * 10));
+      if (pageIndex < totalPages - 1) await expect(nextPage).toBeEnabled();
+    }
     await expect(count).toHaveText(queryCount + " kết quả");
-    await expect(popup.getByRole("button", { name: "Trang sau" })).toBeDisabled();
-    await expect(popup.getByRole("button", { name: "Trang trước" })).toBeFocused();
+    await expect(nextPage).toBeDisabled();
+    await expect(previousPage).toBeFocused();
     expect(await popup.evaluate((dialog) => dialog.scrollWidth <= dialog.clientWidth)).toBe(true);
     await expect(page).toHaveURL(previewHome);
 
