@@ -1,0 +1,25 @@
+{
+  "id": "img0016",
+  "title": "Đoan Môn tại Hoàng thành Thăng Long, Hà Nội",
+  "status": "draft",
+  "sourceIds": [
+    "src0053"
+  ],
+  "path": "assets/img/img0016.webp",
+  "alt": "Cổng Đoan Môn với năm vòm cửa đá trong khu di tích Hoàng thành Thăng Long, Hà Nội",
+  "width": 1280,
+  "height": 960,
+  "caption": "Đoan Môn trong khu di tích Hoàng thành Thăng Long, Hà Nội. Ảnh chụp hiện đại.",
+  "credit": "Phan Minh Tuấn",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "kind": "photograph",
+  "subjectIds": [
+    "evt0010"
+  ],
+  "articleIds": [
+    "art0005"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Ảnh chụp hiện đại di tích khu vực Hoàng thành Thăng Long, thu nhỏ chiều ngang 1280px và chuyển sang WebP."
+}

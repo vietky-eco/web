@@ -8,6 +8,7 @@ import { renderArticle } from "../engine/article-renderer.js";
 import { initArticleContents } from "../components/article-contents.js";
 import { initArticleGlossary } from "../components/article-glossary.js";
 import { initArticleAudio, isValidArticleAudio } from "../components/article-audio.js";
+import { initArticleStages, isValidStageExplorer } from "../components/article-stages.js";
 
 const CATEGORIES = {
   "/chuyen-su/su-kien": ["Sự kiện lịch sử", "CHUYỆN SỬ"],
@@ -101,6 +102,7 @@ async function loadArticleImages(article) {
     article?.coverImageId,
     article?.contextImageId,
     ...(article?.sections ?? []).map(section => section.imageId),
+    ...(article?.stageExplorer?.stages ?? []).map(stage => stage.imageId),
   ]);
   ids.delete(undefined);
   const images = await Promise.all([...ids].map(async id => {
@@ -124,6 +126,31 @@ function showError(error) {
   document.getElementById("detail-error").hidden = false;
   document.getElementById("detail-article").hidden = true;
   document.getElementById("detail-back").hidden = true;
+}
+
+function initImmersiveSpreads(articleElement) {
+  const doc = articleElement.ownerDocument;
+  let spreadCount = 0;
+  for (const container of articleElement.querySelectorAll("#detail-context, #detail-content > section")) {
+    const portraitFigure = container.querySelector(":scope > figure.vk-detail-inline-image--portrait");
+    const paragraphs = [...container.querySelectorAll(":scope > p")];
+    if (!portraitFigure || paragraphs.length < 2) continue;
+    const spread = doc.createElement("div");
+    spread.className = "vk-immersive-spread";
+    if (spreadCount % 2 === 1) spread.classList.add("vk-immersive-spread--reverse");
+    spreadCount++;
+
+    const proseCol = doc.createElement("div");
+    proseCol.className = "vk-immersive-spread-prose";
+    for (const p of paragraphs) proseCol.append(p);
+
+    const mediaCol = doc.createElement("div");
+    mediaCol.className = "vk-immersive-spread-media";
+    mediaCol.append(portraitFigure);
+
+    spread.append(proseCol, mediaCol);
+    container.append(spread);
+  }
 }
 
 async function initDetail() {
@@ -159,7 +186,15 @@ async function initDetail() {
       sectionImages: images,
     });
     document.body.classList.toggle("vk-detail-page--hoa-lu", entity.id === "plc0001");
-    document.body.classList.toggle("vk-detail-page--sidebar", ["plc0001", "evt0001", "evt0002", "ppl0001"].includes(entity.id));
+    document.body.classList.toggle(
+      "vk-detail-page--sidebar",
+      ["plc0001", "evt0001", "evt0002", "ppl0001", "evt0004", "evt0010"].includes(entity.id) ||
+      article?.presentation === "immersive",
+    );
+    document.body.classList.toggle(
+      "vk-detail-page--immersive",
+      article?.presentation === "immersive",
+    );
     updateCategory(path, id);
     document.title = `${entity.title} | Việt Ký`;
     document.querySelector('meta[name="description"]').content =
@@ -175,6 +210,12 @@ async function initDetail() {
     }
     if (isValidArticleAudio(article?.audio)) {
       initArticleAudio(articleElement, article.audio);
+    }
+    if (article?.presentation === "immersive") {
+      initImmersiveSpreads(articleElement);
+    }
+    if (isValidStageExplorer(article?.stageExplorer)) {
+      initArticleStages(articleElement, article.stageExplorer, images);
     }
   } catch (error) {
     showError(error);
