@@ -1,0 +1,47 @@
+{
+  "id": "art0018",
+  "entityId": "plc0006",
+  "title": "Văn Miếu",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0039",
+  "context": "Văn Miếu ở phía nam kinh thành Thăng Long được khởi dựng vào năm 1070 dưới triều vua Lý Thánh Tông, là biểu tượng sớm nhất cho truyền thống hiếu học, tôn sư trọng đạo và nền giáo dục Nho học của Đại Việt.\n\nTừ nền tảng ban đầu ấy, sáu năm sau triều Lý tiếp tục lập Quốc Tử Giám bên cạnh Văn Miếu, hình thành trung tâm đào tạo nhân tài hàng đầu của quốc gia qua nhiều triều đại Lý, Trần và Lê.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Khởi dựng năm 1070 dưới triều Lý Thánh Tông",
+      "body": "Sau khi củng cố bộ máy nhà nước và đặt quốc hiệu Đại Việt năm 1054, triều đình nhà Lý ngày càng chú trọng đào tạo lớp trí thức phục vụ việc trị quốc.\n\nNăm 1070, vua Lý Thánh Tông cho xây dựng Văn Miếu ở phía nam kinh thành Thăng Long để thờ Khổng Tử, Chu Công cùng các bậc tiên hiền, đồng thời cử hoàng thái tử tới đây học tập."
+    },
+    {
+      "id": "sec002",
+      "heading": "Từ Văn Miếu đến Quốc Tử Giám năm 1076",
+      "body": "Tiếp nối công trình của vua cha, năm 1075 vua Lý Nhân Tông mở khoa thi Minh kinh bác học đầu tiên, và đến năm 1076 cho lập Quốc Tử Giám ngay bên cạnh Văn Miếu.\n\nQuốc Tử Giám ban đầu là nơi học tập của con em hoàng tộc và quan lại, về sau mở rộng cho cả những sĩ tử ưu tú trong cả nước, gắn liền với sự phát triển của chế độ khoa cử Đại Việt."
+    },
+    {
+      "id": "sec003",
+      "heading": "Dấu ấn văn hiến qua các triều đại",
+      "body": "Trải qua các triều Lý, Trần và các thời kỳ sau, khu di tích Văn Miếu – Quốc Tử Giám tiếp tục được tu bổ, mở rộng với nhiều hạng mục như Khuê Văn Các, giếng Thiên Quang và hệ thống bia Tiến sĩ.\n\nNơi đây không chỉ là một công trình kiến trúc cổ kính mà còn là chứng tích sống động cho khát vọng trọng dụng hiền tài của dân tộc Việt Nam suốt gần một thiên niên kỷ."
+    }
+  ],
+  "sourceIds": [
+    "src0007"
+  ],
+  "references": [
+    {
+      "citation": "Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám. Nội tự Văn Miếu – Quốc Tử Giám.",
+      "url": "https://vanmieu.gov.vn/vi/inner-temple",
+      "locator": "Tư liệu về vị trí phía nam Thăng Long và việc khởi dựng Văn Miếu năm 1070 dưới triều Lý Thánh Tông."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Văn Miếu",
+      "description": "Công trình thờ Khổng Tử và các bậc tiên hiền khởi dựng năm 1070 tại Thăng Long."
+    },
+    {
+      "term": "Quốc Tử Giám",
+      "description": "Trường học cao cấp của triều đình được lập năm 1076 bên cạnh Văn Miếu."
+    }
+  ],
+  "editorialNotes": "Hồ sơ địa danh Văn Miếu, đối chiếu src0007; dùng tranh minh họa biên tập img0039 làm ảnh bìa."
+}
