@@ -1,0 +1,16 @@
+{
+  "id": "sty0001",
+  "entityId": "evt0001",
+  "articleId": "art0001",
+  "title": "Từ Hoa Lư đến Đại Cồ Việt",
+  "status": "draft",
+  "template": "event",
+  "sourceIds": ["src0001"],
+  "editorialNotes": "Bản nháp minh họa; nội dung và ảnh chờ nhóm biên tập duyệt trước khi công bố.",
+  "scenes": [
+    { "id": "scn001", "type": "hero", "heading": "Từ Hoa Lư đến Đại Cồ Việt", "narration": "Một hành trình tìm hiểu sự thống nhất đất nước và buổi đầu của một quốc gia độc lập." },
+    { "id": "scn002", "type": "narrative", "heading": "Từ căn cứ Hoa Lư", "narration": "Đinh Bộ Lĩnh xây dựng lực lượng trong bối cảnh các thế lực địa phương cát cứ.", "sectionIds": ["sec001"] },
+    { "id": "scn003", "type": "image", "heading": "Dấu tích Hoa Lư", "narration": "Cổng Đông Môn tại khu di tích Cố đô Hoa Lư ngày nay.", "imageId": "img0001" },
+    { "id": "scn004", "type": "narrative", "heading": "Một quốc gia mới", "narration": "Năm 968, Đinh Bộ Lĩnh lên ngôi, đặt quốc hiệu Đại Cồ Việt và chọn Hoa Lư làm kinh đô.", "sectionIds": ["sec002"] }
+  ]
+}

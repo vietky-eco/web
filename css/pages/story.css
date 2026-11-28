@@ -1,0 +1,15 @@
+.story-main { width: min(100% - 2 * var(--vk-gutter), 850px); margin: auto; padding-block: clamp(4rem, 8vw, 7rem); }
+.story-kicker { color: var(--vk-son); font-size: .7rem; font-weight: 700; letter-spacing: .1em; }
+.story-scene { padding-block: clamp(2.5rem, 5vw, 4.5rem); border-bottom: 1px solid var(--vk-border); }
+.story-scene h1, .story-scene h2, .story-sources h2 { margin: 0 0 1.5rem; font: 600 clamp(2.3rem, 4vw, 4rem)/1.1 var(--vk-serif); letter-spacing: -.02em; }
+.story-scene h1 { font-size: clamp(3.3rem, 6vw, 5.5rem); color: var(--vk-son); }
+.story-scene h3 { margin-top: 2rem; font: 600 1.6rem var(--vk-serif); }
+.story-scene p { font-size: 1.05rem; line-height: 1.9; }
+.story-scene .story-narration { color: var(--vk-text-muted); font-size: 1.15rem; }
+.story-image { margin: 2rem 0 0; }
+.story-image img { display: block; width: 100%; height: auto; }
+.story-image figcaption { margin-top: .75rem; color: var(--vk-text-muted); font-size: .8rem; }
+.story-sources { padding-block: 3rem; }
+.story-sources h2 { font-size: 2rem; }
+.story-sources li { margin-block: .7rem; }
+.story-back { display: inline-block; margin-top: 2rem; font-weight: 700; }
