@@ -3,7 +3,7 @@
   "type": "event",
   "title": "Kháng chiến chống Tống (981)",
   "status": "draft",
-  "summary": "Năm 981, Lê Hoàn lãnh đạo quân Đại Cồ Việt chống cuộc tiến công của nhà Tống và giành thắng lợi, bảo vệ nền độc lập.",
+  "summary": "Vừa lên ngôi hoàng đế, Lê Hoàn đã phải đối mặt với một thử thách lớn: quân Tống chuẩn bị tiến đánh Đại Cồ Việt. Trong hoàn cảnh triều đình còn nhiều biến động, vị vua mới đã làm thế nào để bảo vệ nền độc lập mà các thế hệ trước vừa gây dựng?",
   "time": {
     "sortYear": 981,
     "label": "981"
@@ -11,7 +11,7 @@
   "periodIds": [
     "per0002"
   ],
-  "articleId": null,
+  "articleId": "art0004",
   "sourceIds": [
     "src0002",
     "src0003"

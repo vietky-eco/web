@@ -364,3 +364,55 @@ test("không tràn ngang trên mobile", async ({ page }) => {
   await expect(page.locator("#detail-article")).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 });
+
+
+test("Trận Bạch Đằng (1288): chế độ immersive, lược đồ tương tác, phóng to và responsive", async ({ page }) => {
+  const errors = [];
+  page.on("pageerror", err => errors.push(err.message));
+
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/chuyen-su/su-kien/tran-bach-dang-1288");
+  await expect(page.locator("#detail-article")).toBeVisible();
+  await expect(page.locator("body")).toHaveClass(/vk-detail-page--immersive/);
+  await expect(page.locator("body")).toHaveClass(/vk-detail-page--sidebar/);
+  await expect(page.locator(".vk-detail-audio")).toBeVisible();
+  await expect(page.locator("#detail-content > section")).toHaveCount(4);
+
+  const coverImg = page.locator("#detail-cover img");
+  await expect(coverImg).toBeVisible();
+  await expect.poll(() => coverImg.evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
+
+  for (const selector of ["#detail-context img", "#sec001 img", "#sec002 img", "#sec003 img"]) {
+    const img = page.locator(selector);
+    await img.scrollIntoViewIfNeeded();
+    await expect.poll(() => img.evaluate(el => el.naturalWidth)).toBeGreaterThan(0);
+  }
+
+  const explorer = page.locator("#detail-stage-explorer");
+  await explorer.scrollIntoViewIfNeeded();
+  await expect(explorer).toBeVisible();
+  await expect(explorer.locator(".vk-stage-progress")).toHaveText("1 / 4");
+
+  await explorer.locator(".vk-stage-nav--next").click();
+  await expect(explorer.locator(".vk-stage-progress")).toHaveText("2 / 4");
+  await expect(explorer.locator(".vk-stage-step-title")).toContainText("Vân Đồn");
+
+  await explorer.locator(".vk-stage-tab").nth(3).click();
+  await expect(explorer.locator(".vk-stage-progress")).toHaveText("4 / 4");
+  await expect(explorer.locator(".vk-stage-image")).toHaveAttribute("src", "/assets/img/img0028.webp");
+  await expect.poll(() => explorer.locator(".vk-stage-image").evaluate(el => el.naturalWidth)).toBe(1440);
+
+  await explorer.locator(".vk-stage-zoom").click();
+  const dialog = explorer.locator(".vk-stage-dialog[open]");
+  await expect(dialog).toBeVisible();
+  await expect.poll(() => dialog.locator(".vk-stage-dialog-image").evaluate(el => el.naturalWidth)).toBe(1440);
+  await dialog.locator(".vk-stage-dialog-close").click();
+  await expect(explorer.locator(".vk-stage-dialog[open]")).toHaveCount(0);
+
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect(explorer).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  expect(errors).toEqual([]);
+});

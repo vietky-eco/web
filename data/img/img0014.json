@@ -1,0 +1,24 @@
+{
+  "id": "img0014",
+  "title": "Bức họa vua Lê Đại Hành",
+  "status": "draft",
+  "sourceIds": [
+    "src0051"
+  ],
+  "path": "assets/img/img0014.webp",
+  "alt": "Bức họa chân dung vua Lê Đại Hành mặc long bào và đội mũ bình thiên",
+  "width": 318,
+  "height": 480,
+  "caption": "Tranh vẽ minh họa vua Lê Đại Hành (ảnh tư liệu sưu tầm, không phải chân dung đương thời).",
+  "credit": "Không rõ",
+  "license": "Phạm vi công cộng",
+  "kind": "illustration",
+  "subjectIds": [
+    "evt0004"
+  ],
+  "articleIds": [
+    "art0004"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Tranh minh họa, giữ nguyên kích thước 318x480 và chuyển sang WebP."
+}

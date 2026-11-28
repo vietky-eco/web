@@ -63,7 +63,7 @@
     "id": "evt0004",
     "type": "event",
     "title": "Kháng chiến chống Tống (981)",
-    "summary": "Năm 981, Lê Hoàn lãnh đạo quân Đại Cồ Việt chống cuộc tiến công của nhà Tống và giành thắng lợi, bảo vệ nền độc lập.",
+    "summary": "Vừa lên ngôi hoàng đế, Lê Hoàn đã phải đối mặt với một thử thách lớn: quân Tống chuẩn bị tiến đánh Đại Cồ Việt. Trong hoàn cảnh triều đình còn nhiều biến động, vị vua mới đã làm thế nào để bảo vệ nền độc lập mà các thế hệ trước vừa gây dựng?",
     "year": 981,
     "periodId": "per0002",
     "periodIds": [
@@ -74,7 +74,7 @@
       "sortYear": 981,
       "label": "981"
     },
-    "articleId": null,
+    "articleId": "art0004",
     "placeIds": [
       "plc0003"
     ]
@@ -160,7 +160,7 @@
     "id": "evt0009",
     "type": "event",
     "title": "Trận Bạch Đằng (1288)",
-    "summary": "Năm 1288, quân Trần do Trần Hưng Đạo chỉ huy đánh bại đạo quân thủy Nguyên rút qua sông Bạch Đằng, sử dụng trận địa cọc kết hợp với thủy triều và quân mai phục.",
+    "summary": "Sau nhiều tháng tiến quân vào Đại Việt, quân Nguyên buộc phải tìm đường rút lui. Tuy nhiên, tại vùng cửa sông Bạch Đằng, quân dân nhà Trần đã chuẩn bị một trận đánh có ý nghĩa quyết định. Bằng cách tận dụng địa hình, thủy triều và sự phối hợp giữa các lực lượng, Trần Hưng Đạo đã góp phần kết thúc cuộc xâm lược Đại Việt lần thứ ba của nhà Nguyên.",
     "year": 1288,
     "periodId": "per0004",
     "periodIds": [
@@ -171,7 +171,7 @@
       "sortYear": 1288,
       "label": "1288"
     },
-    "articleId": null,
+    "articleId": "art0006",
     "placeIds": [
       "plc0003"
     ]
@@ -180,7 +180,7 @@
     "id": "evt0010",
     "type": "event",
     "title": "Dời đô ra Thăng Long (1010)",
-    "summary": "Năm 1010, vua Lý Thái Tổ dời đô từ Hoa Lư ra Thăng Long, mở đầu thời kỳ kinh đô đặt tại đây dưới triều Lý.",
+    "summary": "Trong hơn bốn mươi năm, Hoa Lư là nơi các triều đại đầu tiên xây dựng và bảo vệ nhà nước Đại Cồ Việt. Thế nhưng, chỉ một năm sau khi lên ngôi, Lý Thái Tổ quyết định rời kinh đô cũ để đến thành Đại La. Vì sao nhà vua lựa chọn vùng đất này làm nơi xây dựng cơ nghiệp lâu dài?",
     "year": 1010,
     "periodId": "per0003",
     "periodIds": [
@@ -191,7 +191,7 @@
       "sortYear": 1010,
       "label": "1010"
     },
-    "articleId": null,
+    "articleId": "art0005",
     "placeIds": [
       "plc0001",
       "plc0002"
