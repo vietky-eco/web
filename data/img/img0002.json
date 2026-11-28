@@ -2,16 +2,22 @@
   "id": "img0002",
   "title": "Gạch in chữ “Đại Việt quốc quân thành chuyên”",
   "status": "draft",
-  "sourceIds": ["src0035", "src0036"],
+  "sourceIds": [
+    "src0035",
+    "src0036"
+  ],
   "path": "assets/img/img0002.webp",
   "alt": "Gạch đất nung với hàng chữ Hán in trên bề mặt",
   "width": 900,
   "height": 1200,
-  "caption": "Gạch in chữ “Đại Việt quốc quân thành chuyên”, thời Đinh – Tiền Lê. Ảnh thu nhỏ, chuyển WebP.",
+  "caption": "Gạch in chữ “Đại Việt quốc quân thành chuyên”, loại vật liệu kiến trúc thời Đinh – Tiền Lê.",
   "credit": "Nguyễn Thanh Quang",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
   "kind": "photograph",
-  "subjectIds": ["plc0001"],
-  "reviewStatus": "pending"
+  "subjectIds": [
+    "plc0001"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Ảnh được thu nhỏ và chuyển sang WebP từ ảnh gốc của Nguyễn Thanh Quang, theo CC BY-SA 3.0. Ảnh minh họa loại hiện vật; chưa xác định đây là hiện vật của đợt khai quật 2009."
 }

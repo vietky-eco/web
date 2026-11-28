@@ -3,20 +3,47 @@
   "entityId": "plc0001",
   "title": "Hoa Lư",
   "status": "draft",
-  "context": "Nhắc đến Hoa Lư, người ta thường nhớ đến các đền thờ và những dãy núi bao quanh khu di tích. Để hình dung kinh đô thời Đinh và Tiền Lê, có thể bắt đầu từ câu chuyện chọn đất dựng đô rồi nhìn vào những dấu tích tìm thấy dưới lòng đất.",
   "sections": [
     {
       "id": "sec001",
-      "heading": "Từ căn cứ đến kinh đô",
-      "body": "Năm 968, sau khi lên ngôi, Đinh Bộ Lĩnh đặt kinh đô tại Hoa Lư. Đây là nơi ông từng xây dựng lực lượng. Theo Phạm Như Thơm, chỗ dựa sẵn có ở địa phương và địa thế có núi, sông bao quanh giúp giải thích lựa chọn ấy.\n\nHoa Lư tiếp tục là kinh đô dưới thời Tiền Lê. Năm 1010, Lý Thái Tổ quyết định dời đô ra Thăng Long. Tuy triều đình đã chuyển đi, dấu tích của các công trình thời trước vẫn còn trong lòng đất Hoa Lư."
+      "heading": "Không gian kinh đô Hoa Lư",
+      "body": "Hoa Lư nằm trong vùng có những thung lũng được núi và sông bao quanh. Địa thế ấy tạo điều kiện tổ chức phòng thủ, đồng thời vẫn có đường giao thông thủy bộ nối với các vùng khác. Trước khi đặt kinh đô tại đây, Đinh Bộ Lĩnh đã dựa vào vùng đất này để xây dựng lực lượng.\n\nKhi trở thành kinh đô, Hoa Lư cần đáp ứng cả việc phòng giữ và điều hành đất nước. Núi, sông và các đường giao thông là những yếu tố để hiểu cách triều đình sử dụng không gian này. Những công trình từng được xây dựng ở đây ngày nay còn được tìm hiểu qua dấu tích trong lòng đất."
     },
     {
       "id": "sec002",
       "heading": "Dấu tích xây dựng kinh đô",
-      "body": "Trong đợt khai quật bắt đầu năm 2009 ở khu trung tâm Hoa Lư, các nhà khảo cổ ghi nhận dấu tích móng tường, nền đất nện và nhiều mảnh vật liệu kiến trúc. Những phát hiện này cho thấy người xưa đã gia cố nền và dùng nhiều loại gạch, ngói cho các công trình tại đây.\n\nMột hiện vật tiêu biểu là gạch đất nung in chữ “Đại Việt quốc quân thành chuyên”. Bảo tàng Lịch sử quốc gia giới thiệu đây là loại gạch dùng để xây thành thời Đinh và Tiền Lê. Hàng chữ trên bề mặt giúp nhận diện loại gạch này trong số các vật liệu tìm được ở Hoa Lư.",
-      "imageId": "img0002"
+      "body": "Từ tháng 11 năm 2009, Bảo tàng Lịch sử Việt Nam phối hợp với cơ quan văn hóa Ninh Bình khai quật khu trung tâm di tích Hoa Lư. Báo cáo đầu năm 2010 ghi nhận một đoạn móng tường dài hơn 30 mét, cùng hệ thống cọc và các lớp đất nện gia cố nền kiến trúc thời Đinh – Tiền Lê. Những phát hiện ấy cho thấy việc xây dựng kinh đô bao gồm cả xử lý nền đất và dựng các công trình bên trên.\n\nCác hố đào còn tìm thấy ngói, gạch lát trang trí hoa sen và chim phượng, đồ gốm cùng cấu kiện gỗ. Từ những bộ phận còn lại, các nhà nghiên cứu có thêm tư liệu để tìm hiểu kiến trúc và sinh hoạt tại kinh đô xưa.\n\nTrong số vật liệu kiến trúc có gạch in chữ “Đại Việt quốc quân thành chuyên”. Bảo tàng Lịch sử quốc gia giới thiệu đây là loại gạch đất nung thế kỷ X ở Hoa Lư, gắn với việc sản xuất vật liệu xây thành dưới thời Đinh và Tiền Lê.\n\nỞ viên gạch trong ảnh, hàng chữ Hán in trên bề mặt là chi tiết đáng chú ý. Đặt bên cạnh các dấu tích nền và móng tường, loại vật liệu này giúp hình dung rõ hơn công cuộc xây dựng kinh đô.",
+      "imageId": "img0002",
+      "imageAfterParagraph": 3
+    },
+    {
+      "id": "sec004",
+      "heading": "Khảo cổ ở vùng ven kinh đô",
+      "body": "Các nghiên cứu còn mở rộng ra vùng ven kinh đô. Trong mùa nghiên cứu năm 2024, nhóm khảo cổ tiến hành khai quật thử tại khu ruộng gần chùa Bà Ngô, cách vùng thành bao quanh trung tâm Hoa Lư khoảng 1,5 kilômét về phía bắc.\n\nẢnh ghi lại ô khai quật 201a-1 khi được thiết lập tại khu vực này. Đây là một điểm nghiên cứu khác với khu trung tâm được khai quật từ năm 2009 đã nhắc ở trên.",
+      "imageId": "img0007",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec003",
+      "heading": "Khi kinh đô chuyển ra Thăng Long",
+      "body": "Hoa Lư tiếp tục là kinh đô dưới triều Tiền Lê. Khi Lý Công Uẩn lên ngôi năm 1009, triều đình vẫn đặt tại đây. Đến năm 1010, Lý Thái Tổ quyết định dời đô ra Đại La, tức Thăng Long. Trong Chiếu dời đô, nhà vua nhấn mạnh vị trí trung tâm, địa thế rộng và bằng phẳng của nơi đặt kinh đô mới.\n\nTừ đó, Hoa Lư trở thành cố đô. Những dấu tích nền móng và vật liệu kiến trúc còn lại là tư liệu để tìm hiểu thời kỳ nơi này từng giữ vai trò trung tâm đất nước. Ảnh cổng Đông Môn ở đầu bài ghi lại khu di tích hiện nay; phần tư liệu khảo cổ giúp người đọc tìm hiểu sâu hơn về kinh đô thế kỷ X."
     }
   ],
-  "sourceIds": ["src0001", "src0004", "src0033", "src0036", "src0037"],
-  "editorialNotes": "Bản nháp địa danh Hoa Lư. src0037 là báo cáo kết quả khai quật bước đầu. Ảnh img0002 minh họa loại hiện vật mô tả trong bài."
+  "sourceIds": [
+    "src0001",
+    "src0043",
+    "src0037",
+    "src0036",
+    "src0004",
+    "src0042"
+  ],
+  "editorialNotes": "Rà soát 2026-11-28. Bối cảnh và sec001 đối chiếu src0001 (mốc 968), src0043 (căn cứ, phòng thủ, giao thông). Sec002 đối chiếu src0037 (báo cáo 2010 về khai quật bắt đầu 2009, móng tường hơn 30m, cọc, đất nện, vật liệu), src0036 (gạch thế kỷ X). Sec003 đối chiếu src0004 (1009, 1010) và bản Chiếu dời đô trên Cổng TTĐT Chính phủ: https://thanglong.chinhphu.vn/english/the-royal-edict-on-the-transfer-of-the-capital-of-thang-long-in-the-year-1010-110109.htm . Ảnh bìa img0001 là cổng khu di tích hiện nay, không xác định niên đại xây dựng cổng. Ảnh img0002 là ảnh hiện vật minh họa loại gạch, không khẳng định chính viên gạch trong ảnh xuất lộ ở đợt khai quật 2009. Giữ draft chờ nhóm duyệt. Không có tệp audio riêng cho bài này.\nBiên tập lại theo loại bài địa danh: phần tóm tắt dùng từ thực thể; bỏ context riêng để mẫu trang tự ẩn mục Bối cảnh lịch sử. Sec001 tập trung địa thế theo src0043. Sec002 giữ trọng tâm khảo cổ theo src0037/src0036. Sec003 chỉ nhắc ngắn mốc dời đô theo src0004 và Chiếu dời đô; ảnh hiện nay theo hồ sơ img0001/src0034. Diễn biến thống nhất nằm ở evt0001, liên kết qua related. Không đổi schema hoặc frontend.\nBổ sung sec004 theo nghiên cứu của Iannone và cộng sự (2026), ảnh Hình 9 chụp năm 2024. Phân biệt địa điểm Bà Ngô với khu trung tâm khai quật 2009. Ảnh img0007 theo CC BY-NC-ND 4.0, phạm vi sử dụng đồ án phi thương mại. Bố cục frontend giao AGY.",
+  "coverImageId": "img0001",
+  "references": [
+    {
+      "citation": "Cổng Thông tin điện tử Chính phủ (2010). The royal edict on the transfer of the capital of Thăng Long in the year 1010.",
+      "url": "https://thanglong.chinhphu.vn/english/the-royal-edict-on-the-transfer-of-the-capital-of-thang-long-in-the-year-1010-110109.htm",
+      "locator": "Lời dẫn về năm 1010 và bản dịch Chiếu dời đô, đoạn mô tả địa thế Đại La."
+    }
+  ]
 }
