@@ -159,7 +159,7 @@ async function initDetail() {
       sectionImages: images,
     });
     document.body.classList.toggle("vk-detail-page--hoa-lu", entity.id === "plc0001");
-    document.body.classList.toggle("vk-detail-page--sidebar", ["plc0001", "evt0001"].includes(entity.id));
+    document.body.classList.toggle("vk-detail-page--sidebar", ["plc0001", "evt0001", "evt0002", "ppl0001"].includes(entity.id));
     updateCategory(path, id);
     document.title = `${entity.title} | Việt Ký`;
     document.querySelector('meta[name="description"]').content =
