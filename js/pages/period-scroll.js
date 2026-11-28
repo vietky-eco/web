@@ -103,7 +103,7 @@ async function init() {
       count.textContent = "Chưa có thời kỳ được công bố.";
       return;
     }
-    events = (await loadTimelineEvents(catalog.filter(r => r.type === "event").map(r => r.id))).filter(visible);
+    events = (await loadTimelineEvents(catalog.filter(r => r.type === "event" && Number.isInteger(r.year)).map(r => r.id))).filter(visible);
     if (periods.length > slots) {
       for (const period of periods) {
         const dot = document.createElement("span");

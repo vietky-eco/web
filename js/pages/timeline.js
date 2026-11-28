@@ -24,7 +24,7 @@ export async function initTimeline() {
   try {
     const catalog = await loadCatalog();
     const selected = catalog.filter(record =>
-      record.type === "event" && (preview || record.status === "published")
+      record.type === "event" && Number.isInteger(record.year) && (preview || record.status === "published")
     );
     const events = await loadTimelineEvents(selected.map(record => record.id));
     // Entity là nguồn quyết định; Catalog cũ không được làm lộ Event đã chuyển về draft.
