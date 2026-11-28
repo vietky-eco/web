@@ -33,6 +33,7 @@
   <link rel="stylesheet" href="/css/components/footer.css" />
   <link rel="stylesheet" href="/css/components/scroll-progress.css" />
   <link rel="stylesheet" href="/css/components/back-to-top.css" />
+  <link rel="stylesheet" href="/css/pages/home.css" />
 </head>
 
 <body id="top">
@@ -40,10 +41,53 @@
   <!-- Header -->
   <div id="site-header"></div>
 
-  <!-- Main -->
-  <!-- Tạm tăng chiều cao để kiểm tra navbar sticky; bỏ min-height khi có nội dung thật. -->
-  <main id="main-content" style="min-height: 200vh;">
-    <p>TestTest</p>
+  <main id="main-content">
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="home-hero-inner">
+        <div class="home-hero-copy">
+          <p class="home-hero-label"><span></span> MỘT HÀNH TRÌNH VỀ VỚI CHUYỆN VIỆT</p>
+          <h1 id="home-title">Tìm một mốc.<br /><em>Mở cả câu chuyện.</em></h1>
+          <p class="home-lead">Một điểm bắt đầu dễ hiểu để đi từ ý chính, qua bối cảnh, đến tư liệu của lịch sử và văn hóa Việt Nam.</p>
+          <form class="home-search" id="home-search" role="search" aria-label="Tìm kiếm Việt Ký">
+            <label class="home-visually-hidden" for="home-query">Tìm sự kiện, nhân vật, địa danh</label>
+            <span class="home-search-icon" aria-hidden="true"></span>
+            <input id="home-query" type="search" name="q" maxlength="100" placeholder="Tìm sự kiện, nhân vật, địa danh..." />
+            <button type="submit">Tìm kiếm <span aria-hidden="true">→</span></button>
+          </form>
+          <div class="home-suggest-row"><p class="home-suggest-label">GỢI Ý</p>
+            <div class="home-suggestions" aria-label="Từ khóa gợi ý">
+              <button type="button" data-home-query="Dời đô Thăng Long">Dời đô Thăng Long</button>
+              <button type="button" data-home-query="Bạch Đằng">Bạch Đằng</button>
+              <button type="button" data-home-query="Lý Thái Tổ">Lý Thái Tổ</button>
+            </div>
+          </div>
+        </div>
+        <figure class="home-hero-figure">
+          <div class="home-photo-frame"><img src="/assets/img/img0001.webp" alt="Cổng Đông Môn tại khu di tích Cố đô Hoa Lư, Ninh Bình" /></div>
+          <figcaption><span>HOA LƯ, NINH BÌNH<br /><strong>Một dấu xưa còn lại</strong></span><a href="https://commons.wikimedia.org/wiki/File:Ninh_Binh_-_NinhBinh1659.jpg">Ảnh: lumoplank · CC0</a></figcaption>
+        </figure>
+      </div>
+      <div class="home-hero-bottom"><span>DẤU VIỆT · HỒN VIỆT · CHUYỆN VIỆT</span><a class="home-down" href="#home-stories">Cuộn để khám phá <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <section class="home-section home-stories" id="home-stories" aria-labelledby="stories-title">
+      <div class="home-section-heading"><div><h2 id="stories-title">Một câu chuyện,<br />nhiều lớp để hiểu.</h2></div><p>Đọc nhanh ý chính. Nhìn lại điều xảy ra trước và sau. Mở nguồn tư liệu để tự đối chiếu.</p></div>
+      <div id="home-featured" class="home-featured" aria-live="polite"><p>Đang tải các câu chuyện…</p></div>
+      <noscript><p>Hãy bật JavaScript để xem các câu chuyện từ kho dữ liệu.</p></noscript>
+    </section>
+
+    <section class="home-timeline" aria-labelledby="timeline-title">
+      <div class="home-section"><p class="home-kicker">MỘT DẢI THỜI GIAN ĐỂ BẮT ĐẦU</p><div class="home-timeline-heading"><h2 id="timeline-title">Dòng thời gian</h2><p>Nhìn lại những mốc lịch sử và khám phá câu chuyện phía sau mỗi niên đại.</p></div>
+        <div id="home-timeline-items" class="home-timeline-items" aria-live="polite"><p>Đang tải các mốc lịch sử…</p></div>
+        <a class="home-button home-button-light" href="/chuyen-su/dong-thoi-gian">Xem dòng thời gian <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="home-section home-paths" aria-labelledby="paths-title">
+      <h2 id="paths-title">Bạn muốn bắt đầu ở đâu?</h2>
+      <a class="home-path" href="/chuyen-su/dong-thoi-gian"><span><small>THEO THỜI GIAN</small><strong>Đi qua từng dấu mốc.</strong><span>Theo dòng thời gian để nhìn những câu chuyện trong bối cảnh.</span></span><span class="home-path-arrow" aria-hidden="true">→</span></a>
+      <a class="home-path" href="/chuyen-su/su-kien"><span><small>THEO SỰ KIỆN</small><strong>Mở đầu bằng một câu chuyện.</strong><span>Khám phá những sự kiện đã góp phần định hình lịch sử Việt Nam.</span></span><span class="home-path-arrow" aria-hidden="true">→</span></a>
+    </section>
   </main>
 
   <div class="back-to-top-anchor"></div>
