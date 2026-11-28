@@ -145,7 +145,7 @@ test("trình phát Nghe câu chuyện hỗ trợ phát, tạm dừng, tua, tốc
   await expect(player.getByRole("button", { name: "Phát câu chuyện" })).toBeVisible();
   expect(await audio.evaluate(el => el.paused)).toBe(true);
 
-  await page.goto(secondPath);
+  await page.goto(personPath);
   await expect(page.locator("#detail-article")).toBeVisible();
   await expect(page.locator(".vk-detail-audio")).toHaveCount(0);
 });
