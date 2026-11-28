@@ -1,0 +1,67 @@
+{
+  "id": "art0014",
+  "entityId": "ppl0030",
+  "title": "Hồ Quý Ly",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0037",
+  "context": "Hồ Quý Ly là nhân vật lịch sử giữ vai trò đặc biệt trong giai đoạn khủng hoảng cuối triều Trần và bước chuyển sang vương triều Hồ cuối thế kỷ XIV – đầu thế kỷ XV.\n\nTừ vị trí đại thần nắm quyền phụ chính cuối thời Trần, ông tiến hành hàng loạt cải cách sâu rộng về kinh tế, tài chính, hành chính và giáo dục trước khi lên ngôi năm 1400, lập nhà Hồ, đặt quốc hiệu Đại Ngu và xây dựng kinh thành Tây Đô.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Bối cảnh cuối thời Trần và những cải cách lớn",
+      "body": "Nửa sau thế kỷ XIV, triều Trần lâm vào tình trạng suy thoái: điền trang thái ấp mở rộng khiến nông dân mất ruộng, triều chính suy yếu và biên cương phía Nam nhiều lần bị Champa tiến công.\n\nTrong hoàn cảnh đó, Hồ Quý Ly từng bước thăng tiến trong triều đình Trần và chủ trương thực hiện nhiều cải cách mạnh tay nhằm tập trung quyền lực và giải quyết khủng hoảng xã hội.\n\nNăm 1396, ông cho phát hành tiền giấy Thông bảo hội sao thay cho tiền đồng; năm 1397, ban hành phép hạn điền nhằm giới hạn diện tích sở hữu ruộng đất tư của quý tộc và quan lại, đồng thời mở rộng việc sử dụng chữ Nôm và chấn chỉnh thi cử."
+    },
+    {
+      "id": "sec002",
+      "heading": "Xây dựng thành Tây Đô và lập nhà Hồ năm 1400",
+      "body": "Năm 1397, Hồ Quý Ly cho xây dựng kinh thành mới tại vùng Vĩnh Lộc (Thanh Hóa ngày nay), gọi là thành Tây Đô (thành nhà Hồ), với kiến trúc ghép đá khối quy mô lớn.\n\nĐến năm 1400, Hồ Quý Ly phế truất vị vua nhỏ tuổi cuối cùng của nhà Trần là Trần Thiếu Đế, chính thức lên ngôi hoàng đế, lập nên triều đại nhà Hồ và đặt quốc hiệu là Đại Ngu.\n\nKhông lâu sau đó, ông noi theo tiền lệ thời Trần nhường ngôi cho con là Hồ Hán Thương để giữ vị trí Thái thượng hoàng tiếp tục điều hành công việc triều chính."
+    },
+    {
+      "id": "sec003",
+      "heading": "Ghi nhận và đánh giá trong lịch sử",
+      "body": "Các chính sách cải cách của Hồ Quý Ly mang nhiều ý tưởng táo bạo về quản lý tiền tệ, hạn chế tập trung ruộng đất, chú trọng thực học và chữ Nôm, dù vấp phải không ít phản ứng từ tầng lớp quý tộc cũ và thiếu sự đồng thuận rộng rãi trong dân chúng.\n\nNăm 1406–1407, trước cuộc xâm lược của nhà Minh, vương triều Hồ không giữ được sự đoàn kết nội tại nên nhanh chóng thất bại.\n\nDù thời gian tồn tại của nhà Hồ ngắn ngủi, Hồ Quý Ly vẫn được sử học ghi nhận như một nhà cải cách lớn của giai đoạn chuyển tiếp cuối thế kỷ XIV sang đầu thế kỷ XV, cùng di sản kiến trúc đá độc đáo tại Thành nhà Hồ (Tây Đô)."
+    }
+  ],
+  "sourceIds": [
+    "src0016",
+    "src0017",
+    "src0032"
+  ],
+  "references": [
+    {
+      "citation": "Lê Khiêm (tổng hợp, 2013). Những cải cách của Hồ Quý Ly cuối thế kỷ XIV - đầu thế kỷ XV. Bảo tàng Lịch sử quốc gia.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiv-djau-the-ky-xv.html",
+      "locator": "Tổng quan cải cách kinh tế, hạn điền, tiền giấy và việc lập nhà Hồ năm 1400."
+    },
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Trang trưng bày Triều Hồ (1400–1407).",
+      "url": "https://baotanglichsu.vn/vi/Articles/4082/trieu-ho-1400-1407",
+      "locator": "Tư liệu về việc Hồ Quý Ly lên ngôi năm 1400, quốc hiệu Đại Ngu và thành Tây Đô xây năm 1397."
+    },
+    {
+      "citation": "UNESCO World Heritage Centre. Citadel of the Ho Dynasty.",
+      "url": "https://whc.unesco.org/en/list/1358/",
+      "locator": "Hồ sơ di sản thế giới về Thành nhà Hồ (Tây Đô)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Thông bảo hội sao",
+      "description": "Loại tiền giấy đầu tiên ở Việt Nam được phát hành năm 1396 dưới sự chủ trương của Hồ Quý Ly."
+    },
+    {
+      "term": "phép hạn điền",
+      "description": "Chính sách ban hành năm 1397 nhằm giới hạn lượng ruộng tư mà quý tộc, quan lại được phép sở hữu."
+    },
+    {
+      "term": "Thành Tây Đô",
+      "description": "Kinh thành bằng đá khối xây dựng năm 1397 tại Thanh Hóa, còn gọi là Thành nhà Hồ."
+    },
+    {
+      "term": "Đại Ngu",
+      "description": "Quốc hiệu do Hồ Quý Ly đặt khi lập nên nhà Hồ năm 1400."
+    }
+  ],
+  "editorialNotes": "Hồ sơ nhân vật Hồ Quý Ly, đối chiếu src0016, src0017, src0032 và trang trưng bày Triều Hồ của Bảo tàng Lịch sử quốc gia. Dùng tranh minh họa nhân vật img0037 làm ảnh bìa."
+}

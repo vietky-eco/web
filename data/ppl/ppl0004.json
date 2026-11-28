@@ -5,10 +5,31 @@
   "periodIds": [
     "per0003"
   ],
-  "articleId": null,
+  "articleId": "art0009",
+  "avatarImageId": "img0034",
+  "coverImageId": "img0034",
   "status": "draft",
   "sourceIds": [
-    "src0009"
+    "src0009",
+    "src0022"
+  ],
+  "related": [
+    {
+      "targetId": "evt0016",
+      "label": "Tiến công Ung – Khâm – Liêm (1075–1076)"
+    },
+    {
+      "targetId": "evt0017",
+      "label": "Phòng tuyến Như Nguyệt (1077)"
+    },
+    {
+      "targetId": "plc0008",
+      "label": "Sông Như Nguyệt"
+    },
+    {
+      "targetId": "plc0002",
+      "label": "Thăng Long"
+    }
   ],
   "editorialNotes": "Đối chiếu ngày 2026-11-06: BTLSQG đăng lại baodatviet.vn, Sức mạnh thủy quân qua các vương triều Đại Việt (kỳ 2); đoạn Về tài thủy chiến, năm 1077: https://baotanglichsu.vn/vi/Articles/3096/8882/suc-manh-thuy-quan-qua-cac-vuong-trieu-djai-viet-ky-2.html\nBản nháp chờ nhóm review nội dung; sourceIds đã gắn với bản ghi nguồn. Việc truy xuất được nguồn không phải phê duyệt công bố.\nKhông tự thêm ngày sinh, ngày mất hoặc quan hệ gia đình ngoài nội dung đã đối chiếu.\nRà soát nguồn ngày 2026-11-06: src0009, đoạn phòng tuyến Như Nguyệt năm 1077 và vai trò Lý Thường Kiệt.",
   "title": "Lý Thường Kiệt",
