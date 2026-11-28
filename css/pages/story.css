@@ -13,3 +13,9 @@
 .story-sources h2 { font-size: 2rem; }
 .story-sources li { margin-block: .7rem; }
 .story-back { display: inline-block; margin-top: 2rem; font-weight: 700; }
+
+.story-quote { margin: 1.5rem 0 0; padding: 1.5rem 0; border-block: 1px solid var(--vk-border); }
+.story-quote p { font: 500 clamp(1.6rem, 3vw, 2.4rem)/1.35 var(--vk-serif); }
+.story-quote cite { color: var(--vk-text-muted); font-size: .85rem; }
+.story-scene--transition { color: var(--vk-son); text-align: center; }
+@media (prefers-reduced-motion: reduce) { .story-main { scroll-behavior: auto; } }

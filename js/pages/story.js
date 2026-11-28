@@ -13,7 +13,7 @@ async function initStory() {
       status.textContent = "Câu chuyện đang được biên tập. Mời bạn quay lại sau.";
       return;
     }
-    await renderStory(container, story);
+    await renderStory(container, story, { preview });
     document.title = `${story.title} | Việt Ký`;
     status.hidden = true;
   } catch {
