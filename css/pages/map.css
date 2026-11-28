@@ -13,7 +13,9 @@
 .map-surface { padding: clamp(1rem, 3vw, 2rem); background: var(--vk-paper-aged); }
 .map-surface h3 { margin: 0; font: 600 1.4rem var(--vk-serif); }
 .map-surface svg { display: block; width: 100%; min-height: 12rem; overflow: visible; }
-.map-surface svg g { cursor: pointer; }
+.map-surface svg g[role="button"] { cursor: pointer; }
+.map-grid rect { fill: none; stroke: var(--vk-earth); stroke-width: 1; }
+.map-grid text { font-size: 11px !important; fill: var(--vk-ink-soft) !important; }
 .map-surface svg circle { fill: var(--vk-son); stroke: var(--vk-paper); stroke-width: 4; }
 .map-surface svg g[aria-pressed="true"] circle { fill: var(--vk-gold-deep); stroke: var(--vk-son-deep); }
 .map-surface svg text { fill: var(--vk-ink); font: 600 14px var(--vk-sans); }
