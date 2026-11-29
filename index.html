@@ -4,19 +4,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Việt Ký - Khám phá lịch sử và văn hóa Việt Nam" />
+  <meta name="description" content="Việt Ký — Không gian bảo tàng số và biên niên sử văn hóa Đại Việt qua bốn triều đại Đinh, Tiền Lê, Lý và Trần (968–1400)." />
   <meta name="theme-color" content="#E1CFB8" />
   <title>Việt Ký</title>
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Việt Ký" />
-  <meta property="og:description" content="Việt Ký - Khám phá lịch sử và văn hóa Việt Nam" />
+  <meta property="og:title" content="Việt Ký — Dấu Việt, Hồn Việt, Chuyện Việt" />
+  <meta property="og:description" content="Không gian lưu giữ và khám phá lịch sử – văn hóa Đại Việt từ năm 968 đến 1400 qua sử liệu, bảo vật và chân dung tiền nhân." />
   <meta property="og:url" content="https://vietky.tdmdev.top/" />
   <meta property="og:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
   <meta property="og:locale" content="vi_VN" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Việt Ký" />
-  <meta name="twitter:description" content="Việt Ký - Khám phá lịch sử và văn hóa Việt Nam" />
+  <meta name="twitter:title" content="Việt Ký — Dấu Việt, Hồn Việt, Chuyện Việt" />
+  <meta name="twitter:description" content="Không gian lưu giữ và khám phá lịch sử – văn hóa Đại Việt từ năm 968 đến 1400." />
   <meta name="twitter:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
 
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
@@ -36,69 +36,347 @@
   <link rel="stylesheet" href="/css/pages/home.css" />
 </head>
 
-<body id="top">
+<body id="top" class="vk-home-body">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
-  <!-- Header -->
   <div id="site-header"></div>
 
-  <main id="main-content">
-    <section class="home-hero" aria-labelledby="home-title">
-      <div class="home-hero-inner">
-        <div class="home-hero-copy">
-          <p class="home-hero-label"><span></span> MỘT HÀNH TRÌNH VỀ VỚI CHUYỆN VIỆT</p>
-          <h1 id="home-title">Tìm một mốc.<br /><em>Mở cả câu chuyện.</em></h1>
-          <p class="home-lead">Một điểm bắt đầu dễ hiểu để đi từ ý chính, qua bối cảnh, đến tư liệu của lịch sử và văn hóa Việt Nam.</p>
-          <form class="home-search" id="home-search" role="search" aria-label="Tìm kiếm Việt Ký">
-            <label class="home-visually-hidden" for="home-query">Tìm sự kiện, nhân vật, địa danh</label>
-            <span class="home-search-icon" aria-hidden="true"></span>
-            <input id="home-query" type="search" name="q" maxlength="100" placeholder="Tìm sự kiện, nhân vật, địa danh..." />
-            <button type="submit">Tìm kiếm <span aria-hidden="true">→</span></button>
-          </form>
-          <div class="home-suggest-row"><p class="home-suggest-label">GỢI Ý</p>
-            <div class="home-suggestions" aria-label="Từ khóa gợi ý">
-              <button type="button" data-home-query="Dời đô Thăng Long">Dời đô Thăng Long</button>
-              <button type="button" data-home-query="Bạch Đằng">Bạch Đằng</button>
-              <button type="button" data-home-query="Lý Thái Tổ">Lý Thái Tổ</button>
+  <main id="main-content" class="vk-home-main">
+    <!-- ACT I: FRONTISPIECE HERO -->
+    <section class="vk-hero" aria-labelledby="home-hero-title">
+      <div class="vk-home-wrap vk-hero-inner">
+        <div class="vk-hero-copy">
+          <p class="vk-hero-kicker">
+            <span class="vk-hero-rule" aria-hidden="true"></span>
+            VIỆT KÝ · TƯ LIỆU LỊCH SỬ &amp; VĂN HÓA ĐẠI VIỆT (968–1400)
+          </p>
+
+          <h1 id="home-hero-title" class="vk-hero-title">
+            Khám phá lịch sử &amp;<br />
+            <em>văn hóa Đại Việt</em>
+          </h1>
+
+          <p class="vk-hero-lead">
+            Từ Hoa Lư đến Thăng Long, lần theo những câu chuyện của bốn triều Đinh, Tiền Lê, Lý và Trần qua các mốc lịch sử, nhân vật và hiện vật còn lưu giữ.
+          </p>
+
+          <div class="vk-hero-actions">
+            <a class="vk-btn-primary" href="/kham-pha">
+              <span>Khám phá chuyên mục</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a class="vk-btn-ghost" href="/chuyen-su/dong-thoi-gian">
+              Mở Dòng thời gian 968–1400
+            </a>
+          </div>
+        </div>
+
+        <div class="vk-hero-visual">
+          <div class="vk-compass" id="home-compass" data-active="chuyen-su" style="--compass-angle: 0deg;">
+            <div class="vk-compass-bezel">
+              <svg class="vk-compass-ring" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="vk-gold-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#D2AD52" stop-opacity="0.72" />
+                    <stop offset="50%" stop-color="#B58A3C" stop-opacity="0.45" />
+                    <stop offset="100%" stop-color="#D2AD52" stop-opacity="0.78" />
+                  </linearGradient>
+                </defs>
+                <!-- Vành ngoài đồng cổ & chia độ -->
+                <circle cx="200" cy="200" r="190" stroke="url(#vk-gold-rim)" stroke-width="1" />
+                <circle cx="200" cy="200" r="176" stroke="#B58A3C" stroke-opacity="0.45" stroke-width="0.9" stroke-dasharray="3 4" />
+                <circle cx="200" cy="200" r="168" stroke="#8B1E1E" stroke-opacity="0.22" stroke-width="0.75" />
+                <circle cx="200" cy="200" r="144" stroke="#B58A3C" stroke-opacity="0.55" stroke-width="1.1" />
+                <!-- 8 tia phương hướng Đông Sơn / La bàn -->
+                <g stroke="#B58A3C" stroke-opacity="0.42" stroke-width="0.9">
+                  <path d="M200 10v24M200 366v24M10 200h24M366 200h24" />
+                  <path d="M66 66l17 17M317 317l17 17M334 66l-17 17M83 317l-17 17" />
+                </g>
+                <!-- Khía chia nhỏ trên vành đồng -->
+                <g stroke="#8B1E1E" stroke-opacity="0.26" stroke-width="0.8">
+                  <path d="M151 17l4 11M249 17l-4 11M151 383l4-11M249 383l-4-11" />
+                  <path d="M17 151l11 4M17 249l11-4M383 151l-11 4M383 249l-11-4" />
+                  <path d="M105 35l7 10M295 35l-7 10M105 365l7-10M295 365l-7-10" />
+                  <path d="M35 105l10 7M35 295l10-7M365 105l-10 7M365 295l-10-7" />
+                </g>
+              </svg>
+
+              <!-- Cửa sổ ảnh thủy mặc trung tâm -->
+              <div class="vk-compass-aperture">
+                <img
+                  id="home-compass-img"
+                  src="/assets/images/home/compass-landscape.webp"
+                  alt="Tranh minh họa núi đá vôi và cổng mái ngói bên sông"
+                  width="640"
+                  height="640"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+                <div class="vk-compass-rose-lines" aria-hidden="true"></div>
+              </div>
+
+              <!-- Kim la bàn quay mượt theo hướng chọn -->
+              <div class="vk-compass-needle-wrap" aria-hidden="true">
+                <svg class="vk-compass-needle" viewBox="0 0 80 280" fill="none">
+                  <!-- Nửa kim Bắc (Sơn đỏ hai sắc cạnh vát) -->
+                  <polygon points="40,14 52,140 40,140" fill="#8B1E1E" />
+                  <polygon points="40,14 28,140 40,140" fill="#A92C2C" />
+                  <!-- Nửa kim Nam (Đồng vàng nhạt) -->
+                  <polygon points="40,266 50,140 40,140" fill="#C49A45" fill-opacity="0.82" />
+                  <polygon points="40,266 30,140 40,140" fill="#DFBE6F" fill-opacity="0.88" />
+                </svg>
+              </div>
+
+              <!-- Ấn trung tâm mang biểu tượng Việt Ký -->
+              <a class="vk-compass-hub" href="/kham-pha" aria-label="Việt Ký — Mở trang Khám phá">
+                <img src="/assets/icons/brand-mark.svg" alt="" width="28" height="28" />
+                <span>VIỆT KÝ</span>
+              </a>
+            </div>
+
+            <!-- 4 hướng chuyên mục tương tác -->
+            <a
+              class="vk-compass-node vk-compass-node--north is-active"
+              href="/chuyen-su/su-kien"
+              data-direction="chuyen-su"
+              data-angle="0"
+              aria-current="true"
+            >
+              <span class="vk-compass-node-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+              </span>
+              <span class="vk-compass-node-label">Chuyện sử</span>
+            </a>
+
+            <a
+              class="vk-compass-node vk-compass-node--east"
+              href="/chuyen-su/nhan-vat"
+              data-direction="nhan-vat"
+              data-angle="90"
+            >
+              <span class="vk-compass-node-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Z" />
+                  <path d="M5 20a7 7 0 0 1 14 0" />
+                  <path d="M9 4l3-2 3 2" />
+                </svg>
+              </span>
+              <span class="vk-compass-node-label">Nhân vật</span>
+            </a>
+
+            <a
+              class="vk-compass-node vk-compass-node--south"
+              href="/dau-xua/hien-vat"
+              data-direction="hien-vat"
+              data-angle="180"
+            >
+              <span class="vk-compass-node-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="7" rx="7" ry="3" />
+                  <path d="M5 7v8c0 1.66 3.13 3 7 3s7-1.34 7-3V7" />
+                  <path d="M5 11.5c1.8 1.1 4.2 1.5 7 1.5s5.2-.4 7-1.5" />
+                </svg>
+              </span>
+              <span class="vk-compass-node-label">Hiện vật</span>
+            </a>
+
+            <a
+              class="vk-compass-node vk-compass-node--west"
+              href="/dau-xua/dia-danh"
+              data-direction="dia-danh"
+              data-angle="270"
+            >
+              <span class="vk-compass-node-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10l9-6 9 6" />
+                  <path d="M5 10v9M9 10v9M15 10v9M19 10v9" />
+                  <path d="M3 19h18" />
+                </svg>
+              </span>
+              <span class="vk-compass-node-label">Địa danh</span>
+            </a>
+
+            <p class="vk-compass-caption">
+              <span id="home-compass-caption" aria-live="polite">Chuyện sử · Biến cố &amp; dòng chảy bốn triều đại 968–1400</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT II: STICKY SCROLLYTELLING — THE FOUR DYNASTIES -->
+    <section id="dynasty-chronicle" class="vk-chronicle" aria-labelledby="chronicle-heading">
+      <div class="vk-home-wrap">
+        <header class="vk-section-intro">
+          <p class="vk-eyebrow">MẠCH NỐI TIẾP 968–1400</p>
+          <h2 id="chronicle-heading" class="vk-display-h2">Bốn vương triều dựng nên bản sắc Đại Việt</h2>
+        </header>
+
+        <div class="vk-chronicle-grid">
+          <div class="vk-chronicle-stage-col">
+            <div class="vk-chronicle-stage" id="home-chronicle-stage">
+              <figure class="vk-chronicle-frame">
+                <img
+                  id="home-chronicle-img"
+                  src="/assets/img/img0001.webp"
+                  alt="Cổng Đông Môn tại khu di tích Cố đô Hoa Lư"
+                  width="1280"
+                  height="714"
+                  decoding="async"
+                />
+              </figure>
+              <div class="vk-chronicle-caption">
+                <span class="vk-chronicle-seal" id="home-chronicle-years">968–980</span>
+                <p id="home-chronicle-caption">Cổng Đông Môn tại khu di tích Cố đô Hoa Lư</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="vk-chronicle-chapters" id="home-chronicle-chapters">
+            <article class="vk-chapter-step is-active" data-period="per0001">
+              <p class="vk-chapter-years">968 — 980</p>
+              <h3>Thời Đinh</h3>
+              <p>
+                Đinh Bộ Lĩnh dẹp loạn mười hai sứ quân, xưng Đại Thắng Minh Hoàng đế tại Hoa Lư, đặt quốc hiệu Đại Cồ Việt và cho đúc đồng tiền Thái Bình Hưng Bảo – dấu mốc nền tự chủ bản địa thế kỷ X.
+              </p>
+              <figure class="vk-chapter-mobile-img">
+                <img src="/assets/img/img0001.webp" alt="Cổng Đông Môn tại khu di tích Cố đô Hoa Lư" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-chapter-links">
+                <a class="vk-inline-link" href="/chuyen-su/cac-thoi-ky/thoi-dinh">Khám phá Thời Đinh →</a>
+                <a class="vk-inline-sublink" href="/chuyen-su/dong-thoi-gian?period=per0001">Sự kiện thời kỳ</a>
+              </div>
+            </article>
+
+            <article class="vk-chapter-step" data-period="per0002">
+              <p class="vk-chapter-years">980 — 1009</p>
+              <h3>Thời Tiền Lê</h3>
+              <p>
+                Trong thế nước đối diện binh lực phương Bắc năm 981, Lê Hoàn đại thắng quân Tống trên sông Bạch Đằng – Chi Lăng, mở lễ tịch điền khuyến nông năm 987 và ổn định cương vực Đại Cồ Việt suốt 29 năm.
+              </p>
+              <figure class="vk-chapter-mobile-img">
+                <img src="/assets/img/img0008.webp" alt="Đền thờ vua Lê Đại Hành tại Hoa Lư" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-chapter-links">
+                <a class="vk-inline-link" href="/chuyen-su/cac-thoi-ky/thoi-tien-le-980-1009">Khám phá Thời Tiền Lê →</a>
+                <a class="vk-inline-sublink" href="/chuyen-su/dong-thoi-gian?period=per0002">Sự kiện thời kỳ</a>
+              </div>
+            </article>
+
+            <article class="vk-chapter-step" data-period="per0003">
+              <p class="vk-chapter-years">1009 — 1225</p>
+              <h3>Thời Lý</h3>
+              <p>
+                Năm 1010, Lý Công Uẩn dời đô ra Thăng Long. Qua các đời vua, nhà Lý ban hành bộ luật Hình thư, đặt quốc hiệu Đại Việt, dựng Văn Miếu và chống quân Tống trên phòng tuyến Như Nguyệt.
+              </p>
+              <figure class="vk-chapter-mobile-img">
+                <img src="/assets/img/img0016.webp" alt="Cổng Đoan Môn tại Hoàng thành Thăng Long" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-chapter-links">
+                <a class="vk-inline-link" href="/chuyen-su/cac-thoi-ky/thoi-ly-1009-1225">Khám phá Thời Lý →</a>
+                <a class="vk-inline-sublink" href="/chuyen-su/dong-thoi-gian?period=per0003">Sự kiện thời kỳ</a>
+              </div>
+            </article>
+
+            <article class="vk-chapter-step" data-period="per0004">
+              <p class="vk-chapter-years">1225 — 1400</p>
+              <h3>Thời Trần</h3>
+              <p>
+                Quân dân nhà Trần chung sức tạo nên hào khí Đông A, ba lần đánh tan đế chế Mông – Nguyên với đỉnh cao Đông Bộ Đầu, Hàm Tử và trận thủy chiến Bạch Đằng năm 1288 dưới sự chỉ huy của Trần Quốc Tuấn.
+              </p>
+              <figure class="vk-chapter-mobile-img">
+                <img src="/assets/img/img0015.webp" alt="Khu vực cửa sông Bạch Đằng hiện nay" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-chapter-links">
+                <a class="vk-inline-link" href="/chuyen-su/cac-thoi-ky/thoi-tran-1225-1400">Khám phá Thời Trần →</a>
+                <a class="vk-inline-sublink" href="/chuyen-su/dong-thoi-gian?period=per0004">Sự kiện thời kỳ</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT III: CURATOR'S BENCH — INTERACTIVE ARTIFACT SPECIMEN STAGE -->
+    <section id="artifact-bench" class="vk-bench" aria-labelledby="bench-heading">
+      <div class="vk-home-wrap">
+        <h2 id="bench-heading" class="vk-display-h2">Hiện vật tiêu biểu</h2>
+
+        <div class="vk-bench-stage">
+          <div class="vk-bench-picker">
+            <div id="home-artifact-options" hidden>
+              <p id="home-artifact-picker-label" class="vk-bench-picker-label">Chọn hiện vật</p>
+              <div class="vk-bench-rail" role="tablist" aria-orientation="vertical" aria-labelledby="home-artifact-picker-label" id="home-artifact-rail"></div>
+            </div>
+            <a class="vk-inline-link" href="/dau-xua/hien-vat">Xem tất cả hiện vật →</a>
+          </div>
+
+          <div class="vk-bench-plate" id="home-artifact-panel" role="tabpanel" aria-labelledby="home-artifact-title">
+            <figure class="vk-bench-figure" id="home-artifact-figure">
+              <img
+                id="home-artifact-img"
+                src="/assets/img/img0020.webp"
+                alt="Đầu chim phượng bằng đất nung thời Lý"
+                decoding="async"
+              />
+            </figure>
+            <div class="vk-bench-specimen-meta">
+              <p class="vk-bench-kicker" id="home-artifact-kicker">THẾ KỶ XI · KIẾN TRÚC HOÀNG THÀNH</p>
+              <h3 id="home-artifact-title">Đầu chim phượng đất nung thời Lý</h3>
+              <p id="home-artifact-summary">
+                Hiện vật trang trí kiến trúc bằng đất nung thời Lý, khai quật tại khu vực Hoàng thành Thăng Long.
+              </p>
+              <a class="vk-inline-link" id="home-artifact-link" href="/dau-xua/hien-vat/dau-chim-phuong-thoi-ly">
+                Mở hồ sơ hiện vật →
+              </a>
             </div>
           </div>
         </div>
-        <figure class="home-hero-figure">
-          <div class="home-photo-frame"><img src="/assets/img/img0001.webp" alt="Cổng Đông Môn tại khu di tích Cố đô Hoa Lư, Ninh Bình" /></div>
-          <figcaption><span>HOA LƯ, NINH BÌNH<br /><strong>Một dấu xưa còn lại</strong></span><a href="https://commons.wikimedia.org/wiki/File:Ninh_Binh_-_NinhBinh1659.jpg">Ảnh: lumoplank · CC0</a></figcaption>
-        </figure>
-      </div>
-      <div class="home-hero-bottom"><span>DẤU VIỆT · HỒN VIỆT · CHUYỆN VIỆT</span><a class="home-down" href="#home-stories">Cuộn để khám phá <span aria-hidden="true">↓</span></a></div>
-    </section>
-
-    <section class="home-section home-stories" id="home-stories" aria-labelledby="stories-title">
-      <div class="home-section-heading"><div><h2 id="stories-title">Một câu chuyện,<br />nhiều lớp để hiểu.</h2></div><p>Đọc nhanh ý chính. Nhìn lại điều xảy ra trước và sau. Mở nguồn tư liệu để tự đối chiếu.</p></div>
-      <div id="home-featured" class="home-featured" aria-live="polite"><p>Đang tải các câu chuyện…</p></div>
-      <noscript><p>Hãy bật JavaScript để xem các câu chuyện từ kho dữ liệu.</p></noscript>
-    </section>
-
-    <section class="home-timeline" aria-labelledby="timeline-title">
-      <div class="home-section"><p class="home-kicker">MỘT DẢI THỜI GIAN ĐỂ BẮT ĐẦU</p><div class="home-timeline-heading"><h2 id="timeline-title">Dòng thời gian</h2><p>Nhìn lại những mốc lịch sử và khám phá câu chuyện phía sau mỗi niên đại.</p></div>
-        <div id="home-timeline-items" class="home-timeline-items" aria-live="polite"><p>Đang tải các mốc lịch sử…</p></div>
-        <a class="home-button home-button-light" href="/chuyen-su/dong-thoi-gian">Xem dòng thời gian <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
-    <section class="home-section home-paths" aria-labelledby="paths-title">
-      <h2 id="paths-title">Bạn muốn bắt đầu ở đâu?</h2>
-      <a class="home-path" href="/chuyen-su/dong-thoi-gian"><span><small>THEO THỜI GIAN</small><strong>Đi qua từng dấu mốc.</strong><span>Theo dòng thời gian để nhìn những câu chuyện trong bối cảnh.</span></span><span class="home-path-arrow" aria-hidden="true">→</span></a>
-      <a class="home-path" href="/chuyen-su/su-kien"><span><small>THEO SỰ KIỆN</small><strong>Mở đầu bằng một câu chuyện.</strong><span>Khám phá những sự kiện đã góp phần định hình lịch sử Việt Nam.</span></span><span class="home-path-arrow" aria-hidden="true">→</span></a>
+    <!-- ACT IV: HISTORICAL FIGURES GALLERY -->
+    <section id="figures-gallery" class="vk-figures" aria-labelledby="figures-heading">
+      <div class="vk-home-wrap">
+        <div class="vk-figures-head">
+          <div>
+            <p class="vk-eyebrow">NHỮNG NGƯỜI MỞ CÕI &amp; GIỮ NƯỚC</p>
+            <h2 id="figures-heading" class="vk-display-h2">Chân dung tiền nhân qua bốn triều đại</h2>
+          </div>
+          <a class="vk-inline-link" href="/chuyen-su/nhan-vat">Xem toàn bộ nhân vật lịch sử →</a>
+        </div>
+
+        <div class="vk-figures-strip" id="home-figures-strip"></div>
+      </div>
+    </section>
+
+    <!-- ACT V: CLOSING EXHIBITION PORTAL -->
+    <section class="vk-home-end" aria-labelledby="home-closing-heading">
+      <div class="vk-home-wrap">
+        <div class="vk-closing">
+          <div class="vk-closing-lac" aria-hidden="true"></div>
+          <div class="vk-closing-copy">
+            <p class="vk-eyebrow">ĐỐI CHIẾU &amp; ÔN TẬP</p>
+            <h2 id="home-closing-heading">Tiếp tục hành trình theo cách của bạn</h2>
+            <p>
+              Kiểm tra vốn sử liệu qua bộ câu hỏi trắc nghiệm theo triều đại hoặc tra cứu nguồn chính sử làm căn cứ cho toàn bộ Việt Ký.
+            </p>
+          </div>
+          <div class="vk-closing-actions">
+            <a class="vk-btn-primary" href="/trac-nghiem">Thử sức Trắc nghiệm Sử Việt</a>
+            <a class="vk-btn-ghost" href="/nguon-tu-lieu">Tra cứu Nguồn tư liệu</a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
   <div class="back-to-top-anchor"></div>
-
-  <!-- Footer -->
   <div id="site-footer"></div>
-
-  <!-- Tiến độ cuộn -->
   <div id="site-scroll-progress"></div>
 
-  <!-- JavaScript -->
   <script src="/js/components/back-to-top.js" defer></script>
   <script type="module" src="/js/pages/home.js"></script>
   <script type="module" src="/js/core/component-loader.js?v=2"></script>
