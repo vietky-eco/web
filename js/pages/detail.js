@@ -285,7 +285,7 @@ async function initDetail() {
       articleElement.querySelector("#detail-summary").after(notice);
       articleElement.querySelector("#detail-content .vk-detail-empty")?.remove();
     }
-    if (entity.type === "culture" && ["phong-tuc", "tin-nguong", "nghe-thuat", "le-hoi", "di-tich"].includes(entity.categoryId) && entity.status !== "published") {
+    if (!demoPost && [entity.status, article?.status].some(status => ["draft", "review"].includes(status))) {
       const notice = document.createElement("p");
       notice.className = "vk-detail-draft-notice";
       notice.textContent = "Bản thảo đang chờ rà soát. Nội dung và nguồn tham khảo có thể được cập nhật.";
