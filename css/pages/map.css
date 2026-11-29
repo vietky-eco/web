@@ -29,3 +29,8 @@
 .map-status { margin: 2rem 0; }
 .map-more { margin-top: 2rem; }
 @media (max-width: 760px) { .map-heading { display: block; } .map-layout { grid-template-columns: 1fr; } .map-surface svg text { font-size: 13px; } }
+
+.map-surface svg[hidden] { display: none; }
+.map-coordinate-status { margin: 1.25rem 0; color: var(--vk-text); font-size: var(--vk-type-label); line-height: 1.6; }
+.map-coordinate-status[hidden] { display: none; }
+.map-main :focus-visible { outline: 2px solid var(--vk-focus); outline-offset: 4px; }
