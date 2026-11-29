@@ -60,6 +60,7 @@ const DYNASTY_DOSSIERS = [
       "Sáng lập Thiền phái Trúc Lâm, phát triển chữ Nôm và quốc sử (Lê Văn Hưu).",
     ],
     defense: "Đẩy lùi ba cuộc tiến công của quân Mông – Nguyên, với các trận Đông Bộ Đầu, Hàm Tử, Chương Dương và Bạch Đằng.",
+    coverImageId: "img0057",
     fallbackImageId: "img0024",
   },
 ];
@@ -90,7 +91,8 @@ function renderChapters(container, dossiers, entitiesById, imagesById, pathsById
 
     const grid = el("div", "vk-per-chapter-grid");
     const media = el("figure", "vk-per-chapter-media");
-    const image = imagesById.get(entity.coverImageId ?? dossier.fallbackImageId);
+    const image = imagesById.get(dossier.coverImageId) ??
+      imagesById.get(entity.coverImageId) ?? imagesById.get(dossier.fallbackImageId);
     if (image?.path) {
       const img = document.createElement("img");
       img.src = `/${image.path}`;
@@ -100,7 +102,9 @@ function renderChapters(container, dossiers, entitiesById, imagesById, pathsById
       media.append(img);
       if (image.caption) {
         const credit = [image.credit, image.license].filter(Boolean).join(" · ");
-        media.append(el("figcaption", "vk-per-image-caption", [image.caption, credit].filter(Boolean).join(" ")));
+        const caption = [image.caption, credit].filter(Boolean).join(" ");
+        img.title = caption;
+        media.append(el("figcaption", "vk-per-image-caption", caption));
       }
     }
 
@@ -137,7 +141,7 @@ function renderChapters(container, dossiers, entitiesById, imagesById, pathsById
     }
 
     const actions = el("div", "vk-per-actions");
-    const cta = el("a", "vk-per-cta", "Đọc hồ sơ triều đại →");
+    const cta = el("a", "vk-per-cta", "Khám phá triều đại →");
     cta.href = detailPath(dossier.id, pathsById);
     const timelineLink = el("a", "vk-per-secondary", "Xem sự kiện thời kỳ");
     timelineLink.href = `/chuyen-su/dong-thoi-gian?period=${encodeURIComponent(dossier.id)}`;
@@ -205,7 +209,9 @@ async function init() {
     const entitiesById = new Map(entities.filter(Boolean).map(entity => [entity.id, entity]));
     const imageIds = [
       ...new Set(
-        DYNASTY_DOSSIERS.map(item => entitiesById.get(item.id)?.coverImageId ?? item.fallbackImageId),
+        DYNASTY_DOSSIERS.flatMap(item => [
+          item.coverImageId, entitiesById.get(item.id)?.coverImageId, item.fallbackImageId,
+        ]).filter(Boolean),
       ),
     ];
 

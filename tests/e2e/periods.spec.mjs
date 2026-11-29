@@ -19,6 +19,12 @@ test("trang Các thời kỳ hiển thị 4 chương vương triều và bảng 
     await expect.poll(() => img.evaluate(el => el.naturalWidth)).toBeGreaterThan(0);
   }
 
+  const tranImg = page.locator("#chapter-per0004 img");
+  await expect(tranImg).toHaveAttribute("src", "/assets/img/img0057.webp");
+  await expect(tranImg).toHaveAttribute("alt", "Tranh tái hiện chiến thắng Bạch Đằng năm 1288");
+  await expect(tranImg).toHaveAttribute("title", /Tranh tái hiện chiến thắng Bạch Đằng năm 1288/);
+  await expect.poll(() => tranImg.evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
+  await expect(page.locator("#chapter-per0004 .vk-per-cta")).toHaveText("Khám phá triều đại →");
   await expect(page.locator("#periods-compare-body tr")).toHaveCount(4);
   await expect(page.locator(".vk-per-table-list")).toHaveCount(4);
 
