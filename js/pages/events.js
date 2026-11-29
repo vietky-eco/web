@@ -1,3 +1,4 @@
+import { showDirectoryRecovery, showFeaturedImage } from "../components/directory-recovery.js";
 import { loadCatalog } from "../core/catalog-loader.js";
 import { loadContent } from "../core/content-loader.js";
 import { detailPath, indexDetailPaths, loadSlugIndex } from "../core/detail-routes.js";
@@ -113,8 +114,7 @@ function renderFeatured() {
   const topicLabel = TOPIC_LABELS[getTopicKey(event.id)];
   const periodLabel = formatPeriods(event.periodIds);
 
-  featuredImg.src = image?.path ? `/${image.path}` : "";
-  featuredImg.alt = image?.alt || event.title;
+  showFeaturedImage(featuredImg, image, event.title);
   featuredYear.textContent = event.time?.label || "Sử liệu";
   featuredTitle.textContent = event.title;
   featuredMeta.textContent = [periodLabel, topicLabel].filter(Boolean).join(" · ");
@@ -290,12 +290,16 @@ async function initEventsPage() {
       }))
       .filter(item => Boolean(item.event));
 
+    const missing = loadedEvents.filter(item => !item).length + loadedPeriods.filter(item => !item).length;
+    if (missing) showDirectoryRecovery(countLabel, `Một số tư liệu (${missing}) chưa tải được; danh sách có thể chưa đầy đủ.`);
     buildSwitcher();
     buildFilterButtons();
     renderFeatured();
     renderEvents();
   } catch {
-    countLabel.textContent = "Không thể tải danh sách sự kiện. Vui lòng tải lại trang.";
+    featuredWrap.hidden = true;
+    countLabel.textContent = "Không thể tải danh sách sự kiện.";
+    showDirectoryRecovery(countLabel, "Vui lòng thử tải lại danh sách.");
   }
 }
 
