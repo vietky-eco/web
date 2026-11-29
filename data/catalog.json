@@ -277,6 +277,54 @@
     "categoryId": "di-tich"
   },
   {
+    "id": "cul0023",
+    "type": "culture",
+    "title": "Ví, Giặm Nghệ Tĩnh: câu hát trong đời sống",
+    "summary": "Tìm hiểu câu hát gắn với lao động, tình cảm và cộng đồng Nghệ An, Hà Tĩnh.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0098",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0024",
+    "type": "culture",
+    "title": "Bài Chòi: cuộc chơi và câu hát miền Trung",
+    "summary": "Một hình thức kết hợp trò chơi, âm nhạc và sự tham gia của cộng đồng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0099",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0025",
+    "type": "culture",
+    "title": "Nghệ thuật làm gốm của người Chăm",
+    "summary": "Từ đất, bàn tay người thợ đến việc trao truyền một nghề thủ công.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0100",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0026",
+    "type": "culture",
+    "title": "Nghi lễ và trò chơi kéo co",
+    "summary": "Tìm hiểu kéo co trong lễ hội và mối liên hệ giữa trò chơi với cộng đồng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0101",
+    "categoryId": "le-hoi"
+  },
+  {
     "id": "evt0001",
     "type": "event",
     "title": "Thống nhất đất nước, lập Đại Cồ Việt (968)",

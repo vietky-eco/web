@@ -1,0 +1,32 @@
+{
+  "id": "art0100",
+  "entityId": "cul0025",
+  "title": "Nghệ thuật làm gốm của người Chăm",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Từ vật dụng đến đồ thờ",
+      "body": "UNESCO mô tả các sản phẩm gốm Chăm gồm đồ dùng gia đình, đồ thờ và tác phẩm mỹ nghệ, chẳng hạn nồi, bình, khay và vò. Mỗi sản phẩm bắt đầu từ những hiểu biết và kỹ năng được cộng đồng chia sẻ.\n\nNghệ thuật làm gốm trong hồ sơ được ghi nhận chủ yếu do phụ nữ thực hành. Công việc tạo ra vật dụng đồng thời mở ra không gian gặp gỡ, trao đổi giữa những người làm nghề."
+    },
+    {
+      "id": "sec002",
+      "heading": "Tạo hình bằng tay",
+      "body": "Theo hồ sơ UNESCO, người thợ di chuyển quanh sản phẩm để tạo hình thay vì dùng bàn xoay. Chuyển động của bàn tay và cơ thể cùng định hình vật gốm.\n\nĐất, cát và nước là những vật liệu được nhắc đến trong hồ sơ. Khi tìm hiểu kỹ thuật, cần chú ý rằng cách làm cụ thể có thể gắn với người thợ và điều kiện nguyên liệu tại nơi thực hành."
+    },
+    {
+      "id": "sec003",
+      "heading": "Nung và trao truyền",
+      "body": "UNESCO mô tả việc nung ngoài trời bằng củi và rơm. Việc tạo hình và nung đòi hỏi kinh nghiệm, từ cách xử lý vật liệu đến theo dõi sản phẩm trong quá trình làm.\n\nKỹ năng được truyền cho thế hệ trẻ trong gia đình thông qua thực hành. Người học có thể quan sát và làm cùng người có kinh nghiệm để dần nắm được từng công đoạn."
+    },
+    {
+      "id": "sec004",
+      "heading": "Một nghề cần được bảo vệ",
+      "body": "Nghệ thuật làm gốm của người Chăm được UNESCO ghi danh vào Danh sách Di sản văn hóa phi vật thể cần bảo vệ khẩn cấp năm 2022. Hồ sơ nêu các thách thức gồm khả năng tiếp cận nguyên liệu, điều kiện thị trường và sự quan tâm của người trẻ.\n\nBảo vệ nghề liên quan đến cả người thực hành, nguyên liệu và cơ hội truyền dạy. Danh sách cần bảo vệ khẩn cấp nhấn mạnh tính cấp thiết của việc duy trì thực hành này."
+    }
+  ],
+  "sourceIds": [
+    "src0087"
+  ],
+  "editorialNotes": "Bản thảo theo hồ sơ UNESCO; chờ biên tập và kiểm chứng trước khi xuất bản."
+}
