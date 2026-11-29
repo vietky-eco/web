@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Những giai đoạn và triều đại" />
+  <meta name="description" content="Tổng quan bốn triều đại Đinh, Tiền Lê, Lý và Trần (968–1400): kinh đô, quốc hiệu, thể chế, danh nhân và hồ sơ từng triều đại." />
   <meta name="theme-color" content="#E1CFB8" />
   <title>Các thời kỳ | Việt Ký</title>
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Các thời kỳ | Việt Ký" />
-  <meta property="og:description" content="Những giai đoạn và triều đại" />
+  <meta property="og:description" content="Tổng quan bốn triều đại Đinh, Tiền Lê, Lý và Trần (968–1400) và hồ sơ từng triều đại." />
   <meta property="og:url" content="https://vietky.tdmdev.top/chuyen-su/cac-thoi-ky" />
   <meta property="og:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
   <meta property="og:locale" content="vi_VN" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Các thời kỳ | Việt Ký" />
-  <meta name="twitter:description" content="Những giai đoạn và triều đại" />
+  <meta name="twitter:description" content="Tổng quan bốn triều đại Đinh, Tiền Lê, Lý và Trần (968–1400) và hồ sơ từng triều đại." />
   <meta name="twitter:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
 
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
@@ -32,31 +32,64 @@
   <link rel="stylesheet" href="/css/components/footer.css" />
   <link rel="stylesheet" href="/css/components/scroll-progress.css" />
   <link rel="stylesheet" href="/css/components/back-to-top.css" />
-  <link rel="stylesheet" href="/css/pages/information.css" />
+  <link rel="stylesheet" href="/css/pages/periods.css" />
 </head>
-<body id="top" class="vk-info-page">
+<body id="top" class="vk-periods-body">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="vk-info-main">
-    <p class="vk-info-eyebrow">CHUYỆN SỬ</p>
-    <h1>Các thời kỳ</h1>
-    <p>Những giai đoạn và triều đại</p>
-    <h2>Cùng chuyên mục</h2>
-    <nav aria-label="Cùng chuyên mục">
-      <ul>
-        <li><a href="/chuyen-su/dong-thoi-gian">Dòng thời gian</a></li>
-        <li><a href="/chuyen-su/su-kien">Sự kiện lịch sử</a></li>
-        <li><a href="/chuyen-su/nhan-vat">Nhân vật lịch sử</a></li>
-      </ul>
-    </nav>
-    <p class="vk-info-note">
-      Nội dung đang được biên soạn. Các bài viết sẽ được bổ sung tại đây.
-    </p>
+
+  <main id="main-content" class="vk-periods-page">
+    <div class="vk-periods-container">
+      <nav class="vk-periods-breadcrumb" aria-label="Đường dẫn trang">
+        <ol>
+          <li><a href="/">Trang chủ</a></li>
+          <li><span class="vk-periods-sep" aria-hidden="true">/</span></li>
+          <li><a href="/kham-pha#chuyen-su">Chuyện sử</a></li>
+          <li><span class="vk-periods-sep" aria-hidden="true">/</span></li>
+          <li><span aria-current="page">Các thời kỳ</span></li>
+        </ol>
+      </nav>
+
+      <header class="vk-per-hero">
+        <p class="vk-per-eyebrow">CHUYỆN SỬ · NIÊN BIỂU VƯƠNG TRIỀU 968–1400</p>
+        <h1 class="vk-per-title">Các thời kỳ</h1>
+        <p class="vk-per-lead">
+          Hơn bốn thế kỷ độc lập tự chủ từ buổi bình minh Đại Cồ Việt ở Hoa Lư đến hào khí Đông A đất Thăng Long — mỗi vương triều mang một vai trò riêng trong việc định hình quốc hiệu, kinh đô, pháp chế và bản sắc giữ nước.
+        </p>
+      </header>
+
+      <section id="periods-chapters" class="vk-per-chapters" aria-label="Hồ sơ tóm lược bốn triều đại"></section>
+
+      <section class="vk-per-compare" aria-labelledby="compare-heading">
+        <div class="vk-per-compare-head">
+          <p class="vk-per-eyebrow">ĐỐI CHIẾU TỔNG QUAN</p>
+          <h2 id="compare-heading">Đóng góp &amp; Dấu ấn của bốn triều đại</h2>
+          <p>Bảng tóm lược kinh đô, thành tựu nổi bật và những mốc bảo vệ chủ quyền qua từng giai đoạn.</p>
+        </div>
+
+        <div class="vk-per-table-wrap">
+          <table class="vk-per-table">
+            <thead>
+              <tr>
+                <th scope="col">Triều đại</th>
+                <th scope="col">Quốc hiệu &amp; Kinh đô</th>
+                <th scope="col">Thành tựu &amp; Đóng góp</th>
+                <th scope="col">Dấu ấn giữ nước</th>
+              </tr>
+            </thead>
+            <tbody id="periods-compare-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
   </main>
+
   <div class="back-to-top-anchor"></div>
   <div id="site-footer"></div>
   <div id="site-scroll-progress"></div>
+
   <script src="/js/components/back-to-top.js" defer></script>
   <script type="module" src="/js/core/component-loader.js?v=2"></script>
+  <script type="module" src="/js/pages/periods.js"></script>
 </body>
 </html>
