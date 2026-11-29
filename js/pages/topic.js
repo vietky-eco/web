@@ -3,10 +3,11 @@ import { detailPath, indexDetailPaths, loadSlugIndex } from "../core/detail-rout
 
 const section = document.querySelector("[data-topic-category]");
 const list = section.querySelector("[data-topic-articles]");
+const topicStatus = document.querySelector("[data-topic-status]");
 
 async function renderTopics() {
   try {
-    const [catalog, index] = await Promise.all([loadCatalog(), loadSlugIndex()]);
+    const [catalog, index] = await Promise.all([loadCatalog(), loadSlugIndex().catch(() => ({}))]);
     const paths = indexDetailPaths(index);
     const url = new URL(window.location.href);
     const isLocal = ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname);
@@ -15,6 +16,10 @@ async function renderTopics() {
       item.categoryId === section.dataset.topicCategory && item.articleId &&
       (item.status === "published" || preview));
     list.replaceChildren();
+    if (topicStatus) {
+      const published = entries.some(item => item.status === "published");
+      topicStatus.textContent = published ? "Đã có bài viết" : (preview && entries.length ? "Bản xem trước" : "Đang biên soạn");
+    }
     if (!entries.length) {
       const message = document.createElement("p");
       message.textContent = "Các bài viết cho chuyên mục đang được biên soạn.";
@@ -31,7 +36,9 @@ async function renderTopics() {
     for (const item of entries) {
       const link = document.createElement("a");
       link.className = "vk-topic-link";
-      link.href = detailPath(item.id, paths);
+      const articleURL = new URL(detailPath(item.id, paths), location.href);
+      if (preview) articleURL.searchParams.set("preview", "1");
+      link.href = articleURL.href;
       const copy = document.createElement("span");
       const title = document.createElement("strong");
       title.textContent = item.title;
@@ -51,6 +58,7 @@ async function renderTopics() {
       list.append(link);
     }
   } catch {
+    if (topicStatus) topicStatus.textContent = "Chưa tải được nội dung";
     list.textContent = "Không tải được bài viết. Vui lòng tải lại trang để thử lại.";
   }
 }
