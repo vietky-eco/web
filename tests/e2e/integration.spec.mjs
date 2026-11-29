@@ -20,7 +20,7 @@ test("Trang chủ → Timeline → Detail → nội dung liên quan", async ({ p
   page.on("pageerror", error => errors.push(error.message));
   await usePublishedFixtures(page);
   await page.goto("/");
-  await page.locator(".home-button").click();
+  await page.locator(".vk-hero-actions").getByRole("link", { name: /Dòng thời gian/ }).click();
   await expect(page).toHaveURL(/\/chuyen-su\/dong-thoi-gian$/);
   await page.locator(".periods").getByRole("button", { name: /Thời Đinh/ }).click();
   const event = page.locator('[data-event-id="evt0001"]');
@@ -38,8 +38,8 @@ test("Trang chủ → Search → Detail", async ({ page }) => {
   await usePublishedFixtures(page);
   await page.goto("/");
   await expect(page.locator(".vk-header[data-initialized]")).toBeVisible();
-  await page.locator("#home-query").fill("Đinh Bộ Lĩnh");
-  await page.locator("#home-search").getByRole("button", { name: /Tìm kiếm/ }).click();
+  await page.locator("#vk-search-input").fill("Đinh Bộ Lĩnh");
+  await page.locator("#vk-search-form").getByRole("button", { name: "Tìm kiếm" }).click();
   const popup = page.locator(".sr-dialog[open]");
   const result = popup.locator('a[href$="/chuyen-su/nhan-vat/dinh-bo-linh"]');
   await expect(result).toBeVisible();
