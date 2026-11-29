@@ -1,36 +1,1198 @@
-.map-main { color: var(--vk-ink); }
-.map-intro, .map-explorer { width: min(100% - 2 * var(--vk-gutter), var(--vk-container)); margin-inline: auto; }
-.map-intro { padding-block: clamp(4rem, 8vw, 7rem); }
-.map-label { color: var(--vk-son); font-size: .7rem; font-weight: 700; letter-spacing: .1em; }
-.map-intro h1, .map-heading h2 { margin: 1rem 0; font: 600 clamp(3.3rem, 6vw, 5.8rem)/1.05 var(--vk-serif); letter-spacing: -.03em; }
-.map-intro h1 em { color: var(--vk-son); font-weight: 500; }
-.map-intro > p:last-child, .map-heading > p { max-width: 32rem; color: var(--vk-text-muted); line-height: 1.7; }
-.map-explorer { padding-block: 4rem 7rem; border-top: 1px solid var(--vk-border); }
-.map-heading { display: flex; justify-content: space-between; align-items: end; gap: 2rem; }
-.map-heading h2 { font-size: clamp(2.4rem, 4vw, 4rem); }
-.map-layout { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(16rem, 1fr); gap: 1.5rem; margin-top: 2rem; }
-.map-layout[hidden] { display: none; }
-.map-surface { padding: clamp(1rem, 3vw, 2rem); background: var(--vk-paper-aged); }
-.map-surface h3 { margin: 0; font: 600 1.4rem var(--vk-serif); }
-.map-surface svg { display: block; width: 100%; min-height: 12rem; overflow: visible; }
-.map-surface svg g[role="button"] { cursor: pointer; }
-.map-grid rect { fill: none; stroke: var(--vk-earth); stroke-width: 1; }
-.map-grid text { font-size: 11px !important; fill: var(--vk-ink-soft) !important; }
-.map-surface svg circle { fill: var(--vk-son); stroke: var(--vk-paper); stroke-width: 4; }
-.map-surface svg g[aria-pressed="true"] circle { fill: var(--vk-gold-deep); stroke: var(--vk-son-deep); }
-.map-surface svg text { fill: var(--vk-ink); font: 600 14px var(--vk-sans); }
-.map-surface > p { margin: 0; color: var(--vk-text-muted); font-size: .75rem; }
-.map-side { padding: 1.5rem; border: 1px solid var(--vk-border); background: var(--vk-panel-surface); }
-.map-side label { display: block; margin-bottom: .5rem; font-size: .8rem; font-weight: 700; }
-.map-side select { width: 100%; padding: .8rem; border: 1px solid var(--vk-border-strong); background: var(--vk-white); color: var(--vk-ink); font: inherit; }
-.map-details h3 { margin: 2rem 0 .75rem; font: 600 2rem var(--vk-serif); }
-.map-details p { color: var(--vk-text-muted); line-height: 1.7; }
-.map-details a, .map-more a { font-weight: 700; }
-.map-status { margin: 2rem 0; }
-.map-more { margin-top: 2rem; }
-@media (max-width: 760px) { .map-heading { display: block; } .map-layout { grid-template-columns: 1fr; } .map-surface svg text { font-size: 13px; } }
+/* Bản đồ lịch sử (Dấu xưa). Tiền tố vk-map-* cho bố cục trang, map-* cho các phần tử vẽ trong SVG. */
+.vk-map-main {
+  width: 100%;
+  flex: 1;
+  color: var(--vk-text);
+}
 
-.map-surface svg[hidden] { display: none; }
-.map-coordinate-status { margin: 1.25rem 0; color: var(--vk-text); font-size: var(--vk-type-label); line-height: 1.6; }
-.map-coordinate-status[hidden] { display: none; }
-.map-main :focus-visible { outline: 2px solid var(--vk-focus); outline-offset: 4px; }
+.vk-map-container {
+  width: min(1260px, calc(100% - var(--vk-gutter) - var(--vk-gutter)));
+  margin-inline: auto;
+}
+
+.vk-map-main h2,
+.vk-map-main h3 {
+  color: var(--vk-son-deep);
+  font-family: var(--vk-serif);
+  font-weight: var(--vk-weight-medium);
+  text-wrap: balance;
+}
+
+.vk-map-main h2 {
+  margin: 0;
+  font-size: clamp(1.9rem, 3.4vw, 2.9rem);
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+}
+
+.vk-map-main h3 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.6rem, 2.8vw, 2.25rem);
+  line-height: 1.2;
+}
+
+.vk-map-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Hero: tiêu đề bên trái, ba mốc kinh đô nối bằng nét chấm bên phải */
+.vk-map-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  align-items: end;
+  gap: clamp(2rem, 6vw, 5rem);
+  padding-block: clamp(2.5rem, 5vw, 4.25rem) clamp(2rem, 4vw, 3.25rem);
+}
+
+.vk-map-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 1.1rem;
+  color: var(--vk-son);
+  font: var(--vk-weight-semibold) var(--vk-type-label)/1.5 var(--vk-sans);
+}
+
+.vk-map-kicker::before {
+  content: "";
+  width: 2.25rem;
+  height: 1px;
+  background: currentColor;
+}
+
+.vk-map-hero h1 {
+  margin: 0;
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) clamp(2.75rem, 6.5vw, 5.25rem)/1.1 var(--vk-serif);
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.vk-map-lead {
+  max-width: 46ch;
+  margin: 1.25rem 0 0;
+  color: var(--vk-text-muted);
+  font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+  line-height: var(--vk-leading-body);
+}
+
+.vk-map-route ol {
+  --route-col: 4.25rem;
+  --route-gap: 2.25rem;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vk-map-route ol::before {
+  content: "";
+  position: absolute;
+  top: 1.6rem;
+  bottom: 1.6rem;
+  left: calc(var(--route-col) + var(--route-gap) / 2);
+  border-left: 2px dotted var(--vk-gold-deep);
+}
+
+.vk-map-route li {
+  position: relative;
+}
+
+.vk-map-route li::after {
+  content: "";
+  position: absolute;
+  top: 1.45rem;
+  left: calc(var(--route-col) + var(--route-gap) / 2 + 1px);
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--vk-son);
+  box-shadow: 0 0 0 4px var(--vk-paper);
+  transform: translateX(-50%);
+}
+
+.vk-map-route a {
+  display: grid;
+  grid-template-columns: var(--route-col) minmax(0, 1fr);
+  column-gap: var(--route-gap);
+  align-items: baseline;
+  padding-block: 0.85rem;
+  color: var(--vk-text);
+  text-decoration: none;
+}
+
+.vk-map-route b {
+  color: var(--vk-son);
+  font: var(--vk-weight-medium) 1.75rem/1 var(--vk-serif);
+  text-align: right;
+}
+
+.vk-map-route strong,
+.vk-map-route small {
+  display: block;
+}
+
+.vk-map-route strong {
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) 1.3rem/1.3 var(--vk-serif);
+}
+
+.vk-map-route small {
+  margin-top: 0.15rem;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+  line-height: 1.5;
+}
+
+.vk-map-route a:hover {
+  color: var(--vk-text);
+}
+
+.vk-map-route a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Khu khám phá: tờ bản đồ bên trái, thông tin địa danh bên phải */
+.vk-map-explorer {
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+  border-block: var(--vk-stroke) solid var(--vk-border);
+  background: var(--vk-surface-muted);
+}
+
+.vk-map-explorer-head {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.vk-map-explorer-head p {
+  max-width: 34ch;
+  margin: 0;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-label);
+  line-height: 1.6;
+}
+
+.vk-map-status {
+  padding-block: 1.5rem;
+  color: var(--vk-text-muted);
+}
+
+.vk-map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 25rem);
+  align-items: start;
+  gap: clamp(2rem, 4vw, 3.5rem);
+}
+
+@media (max-width: 1199px) {
+  .vk-map-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vk-map-plate {
+    position: static;
+  }
+
+  .vk-map-panel {
+    max-width: 44rem;
+  }
+}
+
+.vk-map-layout[hidden],
+.vk-map-plate[hidden],
+.vk-map-unplaced[hidden],
+.vk-map-note[hidden],
+#map-diagram[hidden] {
+  display: none;
+}
+
+.vk-map-layout--list {
+  grid-template-columns: minmax(0, 40rem);
+}
+
+.vk-map-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--vk-text);
+  font-size: var(--vk-type-label);
+  line-height: 1.6;
+}
+
+.vk-map-plate {
+  margin: 0;
+}
+
+.vk-map-plate svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.vk-map-plate figcaption {
+  display: grid;
+  gap: 0.35rem;
+  max-width: 62ch;
+  margin-top: 1rem;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+  line-height: 1.6;
+}
+
+.vk-map-picker label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--vk-text-muted);
+  font: var(--vk-weight-semibold) var(--vk-type-caption)/1.4 var(--vk-sans);
+}
+
+.vk-map-picker select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.65rem 2.75rem 0.65rem 1rem;
+  border: var(--vk-stroke) solid var(--vk-border-strong);
+  border-radius: var(--vk-radius-sm);
+  background: var(--vk-white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23661B1B' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 1rem center;
+  color: var(--vk-text);
+  font: var(--vk-weight-medium) 1.0625rem/1.4 var(--vk-serif);
+  appearance: none;
+}
+
+.vk-map-details {
+  margin-top: 1.75rem;
+}
+
+.vk-map-figure-frame {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: var(--vk-paper-aged);
+}
+
+.vk-map-figure-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vk-map-details figcaption {
+  display: grid;
+  gap: 0.25rem;
+  margin-top: 0.65rem;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+  line-height: 1.55;
+}
+
+.vk-map-details-body h3 {
+  margin: 1.5rem 0 0.6rem;
+}
+
+.vk-map-figure + .vk-map-details-body h3,
+.vk-map-details > .vk-map-figure + .vk-map-details-body h3 {
+  margin-top: 1.25rem;
+}
+
+.vk-map-summary {
+  max-width: 52ch;
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: var(--vk-leading-reading);
+}
+
+.vk-map-location {
+  max-width: 52ch;
+  margin: 0.9rem 0 0;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+  line-height: 1.6;
+}
+
+.vk-map-location a,
+.vk-map-credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.vk-map-location a:hover,
+.vk-map-credit a:hover {
+  color: var(--vk-link-hover);
+}
+
+.vk-map-detail-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  margin-top: 0.5rem;
+  color: var(--vk-action);
+  font: var(--vk-weight-semibold) 1rem/1.4 var(--vk-sans);
+  text-underline-offset: 0.25em;
+}
+
+.vk-map-detail-link:hover {
+  color: var(--vk-action-hover);
+  text-decoration: underline;
+}
+
+.vk-map-unplaced {
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: var(--vk-stroke) solid var(--vk-border);
+}
+
+.vk-map-unplaced h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.2rem;
+}
+
+.vk-map-unplaced p {
+  max-width: 48ch;
+  margin: 0;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+  line-height: 1.6;
+}
+
+.vk-map-unplaced-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vk-map-unplaced-button {
+  min-height: 44px;
+  padding: 0.4rem 1.1rem;
+  border: var(--vk-stroke) solid var(--vk-border-strong);
+  border-radius: var(--vk-radius-pill);
+  background: transparent;
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) 1rem/1.3 var(--vk-serif);
+  cursor: pointer;
+  transition: background-color var(--vk-motion-fast) var(--vk-ease), color var(--vk-motion-fast) var(--vk-ease);
+}
+
+.vk-map-unplaced-button:hover {
+  background: var(--vk-paper-aged);
+}
+
+.vk-map-unplaced-button[aria-pressed="true"] {
+  border-color: var(--vk-son-deep);
+  background: var(--vk-son-deep);
+  color: var(--vk-text-inverse);
+}
+
+/* Các phần tử vẽ trên bản đồ */
+.map-field {
+  fill: var(--vk-paper);
+}
+
+.map-frame {
+  fill: none;
+  stroke: var(--vk-earth);
+  stroke-width: 1;
+  pointer-events: none;
+}
+
+.map-river {
+  fill: none;
+  stroke: var(--vk-river);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.map-river--1 {
+  stroke-width: 2.6;
+}
+
+.map-river--2 {
+  stroke-width: 1.5;
+  stroke-opacity: 0.9;
+}
+
+.map-river--3 {
+  stroke-width: 1;
+  stroke-opacity: 0.7;
+}
+
+.map-water-label,
+.map-region,
+.map-scale text,
+.map-label,
+.map-label-year,
+.map-lens-title {
+  paint-order: stroke;
+  stroke: var(--vk-paper);
+  stroke-linejoin: round;
+  stroke-width: 4px;
+}
+
+.map-water-label {
+  fill: color-mix(in srgb, var(--vk-river) 72%, var(--vk-ink));
+  font: italic 500 12.5px var(--vk-serif);
+  letter-spacing: 0.04em;
+}
+
+.map-water-label--lens {
+  font-size: 11.5px;
+}
+
+.map-region {
+  fill: color-mix(in srgb, var(--vk-earth) 62%, var(--vk-ink));
+  font: italic 400 15px var(--vk-serif);
+  letter-spacing: 0.06em;
+}
+
+.map-region--water {
+  fill: color-mix(in srgb, var(--vk-river) 80%, var(--vk-ink));
+  stroke: none;
+}
+
+.map-scale path {
+  fill: none;
+  stroke: var(--vk-ink-soft);
+  stroke-width: 1.2;
+}
+
+.map-scale text {
+  fill: var(--vk-ink-soft);
+  font: 500 10px var(--vk-sans);
+  stroke-width: 3px;
+}
+
+.map-lens-field {
+  fill: var(--vk-paper);
+}
+
+.map-lake {
+  fill: color-mix(in srgb, var(--vk-river) 22%, var(--vk-paper));
+  stroke: color-mix(in srgb, var(--vk-river) 65%, var(--vk-paper));
+  stroke-width: 0.8;
+}
+
+.map-lens-river {
+  fill: none;
+  stroke: color-mix(in srgb, var(--vk-river) 28%, var(--vk-paper));
+  stroke-width: 14;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.map-lens-ring {
+  fill: none;
+  stroke: var(--vk-son-deep);
+  stroke-width: 1.5;
+}
+
+.map-lens-leader {
+  fill: none;
+  stroke: var(--vk-son-deep);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+.map-lens-title {
+  fill: var(--vk-son-deep);
+  font: italic 500 13px var(--vk-serif);
+}
+
+.map-lens-seal {
+  fill: var(--vk-son);
+}
+
+[data-selected="true"] > .map-lens-seal {
+  fill: var(--vk-son-deep);
+}
+
+.map-marker,
+.map-lens-anchor {
+  cursor: pointer;
+  outline: none;
+}
+
+.map-marker-hit {
+  fill: transparent;
+}
+
+.map-marker-focus {
+  fill: none;
+  stroke: var(--vk-focus);
+  stroke-width: 3;
+  opacity: 0;
+}
+
+.map-marker:focus-visible .map-marker-focus {
+  opacity: 1;
+}
+
+.map-thumb-base {
+  fill: var(--vk-paper-aged);
+}
+
+.map-thumb-ring {
+  fill: none;
+  stroke: var(--vk-son);
+  stroke-width: 2.5;
+  transition: stroke-width var(--vk-motion-fast) var(--vk-ease);
+}
+
+.map-marker:hover .map-thumb-ring {
+  stroke-width: 3.5;
+}
+
+[data-selected="true"] > .map-thumb-ring {
+  stroke: var(--vk-son-deep);
+  stroke-width: 4.5;
+}
+
+.map-marker-ring {
+  fill: var(--vk-paper);
+  stroke: var(--vk-son);
+  stroke-width: 1.5;
+  transition: stroke-width var(--vk-motion-fast) var(--vk-ease), fill var(--vk-motion-fast) var(--vk-ease);
+}
+
+.map-marker-dot {
+  fill: var(--vk-son);
+}
+
+.map-marker:hover .map-marker-ring {
+  stroke-width: 2.6;
+}
+
+[data-selected="true"] > .map-marker-ring {
+  fill: var(--vk-gold-soft);
+  stroke: var(--vk-son-deep);
+  stroke-width: 2.6;
+}
+
+[data-selected="true"] > .map-marker-dot {
+  fill: var(--vk-son-deep);
+}
+
+.map-label {
+  fill: var(--vk-ink);
+  font: var(--vk-weight-semibold) 16px var(--vk-serif);
+}
+
+.map-lens .map-label {
+  font-size: 12.5px;
+  font-weight: var(--vk-weight-medium);
+}
+
+.map-label-year {
+  fill: var(--vk-son);
+  font: 700 12px var(--vk-sans);
+  letter-spacing: 0.05em;
+}
+
+[data-selected="true"] > .map-label {
+  fill: var(--vk-son-deep);
+}
+
+/* Bản đồ Việt Nam toàn cảnh */
+.map-overview-sea {
+  fill: color-mix(in srgb, var(--vk-river) 16%, var(--vk-paper));
+}
+
+.map-overview-land {
+  fill: color-mix(in srgb, var(--vk-paper-aged) 55%, var(--vk-paper));
+  stroke: var(--vk-line);
+  stroke-width: 0.6;
+  stroke-linejoin: round;
+}
+
+.map-overview-home {
+  fill: var(--vk-paper);
+  stroke: var(--vk-earth);
+  stroke-width: 0.9;
+  stroke-linejoin: round;
+}
+
+.map-overview-island {
+  fill: var(--vk-ink-soft);
+}
+
+.map-overview-label,
+.map-overview-city {
+  paint-order: stroke;
+  stroke: var(--vk-paper);
+  stroke-linejoin: round;
+  stroke-width: 3px;
+}
+
+.map-overview-label {
+  fill: var(--vk-ink-soft);
+  font: 400 10.5px var(--vk-sans);
+  letter-spacing: 0.02em;
+}
+
+.map-overview-label--home {
+  fill: var(--vk-ink);
+  font: italic 500 10.5px var(--vk-serif);
+  stroke: color-mix(in srgb, var(--vk-river) 16%, var(--vk-paper));
+}
+
+.map-overview-label--water {
+  fill: color-mix(in srgb, var(--vk-river) 80%, var(--vk-ink));
+  font: italic 500 14px var(--vk-serif);
+  letter-spacing: 0.08em;
+  stroke: none;
+}
+
+.map-overview-city-dot {
+  fill: var(--vk-ink);
+  stroke: var(--vk-paper);
+  stroke-width: 1;
+}
+
+.map-overview-city {
+  fill: var(--vk-ink);
+  font: 600 11.5px var(--vk-sans);
+}
+
+.map-overview-focus {
+  fill: color-mix(in srgb, var(--vk-son) 14%, transparent);
+  stroke: var(--vk-son);
+  stroke-width: 1.6;
+}
+
+.map-overview-leader {
+  fill: none;
+  stroke: var(--vk-son-deep);
+  stroke-width: 0.8;
+  stroke-dasharray: 3 3;
+  opacity: 0.7;
+}
+
+.map-overview-title {
+  fill: var(--vk-son-deep);
+  font: italic 500 14px var(--vk-serif);
+}
+
+/* Ba kinh đô */
+.vk-map-capitals {
+  padding-block: clamp(3.5rem, 8vw, 7rem) clamp(2rem, 4vw, 3rem);
+}
+
+.vk-map-section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: end;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  margin-bottom: clamp(2rem, 5vw, 4rem);
+}
+
+.vk-map-section-head p {
+  max-width: 46ch;
+  margin: 0;
+  color: var(--vk-text-muted);
+  font-size: 1.0625rem;
+  line-height: var(--vk-leading-body);
+}
+
+.vk-map-era {
+  display: grid;
+  grid-template-columns: clamp(9rem, 20vw, 15rem) minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 3rem);
+  padding-block: clamp(2rem, 4vw, 3.5rem);
+  border-top: var(--vk-stroke) solid var(--vk-border);
+  scroll-margin-top: 6rem;
+}
+
+.vk-map-year {
+  margin: 0;
+  color: var(--vk-son);
+  font: var(--vk-weight-medium) clamp(3.25rem, 7vw, 6.5rem)/0.9 var(--vk-serif);
+  letter-spacing: -0.03em;
+}
+
+.vk-map-era > .vk-map-year {
+  position: sticky;
+  top: 7rem;
+  align-self: start;
+}
+
+.vk-map-year--small {
+  margin-bottom: 0.5rem;
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+}
+
+.vk-map-era-body {
+  display: grid;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  min-width: 0;
+}
+
+.vk-map-era-text p,
+.vk-map-battle-text p:not(.vk-map-year),
+.vk-map-battle-head p:not(.vk-map-year),
+.vk-map-sub-text p:not(.vk-map-year) {
+  max-width: 56ch;
+  margin: 0 0 0.9rem;
+  font-size: 1.0625rem;
+  line-height: var(--vk-leading-reading);
+}
+
+.vk-map-era-text p + p {
+  color: var(--vk-text-muted);
+}
+
+.vk-map-aside {
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-label);
+}
+
+.vk-map-focus {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--vk-action);
+  font: var(--vk-weight-semibold) var(--vk-type-label)/1.4 var(--vk-sans);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  cursor: pointer;
+}
+
+.vk-map-focus[hidden] {
+  display: none;
+}
+
+.vk-map-focus::after {
+  content: " ↑";
+}
+
+.vk-map-focus:hover {
+  color: var(--vk-action-hover);
+}
+
+.vk-map-gallery {
+  display: grid;
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.vk-map-gallery--hoalu {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: end;
+}
+
+.vk-map-gallery--thanglong {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: start;
+}
+
+.vk-map-sub {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  margin-top: clamp(0.5rem, 2vw, 1.5rem);
+  padding-top: clamp(1.75rem, 4vw, 3rem);
+  border-top: var(--vk-stroke) dotted var(--vk-gold-deep);
+  scroll-margin-top: 6rem;
+}
+
+.vk-map-figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.vk-map-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--vk-paper-aged);
+}
+
+.vk-map-figure--wide img {
+  max-height: 34rem;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.vk-map-figure--plate img {
+  background: var(--vk-white);
+}
+
+.vk-map-figure figcaption {
+  display: grid;
+  gap: 0.25rem;
+  max-width: 62ch;
+  margin-top: 0.65rem;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+  line-height: 1.55;
+}
+
+.vk-map-credit {
+  font-size: 0.8125rem;
+}
+
+.vk-map-credit--note {
+  color: var(--vk-son-deep);
+  font-weight: var(--vk-weight-semibold);
+}
+
+/* Dòng sông và chiến địa */
+.vk-map-rivers {
+  padding-block: clamp(3.5rem, 8vw, 7rem);
+  border-block: var(--vk-stroke) solid var(--vk-border);
+  background: var(--vk-surface-muted);
+}
+
+.vk-map-battle {
+  display: grid;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  padding-block: clamp(2rem, 4vw, 3.5rem);
+  border-top: var(--vk-stroke) solid var(--vk-border);
+  scroll-margin-top: 6rem;
+}
+
+.vk-map-battle-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas: "year text" "title text";
+  align-items: end;
+  column-gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.vk-map-battle-head .vk-map-year {
+  grid-area: year;
+}
+
+.vk-map-battle-head h3 {
+  grid-area: title;
+}
+
+.vk-map-battle-head p:not(.vk-map-year) {
+  grid-area: text;
+  margin: 0;
+}
+
+.vk-map-plates {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: start;
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.vk-map-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.vk-map-battle--pair {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.vk-map-battle--flip {
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+}
+
+/* Nhiều lớp tên */
+.vk-map-names-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: clamp(2rem, 6vw, 5rem);
+  padding-block: clamp(3.5rem, 8vw, 6.5rem);
+  scroll-margin-top: 6rem;
+}
+
+.vk-map-names-copy p {
+  max-width: 44ch;
+  margin: 1.25rem 0 0;
+  color: var(--vk-text-muted);
+  font-size: 1.0625rem;
+  line-height: var(--vk-leading-body);
+}
+
+.vk-map-names-head,
+.vk-map-names-table dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  column-gap: 1.5rem;
+}
+
+.vk-map-names-head {
+  margin: 0;
+  padding-bottom: 0.6rem;
+  border-bottom: var(--vk-stroke) solid var(--vk-border-strong);
+  color: var(--vk-text-muted);
+  font: var(--vk-weight-semibold) var(--vk-type-caption)/1.4 var(--vk-sans);
+}
+
+.vk-map-names-table dl {
+  margin: 0;
+}
+
+.vk-map-names-table dl > div {
+  align-items: baseline;
+  padding-block: 1rem;
+  border-bottom: var(--vk-stroke) solid var(--vk-border);
+}
+
+.vk-map-names-table dt {
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) 1.35rem/1.3 var(--vk-serif);
+}
+
+.vk-map-names-table dd {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Nguồn */
+.vk-map-sources {
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+  border-top: var(--vk-stroke) solid var(--vk-border);
+  scroll-margin-top: 6rem;
+}
+
+.vk-map-sources h2 {
+  font-size: 1.6rem;
+}
+
+.vk-map-sources-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 3rem);
+  margin-top: 1.5rem;
+}
+
+.vk-map-sources h3 {
+  margin: 0 0 0.75rem;
+  color: var(--vk-text);
+  font: var(--vk-weight-semibold) var(--vk-type-label)/1.4 var(--vk-sans);
+}
+
+.vk-map-sources ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vk-map-sources li {
+  margin-bottom: 0.6rem;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+  line-height: 1.55;
+}
+
+.vk-map-sources a {
+  color: var(--vk-link);
+  text-underline-offset: 0.2em;
+}
+
+.vk-map-sources a:hover {
+  color: var(--vk-link-hover);
+}
+
+/* Chủ đề tiếp theo */
+.vk-map-next {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(1.5rem, 4vw, 3rem);
+  padding-block: 1rem clamp(2.5rem, 5vw, 4rem);
+}
+
+.vk-map-next-link {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-top: var(--vk-stroke) solid var(--vk-border);
+  color: var(--vk-text);
+  text-decoration: none;
+}
+
+.vk-map-next-link strong,
+.vk-map-next-link small {
+  display: block;
+}
+
+.vk-map-next-link strong {
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) 1.25rem/1.3 var(--vk-serif);
+}
+
+.vk-map-next-link small {
+  margin-top: 0.35rem;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+  line-height: 1.6;
+}
+
+.vk-map-next-link > span:last-child {
+  color: var(--vk-action);
+  font-size: 1.4rem;
+}
+
+.vk-map-next-link:hover {
+  color: var(--vk-text);
+}
+
+.vk-map-next-link:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+@media (max-width: 900px) {
+  .vk-map-hero-inner,
+  .vk-map-layout,
+  .vk-map-section-head,
+  .vk-map-gallery--hoalu,
+  .vk-map-gallery--thanglong,
+  .vk-map-sub,
+  .vk-map-plates,
+  .vk-map-battle--pair,
+  .vk-map-battle--flip,
+  .vk-map-names-inner,
+  .vk-map-sources-grid,
+  .vk-map-next {
+    grid-template-columns: 1fr;
+  }
+
+  .vk-map-explorer-head {
+    flex-direction: column;
+    align-items: start;
+    gap: 0.75rem;
+  }
+
+  .vk-map-plate {
+    position: static;
+  }
+
+  .vk-map-plate svg {
+    max-height: none;
+  }
+
+  .vk-map-era {
+    grid-template-columns: 1fr;
+  }
+
+  .vk-map-era > .vk-map-year {
+    position: static;
+  }
+
+  .vk-map-battle-head {
+    grid-template-columns: 1fr;
+    grid-template-areas: "year" "title" "text";
+  }
+
+  .vk-map-battle-head p:not(.vk-map-year) {
+    margin-top: 0.75rem;
+  }
+
+  .vk-map-gallery--hoalu {
+    align-items: start;
+  }
+
+  .vk-map-gallery--hoalu .vk-map-figure--plate,
+  .vk-map-plates-side {
+    max-width: 26rem;
+  }
+
+  .vk-map-battle--pair .vk-map-battle-text {
+    order: -1;
+  }
+}
+
+@media (max-width: 700px) {
+  .vk-map-container {
+    width: calc(100% - 48px);
+  }
+
+  .vk-map-route ol {
+    --route-col: 4rem;
+    --route-gap: 1.75rem;
+  }
+
+  .vk-map-route b {
+    font-size: 1.5rem;
+  }
+
+  .vk-map-photos {
+    grid-template-columns: 1fr;
+  }
+
+  .vk-map-names-head,
+  .vk-map-names-table dl > div {
+    grid-template-columns: 1fr;
+    row-gap: 0.15rem;
+  }
+
+  .vk-map-names-head {
+    display: none;
+  }
+
+  .map-label {
+    font-size: 22px;
+    stroke-width: 5px;
+  }
+
+  .map-lens .map-label {
+    font-size: 14.5px;
+    stroke-width: 4px;
+  }
+
+  .map-label-year {
+    font-size: 16px;
+  }
+
+  .map-water-label {
+    font-size: 16px;
+  }
+
+  .map-water-label--lens {
+    font-size: 13.5px;
+  }
+
+  .map-region {
+    font-size: 19px;
+  }
+
+  .map-scale text {
+    font-size: 14px;
+  }
+
+  .map-overview-label,
+  .map-overview-label--home {
+    font-size: 15px;
+  }
+
+  .map-overview-label--water {
+    font-size: 19px;
+  }
+
+  .map-overview-city {
+    font-size: 17px;
+  }
+
+  .map-overview-title {
+    font-size: 19px;
+  }
+
+  .map-lens-title {
+    font-size: 17px;
+  }
+}

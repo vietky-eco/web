@@ -1,7 +1,9 @@
 {
   "description": "Điểm đại diện theo tọa độ di sản hiện nay; không biểu diễn toàn bộ địa danh hay ranh giới lịch sử.",
   "points": [
+    { "placeId": "plc0001", "name": "Quần thể danh thắng Tràng An (có Cố đô Hoa Lư)", "latitude": 20.256667, "longitude": 105.896389, "source": "https://whc.unesco.org/en/list/1438/maps/", "coordinateText": "20°15′24″B, 105°53′47″Đ" },
     { "placeId": "plc0002", "name": "Khu trung tâm Hoàng thành Thăng Long", "latitude": 21.03752, "longitude": 105.838623, "source": "https://whc.unesco.org/en/list/1328/maps/", "coordinateText": "21°02′15.072″B, 105°50′19.043″Đ" },
-    { "placeId": "plc0005", "name": "Thành Nội, Thành nhà Hồ", "latitude": 20.078056, "longitude": 105.604722, "source": "https://whc.unesco.org/en/list/1358/maps/", "coordinateText": "20°04′41″B, 105°36′17″Đ" }
+    { "placeId": "plc0005", "name": "Thành Nội, Thành nhà Hồ", "latitude": 20.078056, "longitude": 105.604722, "source": "https://whc.unesco.org/en/list/1358/maps/", "coordinateText": "20°04′41″B, 105°36′17″Đ" },
+    { "placeId": "plc0006", "name": "Văn Miếu – Quốc Tử Giám", "latitude": 21.02861, "longitude": 105.83556, "source": "https://en.wikipedia.org/wiki/Temple_of_Literature,_Hanoi", "coordinateText": "21°01′43″B, 105°50′08″Đ" }
   ]
 }

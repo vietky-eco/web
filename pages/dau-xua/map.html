@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Lịch sử qua không gian địa lý" />
+  <meta name="description" content="Kinh đô, dòng sông và chiến địa giai đoạn 968–1400 đặt trên một tờ bản đồ" />
   <meta name="theme-color" content="#E1CFB8" />
   <title>Bản đồ lịch sử | Việt Ký</title>
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Bản đồ lịch sử | Việt Ký" />
-  <meta property="og:description" content="Lịch sử qua không gian địa lý" />
+  <meta property="og:description" content="Kinh đô, dòng sông và chiến địa giai đoạn 968–1400 đặt trên một tờ bản đồ" />
   <meta property="og:url" content="https://vietky.tdmdev.top/dau-xua/ban-do" />
   <meta property="og:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
   <meta property="og:locale" content="vi_VN" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bản đồ lịch sử | Việt Ký" />
-  <meta name="twitter:description" content="Lịch sử qua không gian địa lý" />
+  <meta name="twitter:description" content="Kinh đô, dòng sông và chiến địa giai đoạn 968–1400 đặt trên một tờ bản đồ" />
   <meta name="twitter:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
 
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
@@ -32,23 +32,305 @@
   <link rel="stylesheet" href="/css/components/footer.css" />
   <link rel="stylesheet" href="/css/components/scroll-progress.css" />
   <link rel="stylesheet" href="/css/components/back-to-top.css" />
+  <link rel="stylesheet" href="/css/pages/information.css" />
   <link rel="stylesheet" href="/css/pages/map.css" />
 </head>
-<body id="top">
+<body id="top" class="vk-info-page vk-map-page">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="map-main">
-    <header class="map-intro"><p class="map-label">DẤU XƯA / ĐỊA DANH</p><h1>Đi tìm dấu xưa<br /><em>qua địa danh.</em></h1><p>Chọn một địa danh để đọc câu chuyện và tìm hiểu những dấu mốc gắn với nơi ấy.</p></header>
-    <section class="map-explorer" aria-labelledby="map-title">
-      <div class="map-heading"><div><p class="map-label">KHÁM PHÁ ĐỊA DANH</p><h2 id="map-title">Những nơi lưu dấu lịch sử</h2></div><p>Các điểm được đặt theo tọa độ di sản hiện nay. Bản đồ không mô tả ranh giới lịch sử.</p></div>
-      <div id="map-status" class="map-status" role="status">Đang tải địa danh…</div>
-      <div id="map-content" class="map-layout" hidden>
-        <div class="map-surface"><h3>Bản đồ tọa độ địa danh</h3><p id="map-coordinate-status" class="map-coordinate-status" role="status" hidden></p><svg id="map-diagram" viewBox="0 0 720 430" role="group" aria-label="Bản đồ tọa độ các điểm di sản, dùng phím Tab để chọn"></svg><p>Trục là kinh độ và vĩ độ; điểm đại diện cho di sản hiện nay, không phải phạm vi toàn bộ địa danh. Không dùng để đo khoảng cách.</p></div>
-        <div class="map-side"><label for="map-place-select">Chọn địa danh</label><select id="map-place-select"></select><div id="map-details" class="map-details" aria-live="polite"></div></div>
+  <main id="main-content" class="vk-map-main">
+    <header class="vk-map-hero">
+      <div class="vk-map-container vk-map-hero-inner">
+        <div class="vk-map-hero-copy">
+          <p class="vk-map-kicker">Dấu xưa</p>
+          <h1>Bản đồ lịch sử</h1>
+          <p class="vk-map-lead">Từ năm 968 đến năm 1400, kinh đô của đất nước dời từ Hoa Lư ra Thăng Long rồi về Tây Đô. Chọn một nơi trên bản đồ để xem vị trí, hình ảnh và câu chuyện gắn với nó.</p>
+        </div>
+        <nav class="vk-map-route" aria-label="Ba kinh đô theo thứ tự thời gian">
+          <ol>
+            <li><a href="#hoa-lu"><b>968</b><span><strong>Hoa Lư</strong><small>Kinh đô thời Đinh và Tiền Lê</small></span></a></li>
+            <li><a href="#thang-long"><b>1010</b><span><strong>Thăng Long</strong><small>Vua Lý Thái Tổ chuyển kinh đô</small></span></a></li>
+            <li><a href="#tay-do"><b>1400</b><span><strong>Tây Đô</strong><small>Hồ Quý Ly lập nhà Hồ</small></span></a></li>
+          </ol>
+        </nav>
       </div>
-      <noscript><p>Cần bật JavaScript để chọn địa danh. Bạn có thể xem <a href="/dau-xua/dia-danh">danh mục địa danh</a>.</p></noscript>
-      <p class="map-more"><a href="/dau-xua/dia-danh">Xem danh mục địa danh →</a></p>
+    </header>
+
+    <section class="vk-map-explorer" id="kham-pha" aria-labelledby="map-title">
+      <div class="vk-map-container">
+        <div class="vk-map-explorer-head">
+          <h2 id="map-title">Vị trí các địa danh</h2>
+          <p>Các điểm được đặt theo tọa độ di sản hiện nay. Bản đồ không mô tả ranh giới lịch sử.</p>
+        </div>
+        <div id="map-status" class="vk-map-status" role="status">Đang tải địa danh…</div>
+        <div id="map-content" class="vk-map-layout" hidden>
+          <p id="map-coordinate-status" class="vk-map-note" role="status" hidden></p>
+          <figure id="map-plate" class="vk-map-plate">
+            <svg id="map-diagram" viewBox="0 0 534 750" role="group" aria-label="Bản đồ các địa danh, dùng phím Tab để chọn"></svg>
+            <figcaption>
+              <span>Khung đỏ trên bản đồ Việt Nam là vùng được phóng to ở bản đồ chi tiết. Đường biên là lãnh thổ Việt Nam ngày nay, không phải cương vực Đại Việt thời 968–1400.</span>
+              <span>Địa hình, sông và hồ ở bản đồ phóng to là hiện trạng ngày nay, giúp hình dung ba vùng đất: núi đá Tràng An, đồng bằng sông Hồng và vùng ven sông Mã. Dòng chảy và bờ biển thời đó có thể đã khác.</span>
+              <span>Biên giới và đảo: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Địa hình: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">Terrain Tiles</a> (nguồn SRTM, ETOPO1). Sông và hồ: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Những người đóng góp OpenStreetMap</a>, ODbL.</span>
+            </figcaption>
+          </figure>
+          <div class="vk-map-panel">
+            <div class="vk-map-picker">
+              <label for="map-place-select">Chọn địa danh</label>
+              <select id="map-place-select"></select>
+            </div>
+            <p id="map-announce" class="vk-map-sr-only" role="status"></p>
+            <div id="map-details" class="vk-map-details"></div>
+            <div id="map-unplaced" class="vk-map-unplaced" hidden></div>
+          </div>
+        </div>
+        <noscript><p class="vk-map-note">Cần bật JavaScript để chọn địa danh trên bản đồ. Bạn có thể xem <a href="/dau-xua/dia-danh">danh mục địa danh</a>.</p></noscript>
+      </div>
     </section>
+
+    <section class="vk-map-capitals" id="ba-kinh-do" aria-labelledby="capitals-title">
+      <div class="vk-map-container">
+        <div class="vk-map-section-head">
+          <h2 id="capitals-title">Kinh đô dời qua ba vùng đất</h2>
+          <p>Mỗi lần đặt kinh đô gắn với một thời kỳ và một vùng đất khác nhau: núi đá Hoa Lư, đồng bằng sông Hồng và vùng đất Thanh Hóa.</p>
+        </div>
+
+        <article class="vk-map-era" id="hoa-lu" aria-labelledby="hoa-lu-title">
+          <p class="vk-map-year" aria-hidden="true">968</p>
+          <div class="vk-map-era-body">
+            <div class="vk-map-era-text">
+              <h3 id="hoa-lu-title">Hoa Lư</h3>
+              <p>Hoa Lư là kinh đô của Đại Cồ Việt dưới thời Đinh và Tiền Lê. Năm 1010, vua Lý Thái Tổ dời đô từ Hoa Lư ra Thăng Long.</p>
+              <p>Trước khi Đại Cồ Việt được lập năm 968, đất nước ở vào thời các sứ quân; lược đồ bên cạnh minh họa vị trí tương đối của họ.</p>
+              <button type="button" class="vk-map-focus" data-map-focus="plc0001" hidden>Xem trên bản đồ</button>
+            </div>
+            <div class="vk-map-gallery vk-map-gallery--hoalu">
+              <figure class="vk-map-figure vk-map-figure--lead">
+                <img src="/assets/img/img0001.webp" width="1280" height="853" loading="lazy" decoding="async" alt="Cổng đá mái nhiều tầng ở lối Đông Môn của khu di tích Cố đô Hoa Lư" />
+                <figcaption>
+                  <span>Cổng Đông Môn tại khu di tích Cố đô Hoa Lư, Ninh Bình. Ảnh chụp hiện đại.</span>
+                  <span class="vk-map-credit">Ảnh: lumoplank · CC0 1.0 · <a href="https://commons.wikimedia.org/wiki/File:Ninh_Binh_-_NinhBinh1659.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+                </figcaption>
+              </figure>
+              <figure class="vk-map-figure vk-map-figure--plate">
+                <img src="/assets/img/img0003.webp" width="960" height="677" loading="lazy" decoding="async" alt="Lược đồ đánh dấu các sứ quân, trong đó có Trần Lãm, Kiều Công Hãn và Đỗ Cảnh Thạc." />
+                <figcaption>
+                  <span>Lược đồ minh họa vị trí tương đối của các sứ quân cuối thời Ngô.</span>
+                  <span class="vk-map-credit">Hình: Ctmt, Lưu Ly chỉnh đường nét · Phạm vi công cộng · <a href="https://commons.wikimedia.org/wiki/File:Map_of_12_Warlords_in_Anarchy_of_the_12_Warlords.svg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+
+        <article class="vk-map-era" id="thang-long" aria-labelledby="thang-long-title">
+          <p class="vk-map-year" aria-hidden="true">1010</p>
+          <div class="vk-map-era-body">
+            <div class="vk-map-era-text">
+              <h3 id="thang-long-title">Thăng Long</h3>
+              <p>Thăng Long là nơi vua Lý Thái Tổ chuyển kinh đô đến năm 1010. Địa danh này cũng gắn với diễn biến cuộc kháng chiến chống Mông Cổ năm 1258 dưới thời Trần.</p>
+              <button type="button" class="vk-map-focus" data-map-focus="plc0002" hidden>Xem trên bản đồ</button>
+            </div>
+            <div class="vk-map-gallery vk-map-gallery--thanglong">
+              <figure class="vk-map-figure">
+                <img src="/assets/img/img0016.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Cổng Đoan Môn với năm vòm cửa đá trong khu di tích Hoàng thành Thăng Long, Hà Nội" />
+                <figcaption>
+                  <span>Đoan Môn trong khu di tích Hoàng thành Thăng Long, Hà Nội. Ảnh chụp hiện đại.</span>
+                  <span class="vk-map-credit">Ảnh: Phan Minh Tuấn · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:%C4%90oan_M%C3%B4n%2C_Ho%C3%A0ng_th%C3%A0nh_Th%C4%83ng_Long%2C_H%C3%A0_N%E1%BB%99i_001.JPG" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+                </figcaption>
+              </figure>
+              <figure class="vk-map-figure vk-map-figure--plate">
+                <img src="/assets/img/img0019.webp" width="1280" height="613" loading="lazy" decoding="async" alt="Sơ đồ minh họa cấu trúc các vòng thành và sông ngòi quanh kinh thành Thăng Long thời Lý" />
+                <figcaption>
+                  <span>Sơ đồ minh họa cấu trúc kinh thành Thăng Long thời Lý.</span>
+                  <span class="vk-map-credit">Hình: Giakhanh2108 · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Thanglong.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="vk-map-sub" id="van-mieu" role="group" aria-labelledby="van-mieu-title">
+              <figure class="vk-map-figure">
+                <img src="/assets/img/img0039.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Khuê Văn Các trong quần thể di tích Văn Miếu – Quốc Tử Giám, Hà Nội" />
+                <figcaption>
+                  <span>Khuê Văn Các trong khu di tích Văn Miếu – Quốc Tử Giám tại Hà Nội. Ảnh chụp hiện đại.</span>
+                  <span class="vk-map-credit">Ảnh: Christophe95 · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Constellation_of_Literature_pavilion_(Temple_of_Literature,_Hanoi).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+                </figcaption>
+              </figure>
+              <div class="vk-map-sub-text">
+                <p class="vk-map-year vk-map-year--small" aria-hidden="true">1070</p>
+                <h3 id="van-mieu-title">Văn Miếu</h3>
+                <p>Văn Miếu được khởi dựng năm 1070 dưới triều Lý Thánh Tông để thờ Khổng Tử và các bậc tiên hiền, tiên nho. Di tích nằm phía nam kinh thành Thăng Long.</p>
+                <p class="vk-map-aside">Kiến trúc hiện còn không phải lúc nào cũng cùng niên đại với lần khởi dựng.</p>
+                <button type="button" class="vk-map-focus" data-map-focus="plc0006" hidden>Xem trên bản đồ</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="vk-map-era" id="tay-do" aria-labelledby="tay-do-title">
+          <p class="vk-map-year" aria-hidden="true">1400</p>
+          <div class="vk-map-era-body">
+            <div class="vk-map-era-text">
+              <h3 id="tay-do-title">Thành Tây Đô</h3>
+              <p>Thành Tây Đô ở Thanh Hóa được xây dựng năm 1397 và được chọn làm kinh đô khi Hồ Quý Ly lập nhà Hồ năm 1400.</p>
+              <button type="button" class="vk-map-focus" data-map-focus="plc0005" hidden>Xem trên bản đồ</button>
+            </div>
+            <figure class="vk-map-figure vk-map-figure--wide">
+              <img src="/assets/img/img0038.webp" width="1200" height="800" loading="lazy" decoding="async" alt="Cổng vòm đá khối lớn tại khu di tích Thành nhà Hồ (Thành Tây Đô), Thanh Hóa" />
+              <figcaption>
+                <span>Cổng Nam khu di tích Thành nhà Hồ (Thành Tây Đô) tại Thanh Hóa. Ảnh chụp hiện đại.</span>
+                <span class="vk-map-credit">Ảnh: Loi Nguyen Duc · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Ho_dynasty%27s_citadel,_Vietnam.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="vk-map-rivers" id="song-va-chien-dia" aria-labelledby="rivers-title">
+      <div class="vk-map-container">
+        <div class="vk-map-section-head">
+          <h2 id="rivers-title">Những dòng sông làm chiến địa</h2>
+          <p>Ba địa danh gắn với sông nước trong các cuộc kháng chiến: Bạch Đằng, Như Nguyệt và Đông Bộ Đầu. Các nơi này chưa có tọa độ đại diện được đối chiếu nguồn nên chưa được đánh dấu trên bản đồ.</p>
+        </div>
+
+        <article class="vk-map-battle" id="bach-dang" aria-labelledby="bach-dang-title">
+          <div class="vk-map-battle-head">
+            <p class="vk-map-year vk-map-year--small" aria-hidden="true">981 và 1288</p>
+            <h3 id="bach-dang-title">Sông Bạch Đằng</h3>
+            <p>Sông Bạch Đằng gắn với các cuộc kháng chiến chống Tống năm 981 và chống Nguyên năm 1288. Trận đánh năm 1288 do Trần Hưng Đạo chỉ huy.</p>
+          </div>
+          <div class="vk-map-plates">
+            <figure class="vk-map-figure vk-map-figure--plate vk-map-plates-main">
+              <img src="/assets/img/img0028.webp" width="1440" height="919" loading="lazy" decoding="async" alt="Lược đồ chiến trường sông Bạch Đằng năm 1288 bằng tiếng Việt, chỉ hướng rút quân của quân Nguyên từ Vạn Kiếp qua sông Đá Bạch, núi Tràng Kênh, Trúc Động xuống tuyến cọc và cửa Nam Triệu cùng các mũi mai phục nhà Trần" />
+              <figcaption>
+                <span>Lược đồ tuyến rút quân của quân Nguyên từ Vạn Kiếp qua sông Đá Bạch tới trận địa cọc và các mũi phục binh của quân dân nhà Trần trên sông Bạch Đằng năm 1288. Lược đồ tái dựng hiện đại.</span>
+                <span class="vk-map-credit">Hình: Lưu Ly · CC BY 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Battle_of_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_1288_map_vi.png" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <figure class="vk-map-figure vk-map-figure--plate vk-map-plates-side">
+              <img src="/assets/img/img0027.webp" width="1098" height="1140" loading="lazy" decoding="async" alt="Bản đồ khu vực thể hiện các mũi tiến quân đường bộ và đường thủy của quân Mông - Nguyên vào Đại Việt qua Vạn Kiếp và vùng cửa biển Đông Bắc giai đoạn 1257–1288" />
+              <figcaption>
+                <span>Lược đồ các hướng tiến quân đường bộ và đường thủy trong ba cuộc chiến tranh Mông - Nguyên (1257–1288), trong đó mũi 1287–1288 hướng về Vạn Kiếp và vùng ven biển Đông Bắc. Bản đồ tái dựng hiện đại.</span>
+                <span class="vk-map-credit">Hình: Akinneyfluorse · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Mongol_invasion_of_vietnam_(map).png" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="vk-map-photos">
+            <figure class="vk-map-figure">
+              <img src="/assets/img/img0015.webp" width="1280" height="960" loading="lazy" decoding="async" alt="Toàn cảnh mặt nước và vùng bờ sông tại khu vực cửa sông Bạch Đằng hiện nay" />
+              <figcaption>
+                <span>Khu vực cửa sông Bạch Đằng, một trong những địa bàn chiến sự năm 981. Ảnh chụp hiện đại.</span>
+                <span class="vk-map-credit">Ảnh: Viethavvh · Phạm vi công cộng · <a href="https://commons.wikimedia.org/wiki/File:Cua_song_Bach_Dang.JPG" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+            <figure class="vk-map-figure">
+              <img src="/assets/img/img0021.webp" width="1280" height="853" loading="lazy" decoding="async" alt="Bức tranh trưng bày trong bảo tàng mô tả chiến thuyền quân Nguyên mắc kẹt và bốc cháy giữa trận địa cọc nhọn trên sông Bạch Đằng năm 1288" />
+              <figcaption>
+                <span>Tranh trưng bày diễn biến trận chiến thắng quân Nguyên trên sông Bạch Đằng năm 1288 tại Bảo tàng Lịch sử Thành phố Hồ Chí Minh. Tư liệu trưng bày hiện đại, không phải hiện vật thế kỷ XIII.</span>
+                <span class="vk-map-credit">Ảnh: Gary Todd · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Bach_Dang_River_Victory_over_Mongols,_1288_(9980691453).jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="vk-map-battle vk-map-battle--pair" id="nhu-nguyet" aria-labelledby="nhu-nguyet-title">
+          <figure class="vk-map-figure">
+            <img src="/assets/img/img0040.webp" width="1200" height="900" loading="lazy" decoding="async" alt="Dòng sông Cầu (sông Như Nguyệt xưa) chảy qua vùng đồng bằng Bắc Bộ" />
+            <figcaption>
+              <span>Khúc sông Cầu (gắn với tên gọi sông Như Nguyệt trong sử sách). Ảnh chụp hiện đại.</span>
+              <span class="vk-map-credit">Ảnh: Bùi Thế Tâm · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Song_Cau_ThoHa_Xom1.JPG" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></span>
+            </figcaption>
+          </figure>
+          <div class="vk-map-battle-text">
+            <p class="vk-map-year vk-map-year--small" aria-hidden="true">1077</p>
+            <h3 id="nhu-nguyet-title">Sông Như Nguyệt</h3>
+            <p>Sông Như Nguyệt, gắn với sông Cầu, là nơi Lý Thường Kiệt tổ chức phòng tuyến chống quân Tống năm 1077.</p>
+          </div>
+        </article>
+
+        <article class="vk-map-battle vk-map-battle--pair vk-map-battle--flip" id="dong-bo-dau" aria-labelledby="dong-bo-dau-title">
+          <div class="vk-map-battle-text">
+            <p class="vk-map-year vk-map-year--small" aria-hidden="true">1258</p>
+            <h3 id="dong-bo-dau-title">Đông Bộ Đầu</h3>
+            <p>Đông Bộ Đầu là địa điểm quân Trần phản công quân Mông Cổ năm 1258, trong quá trình giành lại Thăng Long.</p>
+          </div>
+          <figure class="vk-map-figure">
+            <img src="/assets/img/img0041.webp" width="1200" height="670" loading="lazy" decoding="async" alt="Tranh minh họa bến sông Đông Bộ Đầu bên sông Hồng với chiến thuyền nhà Trần gần kinh thành Thăng Long" />
+            <figcaption>
+              <span>Tranh minh họa biên tập bến Đông Bộ Đầu gắn với trận phản công giành lại Thăng Long năm 1258.</span>
+              <span class="vk-map-credit">Hình: Minh họa biên tập Việt Ký · Tư liệu minh họa dự án</span>
+              <span class="vk-map-credit vk-map-credit--note">Tranh minh họa của dự án, không phải tư liệu lịch sử.</span>
+            </figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="vk-map-names" id="ten-goi" aria-labelledby="names-title">
+      <div class="vk-map-container vk-map-names-inner">
+        <div class="vk-map-names-copy">
+          <h2 id="names-title">Một nơi, nhiều lớp tên</h2>
+          <p>Tên trong sử sách và tên di tích ngày nay không luôn trùng nhau. Bản đồ này đặt điểm ở di tích hiện còn, nên chỉ là điểm đại diện cho cả một vùng rộng hơn.</p>
+        </div>
+        <div class="vk-map-names-table">
+          <p class="vk-map-names-head" aria-hidden="true"><span>Tên trong sử sách</span><span>Tên ngày nay</span></p>
+          <dl>
+            <div><dt>Hoa Lư</dt><dd>Cố đô Hoa Lư, trong Quần thể danh thắng Tràng An, Ninh Bình</dd></div>
+            <div><dt>Thăng Long</dt><dd>Khu trung tâm Hoàng thành Thăng Long, Hà Nội</dd></div>
+            <div><dt>Thành Tây Đô</dt><dd>Thành nhà Hồ, Thanh Hóa</dd></div>
+            <div><dt>Sông Như Nguyệt</dt><dd>Sông Cầu</dd></div>
+            <div><dt>Văn Miếu</dt><dd>Văn Miếu – Quốc Tử Giám, Hà Nội</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="vk-map-sources" id="nguon" aria-labelledby="sources-title">
+      <div class="vk-map-container">
+        <h2 id="sources-title">Nguồn và ghi chú</h2>
+        <div class="vk-map-sources-grid">
+          <div>
+            <h3>Phần chữ</h3>
+            <ul>
+              <li><a href="https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html" target="_blank" rel="noopener noreferrer">Nhà Đinh với sự nghiệp thống nhất đất nước</a>, Bảo tàng Lịch sử quốc gia</li>
+              <li><a href="https://baotanglichsu.vn/vi/Articles/3098/14210/nhung-vua-chua-djanh-tran-sieu-djang-trong-su-viet-2.html" target="_blank" rel="noopener noreferrer">Những vua chúa đánh trận siêu đẳng trong sử Việt (2)</a>, Bảo tàng Lịch sử quốc gia</li>
+              <li><a href="https://hoangthanhthanglong.vn/ly-thai-to-nguoi-con-tinh-than-cua-phat-giao-vi-vua-khai-mo-thang-long/" target="_blank" rel="noopener noreferrer">Lý Thái Tổ: Vị vua khai mở Thăng Long</a>, Trung tâm Bảo tồn di sản Thăng Long – Hà Nội</li>
+              <li><a href="https://baotanglichsu.vn/VI/Articles/3098/14320/tran-thai-tong-vi-vua-djau-tien-trong-trieu-tran-1225-1400.html" target="_blank" rel="noopener noreferrer">Trần Thái Tông: Vị vua đầu tiên trong triều Trần (1225–1400)</a>, Bảo tàng Lịch sử quốc gia</li>
+              <li><a href="https://vanmieu.gov.vn/vi/inner-temple" target="_blank" rel="noopener noreferrer">Văn Miếu – Quốc Tử Giám: Khu nội tự</a>, Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám</li>
+              <li><a href="https://baotanglichsu.vn/vi/Articles/3096/8882/suc-manh-thuy-quan-qua-cac-vuong-trieu-djai-viet-ky-2.html" target="_blank" rel="noopener noreferrer">Sức mạnh thủy quân qua các vương triều Đại Việt (kỳ 2)</a>, Bảo tàng Lịch sử quốc gia</li>
+              <li><a href="https://baotanglichsu.vn/vi/Articles/2001/66590/10-tran-thuy-chien-kinh-djien-trong-su-viet-2.html" target="_blank" rel="noopener noreferrer">10 trận thủy chiến kinh điển trong sử Việt (2)</a>, Bảo tàng Lịch sử quốc gia</li>
+              <li><a href="https://baotanglichsu.vn/VI/Articles/3098/13166/ho-quy-ly-va-nhung-cai-cach-lon-ve-kinh-te.html" target="_blank" rel="noopener noreferrer">Hồ Quý Ly và những cải cách lớn về kinh tế</a>, Bảo tàng Lịch sử quốc gia</li>
+              <li><a href="https://baotanglichsu.vn/VI/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiv-djau-the-ky-xv.html" target="_blank" rel="noopener noreferrer">Những cải cách của Hồ Quý Ly cuối thế kỷ XIV – đầu XV</a>, Bảo tàng Lịch sử quốc gia</li>
+              <li><a href="https://whc.unesco.org/en/list/1358/" target="_blank" rel="noopener noreferrer">Citadel of the Ho Dynasty</a>, UNESCO World Heritage Centre</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Tọa độ các điểm</h3>
+            <ul>
+              <li><a href="https://whc.unesco.org/en/list/1438/maps/" target="_blank" rel="noopener noreferrer">Quần thể danh thắng Tràng An</a>, UNESCO World Heritage Centre</li>
+              <li><a href="https://whc.unesco.org/en/list/1328/maps/" target="_blank" rel="noopener noreferrer">Khu trung tâm Hoàng thành Thăng Long</a>, UNESCO World Heritage Centre</li>
+              <li><a href="https://whc.unesco.org/en/list/1358/maps/" target="_blank" rel="noopener noreferrer">Thành nhà Hồ</a>, UNESCO World Heritage Centre</li>
+              <li><a href="https://en.wikipedia.org/wiki/Temple_of_Literature,_Hanoi" target="_blank" rel="noopener noreferrer">Temple of Literature, Hanoi</a>, Wikipedia</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Nền bản đồ và hình ảnh</h3>
+            <ul>
+              <li><a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a> (phạm vi công cộng): biên giới các nước và vị trí đảo ở quần đảo Hoàng Sa, Trường Sa trên bản đồ Việt Nam toàn cảnh.</li>
+              <li><a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener noreferrer">Terrain Tiles</a> (AWS Open Data; nguồn gồm SRTM và ETOPO1): địa hình và biển trên bản đồ. <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener noreferrer">Ghi công dữ liệu</a>.</li>
+              <li>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Những người đóng góp OpenStreetMap</a> (ODbL 1.0): sông ngòi và các hồ ở Hà Nội.</li>
+              <li>Mỗi ảnh ghi tác giả, giấy phép và liên kết nguồn ngay dưới chú thích. Ảnh chụp hiện đại cho thấy di tích ngày nay, không phải cảnh thời xưa.</li>
+              <li>Các lược đồ và sơ đồ là tái dựng hiện đại, dùng để minh họa chứ không phải bản đồ đo vẽ đương thời.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="vk-map-next vk-map-container" aria-label="Tiếp tục khám phá">
+      <a class="vk-map-next-link" href="/dau-xua/dia-danh"><span><strong>Địa danh lịch sử</strong><small>Đọc từng địa danh trong danh mục.</small></span><span aria-hidden="true">→</span></a>
+      <a class="vk-map-next-link" href="/dau-xua/hien-vat"><span><strong>Hiện vật lịch sử</strong><small>Khám phá lịch sử qua những dấu vết vật chất.</small></span><span aria-hidden="true">→</span></a>
+    </nav>
   </main>
   <div class="back-to-top-anchor"></div>
   <div id="site-footer"></div>
