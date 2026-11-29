@@ -15,13 +15,13 @@
 }
 
 .vk-info-eyebrow {
-  margin: 0 0 12px;
+  margin: 0 0 var(--vk-space-3);
   color: var(--vk-action);
   font-size: 14px;
 }
 
 .vk-info-main h1 {
-  margin: 0 0 24px;
+  margin: 0 0 var(--vk-space-4);
   font: 700 var(--vk-type-h1)/1.25 var(--vk-serif);
 }
 

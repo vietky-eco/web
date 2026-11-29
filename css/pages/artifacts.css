@@ -22,7 +22,7 @@
 }
 
 .vk-artifacts-breadcrumb {
-  margin-bottom: var(--vk-space-4);
+  margin-bottom: var(--vk-space-6);
   font-size: var(--vk-type-caption);
   color: var(--vk-text-muted);
 }
@@ -75,7 +75,7 @@
 }
 
 .vk-artifacts-title {
-  margin: var(--vk-space-2) 0;
+  margin: var(--vk-space-3) 0;
   color: var(--vk-ink);
   font-family: var(--vk-serif);
   font-size: clamp(2rem, 3.8vw, 3rem);
@@ -88,7 +88,7 @@
   margin: 0;
   color: var(--vk-text-muted);
   font-size: var(--vk-type-body);
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 .vk-artifacts-search-wrap {

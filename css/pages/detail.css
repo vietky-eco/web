@@ -833,31 +833,6 @@
   object-fit: contain;
 }
 
-.vk-detail-page--immersive .vk-detail-reading {
-  counter-reset: vk-chapter;
-}
-
-.vk-detail-page--immersive .vk-detail-context,
-.vk-detail-page--immersive .vk-detail-prose section[id] {
-  counter-increment: vk-chapter;
-}
-
-.vk-detail-page--immersive .vk-detail-context .vk-detail-section-heading h2::before,
-.vk-detail-page--immersive .vk-detail-prose section[id] .vk-detail-section-heading h2::before {
-  content: "Phần " counter(vk-chapter, upper-roman) " · ";
-  color: var(--vk-son);
-  font-size: 0.72em;
-  font-weight: var(--vk-weight-semibold);
-  letter-spacing: var(--vk-tracking-label);
-  text-transform: uppercase;
-  vertical-align: 0.08em;
-}
-
-.vk-detail-page--artifact .vk-detail-context .vk-detail-section-heading h2::before,
-.vk-detail-page--artifact .vk-detail-prose section[id] .vk-detail-section-heading h2::before {
-  content: none;
-}
-
 @media (min-width: 768px) {
   .vk-immersive-spread {
     grid-template-columns: minmax(0, 1.25fr) minmax(240px, 0.9fr);
@@ -1419,15 +1394,5 @@
     justify-self: end;
     align-self: center;
     width: 100%;
-  }
-}
-
-@media (min-width: 1040px) {
-  .vk-detail-page--person.vk-detail-page--sidebar .vk-detail-reading:has(.vk-detail-contents:not([hidden])) .vk-detail-contents {
-    padding: var(--vk-space-4);
-    border: var(--vk-stroke) solid var(--vk-border);
-    border-inline-start: 3px solid var(--vk-son);
-    border-radius: 2px;
-    background: var(--vk-panel-surface);
   }
 }
