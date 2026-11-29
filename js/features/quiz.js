@@ -46,9 +46,15 @@ export function createQuizSession(input) {
       score: answers.reduce((total, answer, i) => total + Number(answer === quiz.questions[i].correctIndex), 0),
       question: question ? { id: question.id, text: question.question, options: [...question.options] } : null,
       selected: answered ? selected : null,
+      review: complete ? quiz.questions.map((item, i) => ({
+        id: item.id, question: item.question, selected: item.options[answers[i]],
+        correctAnswer: item.options[item.correctIndex], correct: answers[i] === item.correctIndex,
+        explanation: item.explanation, entityId: item.entityId,
+      })) : null,
       feedback: answered ? {
         correct: selected === question.correctIndex,
         correctIndex: question.correctIndex,
+        correctAnswer: question.options[question.correctIndex],
         explanation: question.explanation,
         entityId: question.entityId,
         sourceIds: [...question.sourceIds],

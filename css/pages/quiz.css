@@ -32,3 +32,14 @@
 .quiz-result { margin: 1rem 0; color: var(--vk-son); font: 600 2rem var(--vk-serif); }
 .quiz-return { margin-top: 2rem; font-size: .85rem; font-weight: 700; }
 @media (max-width: 480px) { .quiz-primary { width: 100%; } .quiz-top { align-items: start; } }
+.quiz-review { margin-top: 3rem; }
+.quiz-review-title { margin: 0 0 1rem; font: 600 1.8rem/1.25 var(--vk-serif); }
+.quiz-review-list { margin: 0; padding-left: 1.5rem; }
+.quiz-review-item { padding: 1.25rem 0; border-top: 1px solid var(--vk-border); line-height: 1.7; overflow-wrap: anywhere; }
+.quiz-review-item::marker { color: var(--vk-son); font-weight: 700; }
+.quiz-review-item h4 { margin: 0; font: 600 1.35rem/1.3 var(--vk-serif); }
+.quiz-review-item p { margin: .5rem 0; }
+.quiz-review-result { color: var(--vk-son); font-size: var(--vk-type-label); font-weight: 700; }
+.quiz-main :focus-visible { outline: 2px solid var(--vk-focus); outline-offset: 4px; }
+
+.quiz-draft-notice { margin: 0 0 1.5rem; padding: .8rem 1rem; background: var(--vk-surface-muted); font-size: var(--vk-type-label); line-height: 1.6; }
