@@ -388,3 +388,8 @@
   }
   .period-scroll .period strong { white-space:normal; text-wrap:balance; }
 }
+
+.timeline-page-warning { margin: 1rem 0 1.5rem; padding: 1rem 1.25rem; background: var(--vk-surface-muted); line-height: var(--vk-leading-reading); }
+.timeline-page-warning p { margin: 0 0 .75rem; }
+.timeline-page-warning button { min-height: 44px; padding: .5rem .9rem; border: 1px solid var(--vk-action); background: transparent; color: var(--vk-action); font: inherit; font-weight: 600; cursor: pointer; }
+.timeline-page-warning button:focus-visible { outline: 2px solid var(--vk-focus); outline-offset: 3px; }
