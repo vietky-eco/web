@@ -762,7 +762,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0027"
   },
   {
     "id": "per0002",
@@ -772,7 +773,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0028"
   },
   {
     "id": "per0003",
@@ -782,7 +784,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0029"
   },
   {
     "id": "per0004",
@@ -792,7 +795,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0030"
   },
   {
     "id": "plc0001",
