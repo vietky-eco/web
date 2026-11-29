@@ -5,10 +5,13 @@ import {
   loadSlugIndex,
 } from "../core/detail-routes.js";
 import { renderArticle } from "../engine/article-renderer.js";
+import { renderStoryLinks } from "../components/story-links.js";
 import { initArticleContents } from "../components/article-contents.js";
 import { initArticleGlossary } from "../components/article-glossary.js";
 import { initArticleAudio, isValidArticleAudio } from "../components/article-audio.js";
 import { initArticleStages, isValidStageExplorer } from "../components/article-stages.js";
+import { initArticleDiscussion } from "../components/article-discussion.js";
+import { DEMO_ADMIN_EVENT_ID, getDemoPublished } from "../core/demo-posts.js";
 
 const CATEGORIES = {
   "/chuyen-su/su-kien": ["Sự kiện lịch sử", "CHUYỆN SỬ"],
@@ -209,11 +212,26 @@ async function initDetail() {
   try {
     const { id, index, path } = await resolveRoute();
     const entity = await loadContent(id);
-    const article = entity.articleId
-      ? await loadContent(entity.articleId)
-      : null;
-    if (article && article.entityId !== entity.id) {
-      throw new Error("Bài viết không khớp với tư liệu đang mở.");
+    const demoPost = entity.id === DEMO_ADMIN_EVENT_ID ? getDemoPublished(entity.id) : null;
+    const displayEntity = demoPost ? { ...entity, title: demoPost.title } : entity;
+    let article = null;
+    let articleUnavailable = false;
+    if (demoPost) {
+      article = {
+        entityId: entity.id,
+        title: demoPost.title,
+        sections: [{ id: "demo-article", heading: "Nội dung bài viết", body: demoPost.content }],
+      };
+    } else if (entity.articleId) {
+      try {
+        article = await loadContent(entity.articleId);
+        if (article.entityId !== entity.id) {
+          article = null;
+          articleUnavailable = true;
+        }
+      } catch {
+        articleUnavailable = true;
+      }
     }
     const relatedIds = new Set((entity.related ?? []).map(item => item.targetId));
     const personIds = [...new Set(entity.personIds ?? [])]
@@ -237,7 +255,7 @@ async function initDetail() {
       href: detailPath(item.targetId, pathsById),
     }));
     const articleElement = document.getElementById("detail-article");
-    renderArticle(articleElement, entity, article, {
+    renderArticle(articleElement, displayEntity, article, {
       sources,
       related,
       people: people.filter(person => person?.type === "person" && person.title)
@@ -246,6 +264,27 @@ async function initDetail() {
       sectionImages: images,
       meta: periodMeta,
     });
+    if (demoPost) {
+      const badge = document.createElement("span");
+      badge.id = "detail-demo-badge";
+      badge.className = "vk-detail-demo-badge";
+      badge.textContent = "Bài viết demo";
+      document.getElementById("detail-eyebrow").after(badge);
+    }
+    if (articleUnavailable) {
+      const notice = document.createElement("div");
+      notice.className = "vk-detail-recovery";
+      notice.setAttribute("role", "status");
+      const message = document.createElement("p");
+      message.textContent = "Không tải được bài viết đầy đủ. Bạn vẫn có thể đọc tóm tắt và xem các nguồn bên dưới.";
+      const retry = document.createElement("button");
+      retry.type = "button";
+      retry.textContent = "Tải lại bài viết";
+      retry.addEventListener("click", () => location.reload());
+      notice.append(message, retry);
+      articleElement.querySelector("#detail-summary").after(notice);
+      articleElement.querySelector("#detail-content .vk-detail-empty")?.remove();
+    }
     if (entity.type === "culture" && ["phong-tuc", "tin-nguong", "nghe-thuat", "le-hoi", "di-tich"].includes(entity.categoryId) && entity.status !== "published") {
       const notice = document.createElement("p");
       notice.className = "vk-detail-draft-notice";
@@ -268,13 +307,14 @@ async function initDetail() {
       article?.presentation === "immersive",
     );
     updateCategory(path, id);
-    document.title = `${entity.title} | Việt Ký`;
+    document.title = `${displayEntity.title} | Việt Ký`;
     document.querySelector('meta[name="description"]').content =
       entity.summary || entity.title;
     document.getElementById("detail-breadcrumb-current").textContent =
-      entity.title;
+      displayEntity.title;
     articleElement.hidden = false;
     document.getElementById("detail-back").hidden = false;
+    renderStoryLinks(articleElement, entity, article);
     initArticleContents(articleElement);
     if (article?.glossary?.length) {
       articleElement.classList.add("vk-detail-article--glossary");
@@ -289,6 +329,7 @@ async function initDetail() {
     if (isValidStageExplorer(article?.stageExplorer)) {
       initArticleStages(articleElement, article.stageExplorer, images);
     }
+    initArticleDiscussion(articleElement, entity.id);
   } catch (error) {
     showError(error);
   } finally {

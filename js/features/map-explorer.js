@@ -8,6 +8,9 @@ export function projectCoordinates(longitude, latitude) {
 export function getPlaceNodes(records, references) {
   const byId = new Map(records.filter(record => record.type === "place").map(record => [record.id, record]));
   return references.flatMap(reference => {
+    if (!reference || typeof reference !== "object" ||
+        typeof reference.name !== "string" || !reference.name.trim() ||
+        typeof reference.coordinateText !== "string" || !reference.coordinateText.trim()) return [];
     const place = byId.get(reference.placeId);
     const position = projectCoordinates(reference.longitude, reference.latitude);
     return place && position ? [{ ...place, ...position, reference }] : [];

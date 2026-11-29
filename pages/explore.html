@@ -34,32 +34,379 @@
   <link rel="stylesheet" href="/css/components/back-to-top.css" />
   <link rel="stylesheet" href="/css/pages/explore.css" />
 </head>
-<body id="top">
+<body id="top" class="vk-explore-body">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="explore-main">
-    <header class="explore-intro">
-      <p class="explore-label">VIỆT KÝ / KHÁM PHÁ</p>
-      <h1>Mỗi câu chuyện<br /><em>một lối bắt đầu.</em></h1>
-      <p>Đi theo dòng thời gian, hoặc chọn một chủ đề để tìm hiểu lịch sử và văn hóa Việt Nam.</p>
-      <nav class="explore-jump" aria-label="Cách khám phá"><a href="#thoi-ky">Theo thời kỳ <span aria-hidden="true">↗</span></a><a href="#chu-de">Theo chủ đề <span aria-hidden="true">↗</span></a><a href="/chuyen-su/dong-thoi-gian">Dòng thời gian <span aria-hidden="true">↗</span></a></nav>
-    </header>
-    <section class="explore-section" id="thoi-ky" aria-labelledby="period-title">
-      <div class="explore-heading"><div><p class="explore-label">THEO DÒNG LỊCH SỬ</p><h2 id="period-title">Những thời kỳ</h2></div><p>Đặt câu chuyện vào bối cảnh của từng thời đại.</p></div>
-      <div id="explore-periods" class="explore-groups" aria-live="polite"><p>Đang tải nội dung…</p></div>
-    </section>
-    <section class="explore-section explore-topics" id="chu-de" aria-labelledby="topic-title">
-      <div class="explore-heading"><div><p class="explore-label">THEO CHỦ ĐỀ</p><h2 id="topic-title">Điều bạn muốn tìm hiểu</h2></div><p>Gặp những con người, sự kiện và địa danh qua dữ liệu của Việt Ký.</p></div>
-      <div id="explore-topics" class="explore-groups" aria-live="polite"><p>Đang tải nội dung…</p></div>
-    </section>
-    <noscript><p class="explore-noscript">Bật JavaScript để xem các nhóm nội dung. Bạn vẫn có thể khám phá qua các liên kết bên dưới.</p></noscript>
-    <section class="explore-directory" aria-labelledby="directory-title"><div class="explore-directory-inner"><h2 id="directory-title">Tìm theo chuyên mục</h2>
-      <div class="explore-directory-grid">
-        <nav id="dau-xua" aria-label="Dấu xưa"><h3>Dấu xưa</h3><a href="/dau-xua/dia-danh">Địa danh lịch sử</a><a href="/dau-xua/di-tich">Di tích &amp; Kiến trúc</a><a href="/dau-xua/hien-vat">Hiện vật lịch sử</a><a href="/dau-xua/ban-do">Bản đồ lịch sử</a></nav>
-        <nav id="van-hoa" aria-label="Văn hóa"><h3>Văn hóa</h3><a href="/van-hoa/phong-tuc">Phong tục &amp; Tập quán</a><a href="/van-hoa/tin-nguong">Tín ngưỡng &amp; Tôn giáo</a><a href="/van-hoa/nghe-thuat">Nghệ thuật truyền thống</a><a href="/van-hoa/le-hoi">Lễ hội &amp; Đời sống</a></nav>
-        <nav id="chuyen-su" aria-label="Chuyện sử"><h3>Chuyện sử</h3><a href="/chuyen-su/dong-thoi-gian">Dòng thời gian</a><a href="/chuyen-su/cac-thoi-ky">Các thời kỳ</a><a href="/chuyen-su/su-kien">Sự kiện lịch sử</a><a href="/chuyen-su/nhan-vat">Nhân vật lịch sử</a></nav>
-      </div>
-    </div></section>
+
+  <main id="main-content" class="vk-explore-page">
+    <div class="vk-explore-container">
+      <nav class="vk-explore-breadcrumb" aria-label="Đường dẫn trang">
+        <ol>
+          <li><a href="/">Trang chủ</a></li>
+          <li><span class="vk-explore-sep" aria-hidden="true">/</span></li>
+          <li><span aria-current="page">Khám phá</span></li>
+        </ol>
+      </nav>
+
+      <header class="vk-exp-hero">
+        <div class="vk-exp-hero-copy">
+          <p class="vk-exp-eyebrow">CẨM NANG KHÁM PHÁ · ĐẠI VIỆT 968–1400</p>
+          <h1 class="vk-exp-title">Khám phá kho sử &amp; văn hóa Việt Ký</h1>
+          <p class="vk-exp-lead">
+            Bước vào không gian lưu giữ ký ức dân tộc qua ba mạch nội dung lớn — từ dấu tích kinh đô, bảo vật khảo cổ đến những biến cố và danh nhân kiến tạo nên bốn thế kỷ Đinh, Tiền Lê, Lý, Trần.
+          </p>
+
+          <nav class="vk-exp-jump" aria-label="Điều hướng nhanh chuyên mục">
+            <a class="vk-exp-jump-pill" href="#dau-xua">
+              <span class="vk-exp-jump-num" aria-hidden="true">01</span>
+              <span>Dấu xưa</span>
+            </a>
+            <a class="vk-exp-jump-pill" href="#van-hoa">
+              <span class="vk-exp-jump-num" aria-hidden="true">02</span>
+              <span>Văn hóa</span>
+            </a>
+            <a class="vk-exp-jump-pill" href="#chuyen-su">
+              <span class="vk-exp-jump-num" aria-hidden="true">03</span>
+              <span>Chuyện sử</span>
+            </a>
+            <a class="vk-exp-jump-pill" href="#tuyen-tap">
+              <span class="vk-exp-jump-num" aria-hidden="true">04</span>
+              <span>Tuyển tập nổi bật</span>
+            </a>
+          </nav>
+
+          <div class="vk-exp-hero-footer">
+            <blockquote class="vk-exp-epigraph">
+              <p>“Xem khắp đất Việt, chỉ nơi này là thắng địa; thật là chỗ tụ hội trọng yếu của bốn phương đất nước.”</p>
+              <footer>Lý Thái Tổ · Thiên đô chiếu (1010)</footer>
+            </blockquote>
+
+            <div class="vk-exp-starter" aria-label="Gợi ý bắt đầu khám phá">
+              <a class="vk-exp-starter-link" href="/chuyen-su/dong-thoi-gian">
+                <span class="vk-exp-starter-tag">Đọc theo niên đại</span>
+                <strong>Mở trục Dòng thời gian</strong>
+              </a>
+              <a class="vk-exp-starter-link" href="/dau-xua/hien-vat">
+                <span class="vk-exp-starter-tag">Xem bảo vật</span>
+                <strong>Phòng trưng bày Hiện vật</strong>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="vk-exp-lens" aria-label="Lăng kính bốn triều đại">
+          <div class="vk-exp-lens-tabs" role="tablist" aria-label="Chọn triều đại">
+            <button type="button" class="vk-exp-lens-tab is-active" role="tab" aria-selected="true" data-dynasty="per0001">
+              <span>Thời Đinh</span>
+              <small>968–980</small>
+            </button>
+            <button type="button" class="vk-exp-lens-tab" role="tab" aria-selected="false" data-dynasty="per0002">
+              <span>Tiền Lê</span>
+              <small>980–1009</small>
+            </button>
+            <button type="button" class="vk-exp-lens-tab" role="tab" aria-selected="false" data-dynasty="per0003">
+              <span>Thời Lý</span>
+              <small>1009–1225</small>
+            </button>
+            <button type="button" class="vk-exp-lens-tab" role="tab" aria-selected="false" data-dynasty="per0004">
+              <span>Thời Trần</span>
+              <small>1225–1400</small>
+            </button>
+          </div>
+
+          <div class="vk-exp-lens-stage" id="exp-lens-stage">
+            <figure class="vk-exp-lens-media">
+              <img id="exp-lens-img" src="/assets/img/img0006.webp" alt="Phong cảnh Hoa Lư" decoding="async" />
+              <span class="vk-exp-lens-seal" id="exp-lens-seal">968 – 980</span>
+              <figcaption class="vk-exp-image-caption" id="exp-lens-image-caption" hidden>Tranh minh họa</figcaption>
+            </figure>
+
+            <div class="vk-exp-lens-body">
+              <p class="vk-exp-lens-kicker" id="exp-lens-kicker">Cố đô Hoa Lư · Nhà Đinh</p>
+              <h2 class="vk-exp-lens-title" id="exp-lens-title">Thời Đinh (968–980)</h2>
+              <p class="vk-exp-lens-summary" id="exp-lens-summary">
+                Dẹp loạn mười hai sứ quân, dựng nước Đại Cồ Việt, mở nền tự chủ sau hàng nghìn năm Bắc thuộc.
+              </p>
+
+              <ul class="vk-exp-lens-highlights" id="exp-lens-highlights" aria-label="Tiêu điểm triều đại"></ul>
+
+              <div class="vk-exp-lens-actions">
+                <a class="vk-exp-lens-cta" id="exp-lens-timeline-link" href="/chuyen-su/dong-thoi-gian?period=per0001">
+                  Xem trên dòng thời gian <span aria-hidden="true">→</span>
+                </a>
+                <a class="vk-exp-lens-secondary" id="exp-lens-detail-link" href="/chi-tiet?id=per0001">
+                  Hồ sơ triều đại
+                </a>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </header>
+
+      <section id="dau-xua" class="vk-exp-pillar" aria-labelledby="dau-xua-heading">
+        <div class="vk-exp-pillar-head">
+          <span class="vk-exp-pillar-num" aria-hidden="true">01</span>
+          <div class="vk-exp-pillar-heading-wrap">
+            <p class="vk-exp-eyebrow">CHUYÊN MỤC ĐỊA CHÍ &amp; KHẢO CỔ</p>
+            <h2 id="dau-xua-heading" class="vk-exp-pillar-title">Dấu xưa</h2>
+            <p class="vk-exp-pillar-desc">
+              Theo dấu những vùng đất lịch sử, công trình kiến trúc, cổ vật triều đại và không gian địa lý qua thời gian.
+            </p>
+          </div>
+          <div class="vk-exp-pillar-emblem" data-vk-graphic="heritage" aria-hidden="true"></div>
+        </div>
+
+        <nav aria-label="Danh mục Dấu xưa">
+          <div class="vk-exp-pillar-grid" id="exp-grid-dau-xua">
+            <a class="vk-exp-channel vk-exp-channel--featured" href="/dau-xua/dia-danh" data-channel="dia-danh">
+              <figure class="vk-exp-channel-media">
+                <img src="/assets/img/img0001.webp" alt="Cổng Đông Môn tại Cố đô Hoa Lư" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="place" aria-hidden="true"></span>
+                </div>
+                <h3>Địa danh lịch sử</h3>
+                <p>Những vùng đất Hoa Lư, Thăng Long, Bạch Đằng, Vân Đồn và Tây Đô gắn liền với vận mệnh dân tộc.</p>
+                <span class="vk-exp-channel-go">Mở không gian địa danh <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+
+            <a class="vk-exp-channel vk-exp-channel--featured" href="/dau-xua/hien-vat" data-channel="hien-vat">
+              <figure class="vk-exp-channel-media">
+                <img src="/assets/img/img0005.webp" alt="Tiền Thái Bình Hưng Bảo thời Đinh" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="artifact" aria-hidden="true"></span>
+                </div>
+                <h3>Hiện vật lịch sử</h3>
+                <p>Gạch thành Đại Việt, tiền Thái Bình Hưng Bảo, cột kinh Phật, đầu phượng đất nung và cọc gỗ Bạch Đằng.</p>
+                <span class="vk-exp-channel-go">Tham quan bảo tàng số <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+
+            <a class="vk-exp-channel" href="/dau-xua/di-tich" data-channel="di-tich">
+              <figure class="vk-exp-channel-media">
+                <img src="/assets/img/img0039.webp" alt="Khuê Văn Các tại Văn Miếu – Quốc Tử Giám" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="architecture" aria-hidden="true"></span>
+                </div>
+                <h3>Di tích &amp; Kiến trúc</h3>
+                <p>Những công trình lưu dấu thời gian và dấu ấn quy hoạch kinh thành xưa.</p>
+                <span class="vk-exp-channel-go">Xem mục di tích <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+
+            <a class="vk-exp-channel" href="/dau-xua/ban-do" data-channel="ban-do">
+              <figure class="vk-exp-channel-media">
+                <img src="/assets/img/img0028.webp" alt="Lược đồ diễn biến trận Bạch Đằng năm 1288" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="map" aria-hidden="true"></span>
+                </div>
+                <h3>Bản đồ lịch sử</h3>
+                <p>Lịch sử qua không gian địa lý, cửa sông và các tuyến hành quân chiến lược.</p>
+                <span class="vk-exp-channel-go">Xem bản đồ sử <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </div>
+        </nav>
+      </section>
+
+      <section id="van-hoa" class="vk-exp-pillar" aria-labelledby="van-hoa-heading">
+        <div class="vk-exp-pillar-head">
+          <span class="vk-exp-pillar-num" aria-hidden="true">02</span>
+          <div class="vk-exp-pillar-heading-wrap">
+            <p class="vk-exp-eyebrow">CHUYÊN MỤC BẢN SẮC &amp; ĐỜI SỐNG</p>
+            <h2 id="van-hoa-heading" class="vk-exp-pillar-title">Văn hóa</h2>
+            <p class="vk-exp-pillar-desc">
+              Khám phá những nếp sống, niềm tin, kiến trúc nghệ thuật và sinh hoạt cộng đồng bồi đắp nên tâm thức Việt.
+            </p>
+          </div>
+          <div class="vk-exp-pillar-emblem" data-vk-graphic="culture" aria-hidden="true"></div>
+        </div>
+
+        <nav aria-label="Danh mục Văn hóa">
+          <div class="vk-exp-pillar-grid vk-exp-pillar-grid--four" id="exp-grid-van-hoa">
+            <a class="vk-exp-channel" href="/van-hoa/phong-tuc" data-channel="phong-tuc">
+              <figure class="vk-exp-channel-media">
+                <img src="/assets/img/img0013.webp" alt="Chính điện Đền thờ vua Lê Đại Hành tại Hoa Lư" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="custom" aria-hidden="true"></span>
+                </div>
+                <h3>Phong tục &amp; Tập quán</h3>
+                <p>Những nét đẹp trong nếp sống gia phong, canh tác và ứng xử cộng đồng người Việt.</p>
+                <span class="vk-exp-channel-go">Khám phá phong tục <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+
+            <a class="vk-exp-channel" href="/van-hoa/tin-nguong" data-channel="tin-nguong">
+              <figure class="vk-exp-channel-media">
+                <img src="/assets/img/img0009.webp" alt="Cột kinh Phật và hiện vật thời Đinh tại Hoa Lư" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="belief" aria-hidden="true"></span>
+                </div>
+                <h3>Tín ngưỡng &amp; Tôn giáo</h3>
+                <p>Dòng chảy Phật giáo, Đạo giáo, Nho học và tín ngưỡng bản địa qua các triều đại.</p>
+                <span class="vk-exp-channel-go">Xem tín ngưỡng <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+
+            <a class="vk-exp-channel" href="/van-hoa/nghe-thuat" data-channel="nghe-thuat">
+              <figure class="vk-exp-channel-media">
+                <img src="/assets/img/img0020.webp" alt="Đầu chim phượng đất nung thời Lý" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="art" aria-hidden="true"></span>
+                </div>
+                <h3>Nghệ thuật truyền thống</h3>
+                <p>Điêu khắc đất nung thời Lý, họa tiết rồng phượng, thư tịch cổ và mỹ thuật cung đình.</p>
+                <span class="vk-exp-channel-go">Xem nghệ thuật <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+
+            <a class="vk-exp-channel" href="/van-hoa/le-hoi" data-channel="le-hoi">
+              <figure class="vk-exp-channel-media">
+                <img src="/assets/img/img0008.webp" alt="Đền thờ vua Lê Đại Hành tại Cố đô Hoa Lư" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="festival" aria-hidden="true"></span>
+                </div>
+                <h3>Lễ hội &amp; Đời sống</h3>
+                <p>Lễ tịch điền khuyến nông và những sinh hoạt văn hóa lễ hội truyền thống lâu đời.</p>
+                <span class="vk-exp-channel-go">Xem lễ hội <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </div>
+        </nav>
+      </section>
+
+      <section id="chuyen-su" class="vk-exp-pillar" aria-labelledby="chuyen-su-heading">
+        <div class="vk-exp-pillar-head">
+          <span class="vk-exp-pillar-num" aria-hidden="true">03</span>
+          <div class="vk-exp-pillar-heading-wrap">
+            <p class="vk-exp-eyebrow">CHUYÊN MỤC BIÊN NIÊN &amp; NHÂN VẬT</p>
+            <h2 id="chuyen-su-heading" class="vk-exp-pillar-title">Chuyện sử</h2>
+            <p class="vk-exp-pillar-desc">
+              Kết nối những triều đại, cột mốc niên biểu, biến cố lịch sử và các bậc anh hùng lưu danh hậu thế.
+            </p>
+          </div>
+          <div class="vk-exp-pillar-emblem" data-vk-graphic="story" aria-hidden="true"></div>
+        </div>
+
+        <nav aria-label="Danh mục Chuyện sử">
+          <div class="vk-exp-pillar-grid" id="exp-grid-chuyen-su">
+            <a class="vk-exp-channel vk-exp-channel--featured" href="/chuyen-su/dong-thoi-gian" data-channel="dong-thoi-gian">
+              <figure class="vk-exp-channel-media">
+                <img src="/assets/img/img0041.webp" alt="Tranh minh họa bến Đông Bộ Đầu" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="timeline" aria-hidden="true"></span>
+                </div>
+                <h3>Dòng thời gian</h3>
+                <p>Cuộn trang sử theo trình tự niên đại từ năm 968 đến 1400 cùng trục sự kiện đan xen trực quan.</p>
+                <span class="vk-exp-channel-go">Mở dòng thời gian <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+
+            <a class="vk-exp-channel vk-exp-channel--featured" href="/chuyen-su/su-kien" data-channel="su-kien">
+              <figure class="vk-exp-channel-media">
+                <img src="/assets/img/img0042.webp" alt="Tranh minh họa đoàn thuyền chiến thời Tiền Lê năm 982" loading="lazy" decoding="async" />
+                <figcaption class="vk-exp-image-caption">Tranh minh họa</figcaption>
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="event" aria-hidden="true"></span>
+                </div>
+                <h3>Sự kiện lịch sử</h3>
+                <p>Tra cứu các chiến công giữ nước, biến cố triều chính và cải cách lớn kèm bộ lọc chủ đề &amp; triều đại.</p>
+                <span class="vk-exp-channel-go">Mở kho sự kiện <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+
+            <a class="vk-exp-channel" href="/chuyen-su/nhan-vat" data-channel="nhan-vat">
+              <figure class="vk-exp-channel-media vk-exp-channel-media--portrait">
+                <img src="/assets/img/img0036.webp" alt="Tranh minh họa Trần Quốc Tuấn (Trần Hưng Đạo)" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="person" aria-hidden="true"></span>
+                </div>
+                <h3>Nhân vật lịch sử</h3>
+                <p>Chân dung các bậc khai quốc, danh tướng và nhà cải cách định hình vận nước Đại Việt.</p>
+                <span class="vk-exp-channel-go">Gặp gỡ nhân vật <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+
+            <a class="vk-exp-channel" href="/chuyen-su/cac-thoi-ky" data-channel="cac-thoi-ky">
+              <figure class="vk-exp-channel-media">
+                <img src="/assets/img/img0019.webp" alt="Sơ đồ kinh thành Thăng Long thời Lý" loading="lazy" decoding="async" />
+              </figure>
+              <div class="vk-exp-channel-body">
+                <div class="vk-exp-channel-top">
+                  <span class="vk-exp-channel-icon" data-vk-graphic="period" aria-hidden="true"></span>
+                </div>
+                <h3>Các thời kỳ</h3>
+                <p>Bốn giai đoạn dựng nước và giữ nước từ thời Đinh, Tiền Lê, Lý đến nhà Trần.</p>
+                <span class="vk-exp-channel-go">Xem mục thời kỳ <span aria-hidden="true">→</span></span>
+              </div>
+            </a>
+          </div>
+        </nav>
+      </section>
+
+      <section id="tuyen-tap" class="vk-exp-showcase" aria-labelledby="tuyen-tap-heading">
+        <div class="vk-exp-showcase-head">
+          <div>
+            <p class="vk-exp-eyebrow">TUYỂN TẬP CHỌN LỌC TỪ KHO TƯ LIỆU</p>
+            <h2 id="tuyen-tap-heading" class="vk-exp-pillar-title">Những lát cắt tiêu biểu</h2>
+          </div>
+
+          <div class="vk-exp-showcase-filters" id="exp-showcase-filters" role="group" aria-label="Lọc tuyển tập nổi bật">
+            <button type="button" class="vk-exp-filter-btn is-active" data-collection="all" aria-pressed="true">Tất cả</button>
+            <button type="button" class="vk-exp-filter-btn" data-collection="place" aria-pressed="false">Kinh đô &amp; Địa danh</button>
+            <button type="button" class="vk-exp-filter-btn" data-collection="event" aria-pressed="false">Chiến công &amp; Dấu mốc</button>
+            <button type="button" class="vk-exp-filter-btn" data-collection="culture" aria-pressed="false">Bảo vật khảo cổ</button>
+            <button type="button" class="vk-exp-filter-btn" data-collection="person" aria-pressed="false">Danh nhân</button>
+          </div>
+        </div>
+
+        <div class="vk-exp-showcase-grid" id="exp-showcase-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="vk-exp-portal" aria-label="Tiện ích học tập và tra cứu chuyên sâu">
+        <a class="vk-exp-portal-card" href="/trac-nghiem">
+          <div class="vk-exp-portal-icon" data-vk-graphic="quiz" aria-hidden="true"></div>
+          <div class="vk-exp-portal-text">
+            <p class="vk-exp-eyebrow">THỬ THÁCH KIẾN THỨC</p>
+            <h3>Trắc nghiệm Sử Việt</h3>
+            <p>Ôn tập nhanh các mốc Đinh, Tiền Lê, Lý, Trần qua hệ thống câu hỏi kèm giải thích sử liệu.</p>
+          </div>
+          <span class="vk-exp-portal-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <a class="vk-exp-portal-card" href="/nguon-tu-lieu">
+          <div class="vk-exp-portal-icon" data-vk-graphic="sources" aria-hidden="true"></div>
+          <div class="vk-exp-portal-text">
+            <p class="vk-exp-eyebrow">BIÊN KHẢO &amp; CHÍNH SỬ</p>
+            <h3>Kho Nguồn tư liệu</h3>
+            <p>Tra cứu danh mục sử sách, văn bia và công trình khảo cổ làm căn cứ cho nội dung Việt Ký.</p>
+          </div>
+          <span class="vk-exp-portal-arrow" aria-hidden="true">→</span>
+        </a>
+      </section>
+    </div>
   </main>
 
   <div class="back-to-top-anchor"></div>

@@ -1,3 +1,4 @@
+import { showDirectoryRecovery, showFeaturedImage } from "../components/directory-recovery.js";
 import { loadCatalog } from "../core/catalog-loader.js";
 import { loadContent } from "../core/content-loader.js";
 import { detailPath, indexDetailPaths, loadSlugIndex } from "../core/detail-routes.js";
@@ -119,8 +120,7 @@ function renderFeatured(artifact) {
     material: "Tư liệu bảo tàng",
     repository: "Bảo tàng / Di tích",
   };
-  featuredImg.src = artifact.image?.path ? `/${artifact.image.path}` : "";
-  featuredImg.alt = artifact.image?.alt || artifact.title;
+  showFeaturedImage(featuredImg, artifact.image, artifact.title);
   if (artifact.image?.width && artifact.image?.height) {
     featuredImg.width = artifact.image.width;
     featuredImg.height = artifact.image.height;
@@ -284,10 +284,14 @@ async function initArtifactsPage() {
       image: imgById.get(item.coverImageId) ?? null,
     }));
 
+    const missing = loadedArtifacts.filter(item => !item).length + loadedPeriods.filter(item => !item).length;
+    if (missing) showDirectoryRecovery(countLabel, `Một số tư liệu (${missing}) chưa tải được; danh sách có thể chưa đầy đủ.`);
     buildFilterButtons();
     renderArtifacts();
   } catch {
-    countLabel.textContent = "Không thể tải danh sách hiện vật. Vui lòng tải lại trang.";
+    featuredWrap.hidden = true;
+    countLabel.textContent = "Không thể tải danh sách hiện vật.";
+    showDirectoryRecovery(countLabel, "Vui lòng thử tải lại danh sách.");
   }
 }
 

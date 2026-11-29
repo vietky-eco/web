@@ -58,13 +58,9 @@ function initComponents() {
       if (!header) throw new Error("Header không hợp lệ.");
       initHeader(header);
       markActivePage();
-      headerHost.dataset.searchReady = "ready";
-      document.dispatchEvent(new CustomEvent("vk:header-ready", { detail: { ready: true } }));
     }).catch(error => {
       console.error("Không tải được Header:", error);
       headerHost.innerHTML = '<a href="/">Việt Ký</a>';
-      headerHost.dataset.searchReady = "error";
-      document.dispatchEvent(new CustomEvent("vk:header-ready", { detail: { ready: false } }));
     });
   }
   loadComponent("site-footer", "footer.html").then(markActivePage)

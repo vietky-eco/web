@@ -379,6 +379,11 @@
   font-size: var(--vk-type-caption);
 }
 
+.vk-exp-showcase-message {
+  grid-column: 1 / -1;
+  color: var(--vk-text-muted);
+}
+
 .vk-exp-lens-seal {
   position: absolute;
   top: 14px;
