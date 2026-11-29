@@ -1,0 +1,1262 @@
+/* ============================================================
+   VIỆT KÝ — Chuyên mục Văn hóa (4 Trang Chuyên đề Độc lập)
+   Đồng bộ tuyệt đối với hệ thống giấy dó trắng ngà, đỏ son & vàng đồng.
+   ============================================================ */
+
+.vk-culture-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  color: var(--vk-text);
+  font-family: var(--vk-sans);
+}
+
+.vk-culture-page [hidden] {
+  display: none !important;
+}
+
+.vk-culture-main {
+  flex: 1 0 auto;
+  padding-top: var(--vk-space-4);
+  padding-bottom: var(--vk-section-gap);
+  overflow-x: clip;
+}
+
+.vk-culture-wrap {
+  width: min(100%, var(--vk-container));
+  margin-inline: auto;
+  padding-inline: var(--vk-gutter);
+}
+
+/* ============================================================
+   Shared Editorial Typography, Breadcrumbs & Museum Frames
+   ============================================================ */
+.vk-culture-breadcrumb {
+  margin-bottom: var(--vk-space-4);
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+}
+
+.vk-culture-breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--vk-space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vk-culture-breadcrumb a {
+  color: var(--vk-text-muted);
+  transition: color var(--vk-motion-fast) var(--vk-ease);
+}
+
+.vk-culture-breadcrumb a:hover {
+  color: var(--vk-son);
+}
+
+.vk-culture-sep {
+  opacity: 0.55;
+}
+
+.vk-culture-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0;
+  color: var(--vk-son);
+  font-size: var(--vk-type-caption);
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: var(--vk-tracking-label);
+  text-transform: uppercase;
+}
+
+.vk-culture-eyebrow::before {
+  content: "";
+  width: 22px;
+  height: 1.5px;
+  background: var(--vk-son);
+  flex-shrink: 0;
+}
+
+.vk-culture-kicker {
+  margin: 0;
+  color: var(--vk-son);
+  font-size: 0.74rem;
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: var(--vk-tracking-label);
+  text-transform: uppercase;
+}
+
+.vk-culture-h2 {
+  margin: 0.45rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(1.65rem, 2.85vw, 2.35rem);
+  font-weight: var(--vk-weight-semibold);
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.vk-culture-lead {
+  margin: 0.9rem 0 0;
+  max-width: 58ch;
+  color: var(--vk-text-muted);
+  font-size: clamp(0.98rem, 1.1vw, 1.06rem);
+  line-height: 1.68;
+}
+
+.vk-culture-sub {
+  margin: 0.65rem 0 0;
+  max-width: 60ch;
+  color: var(--vk-text-muted);
+  font-size: 0.96rem;
+  line-height: 1.68;
+}
+
+.vk-culture-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1.25rem;
+}
+
+.vk-culture-jump-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0 0.95rem;
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 52%, var(--vk-border));
+  border-radius: 6px;
+  background: rgb(255 253 249 / 84%);
+  color: var(--vk-ink);
+  font-size: 0.86rem;
+  font-weight: var(--vk-weight-medium);
+  transition:
+    border-color var(--vk-motion-fast) var(--vk-ease),
+    color var(--vk-motion-fast) var(--vk-ease),
+    transform var(--vk-motion-fast) var(--vk-ease);
+}
+
+.vk-culture-jump-link:hover {
+  border-color: var(--vk-son);
+  color: var(--vk-son);
+  transform: translateY(-1px);
+}
+
+.vk-culture-jump-link--primary {
+  background: var(--vk-son);
+  border-color: var(--vk-son);
+  color: var(--vk-paper);
+}
+
+.vk-culture-jump-link--primary:hover {
+  background: var(--vk-son-deep);
+  border-color: var(--vk-son-deep);
+  color: var(--vk-paper);
+}
+
+.vk-culture-section {
+  padding-block: clamp(2.5rem, 4.8vw, 4rem);
+  scroll-margin-top: 92px;
+}
+
+.vk-culture-section + .vk-culture-section {
+  border-top: 1px solid color-mix(in srgb, var(--vk-ornament) 42%, var(--vk-border));
+}
+
+/* Museum Photographic Plate (Clean double-hairline gallery frame) */
+.vk-plate {
+  margin: 0;
+}
+
+.vk-plate-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 55%, var(--vk-border));
+  background: var(--vk-surface-muted);
+  box-shadow:
+    inset 0 0 0 3px rgb(255 253 249 / 75%),
+    0 18px 34px -26px rgb(62 32 14 / 36%);
+}
+
+.vk-plate-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--vk-motion-slow) var(--vk-ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .vk-plate:hover .vk-plate-frame img {
+    transform: scale(1.025);
+  }
+}
+
+.vk-plate-frame--4x3,
+.vk-plate-frame--16x10,
+.vk-plate-frame--3x4,
+.vk-plate-frame--1x1 {
+  width: 100%;
+}
+
+.vk-plate-frame--4x3 img,
+.vk-plate-frame--16x10 img,
+.vk-plate-frame--3x4 img,
+.vk-plate-frame--1x1 img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vk-plate-frame--4x3 {
+  aspect-ratio: 4 / 3;
+}
+
+.vk-plate-frame--16x10 {
+  aspect-ratio: 16 / 10;
+}
+
+.vk-plate-frame--3x4 {
+  aspect-ratio: 3 / 4;
+}
+
+.vk-plate-frame--1x1 {
+  aspect-ratio: 1 / 1;
+}
+
+.vk-plate-frame--contain {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--vk-paper-aged) 28%, var(--vk-panel-surface));
+}
+
+.vk-plate-frame--contain img {
+  position: absolute;
+  inset: 0.75rem;
+  width: calc(100% - 1.5rem);
+  height: calc(100% - 1.5rem);
+  object-fit: contain;
+}
+
+.vk-plate figcaption {
+  margin-top: 0.65rem;
+  color: var(--vk-text-muted);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.vk-plate figcaption strong {
+  color: var(--vk-ink);
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-plate-credit {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--vk-ink-soft);
+  font-size: 0.76rem;
+}
+
+.vk-plate-credit a,
+.vk-editorial-cite a {
+  color: var(--vk-son);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vk-ai-tag {
+  display: inline-block;
+  margin-right: 0.35rem;
+  padding: 0.08rem 0.45rem;
+  border: 1px solid color-mix(in srgb, var(--vk-son) 42%, var(--vk-border));
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--vk-son) 7%, #fffdf9);
+  color: var(--vk-son);
+  font-size: 0.7rem;
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  vertical-align: baseline;
+}
+
+.vk-inline-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  color: var(--vk-son);
+  font-size: 0.9rem;
+  font-weight: var(--vk-weight-semibold);
+  text-decoration: none;
+  transition: color var(--vk-motion-fast) var(--vk-ease), transform var(--vk-motion-fast) var(--vk-ease);
+}
+
+.vk-inline-cta:hover {
+  color: var(--vk-son-deep);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ============================================================
+   PAGE 01 — PHONG TỤC & TẬP QUÁN
+   Village Almanac & Asymmetric Editorial Monograph
+   ============================================================ */
+.vk-customs-hero {
+  padding-block: clamp(1rem, 2.4vw, 1.75rem) clamp(2rem, 4vw, 3rem);
+  border-bottom: 1px solid color-mix(in srgb, var(--vk-ornament) 45%, var(--vk-border));
+}
+
+.vk-customs-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+}
+
+.vk-customs-hero h1 {
+  margin: 0.55rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(2.15rem, 4vw, 3.25rem);
+  font-weight: var(--vk-weight-semibold);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.vk-customs-hero-plate .vk-plate-frame {
+  aspect-ratio: 16 / 10;
+}
+
+/* Editorial Village Spread */
+.vk-village-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(1.75rem, 4.5vw, 3.5rem);
+  align-items: start;
+}
+
+.vk-village-prose p {
+  margin: 0.95rem 0 0;
+  color: var(--vk-text);
+  font-size: 0.98rem;
+  line-height: 1.76;
+}
+
+.vk-village-note {
+  margin-top: 1.25rem;
+  padding: 0.95rem 1.1rem;
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 52%, var(--vk-border));
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--vk-paper-aged) 26%, #fffdf9);
+  color: var(--vk-text-muted);
+  font-size: 0.88rem;
+  line-height: 1.62;
+}
+
+.vk-village-diptych {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.vk-village-diptych .vk-plate:last-child {
+  margin-top: 2rem;
+}
+
+/* Interactive Almanac Dial (Vòng một năm nếp Việt) */
+.vk-almanac-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
+  margin-top: 1.75rem;
+}
+
+.vk-almanac-rail {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid color-mix(in srgb, var(--vk-ornament) 42%, var(--vk-border));
+}
+
+.vk-season-tab {
+  position: relative;
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  width: 100%;
+  min-height: 60px;
+  padding: 0.95rem 1rem;
+  border: 0;
+  border-top: 1px solid color-mix(in srgb, var(--vk-ornament) 42%, var(--vk-border));
+  background: transparent;
+  color: var(--vk-ink);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--vk-motion-fast) var(--vk-ease);
+}
+
+.vk-season-tab:hover {
+  background: rgb(255 253 249 / 60%);
+}
+
+.vk-season-tab.is-active {
+  background: color-mix(in srgb, var(--vk-son) 8%, #fffdf9);
+}
+
+.vk-season-tab span:first-child {
+  color: var(--vk-son);
+  font-family: var(--vk-serif);
+  font-size: 0.88rem;
+  font-weight: var(--vk-weight-bold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.vk-season-tab strong {
+  display: block;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: 1.15rem;
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-season-tab small {
+  display: block;
+  grid-column: 2;
+  color: var(--vk-text-muted);
+  font-size: 0.83rem;
+}
+
+.vk-almanac-ledger {
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 55%, var(--vk-border));
+  border-radius: 6px;
+  background: var(--vk-panel-surface);
+  overflow: hidden;
+}
+
+.vk-almanac-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: var(--vk-surface-muted);
+  overflow: hidden;
+}
+
+.vk-almanac-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vk-almanac-body {
+  padding: 1.25rem 1.45rem 1.4rem;
+}
+
+.vk-almanac-body h3 {
+  margin: 0.35rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: 1.42rem;
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-season-panel {
+  margin-top: 0.6rem;
+  color: var(--vk-text);
+  font-size: 0.94rem;
+  line-height: 1.68;
+}
+
+.vk-almanac-credit {
+  margin: 0.85rem 0 0;
+  padding-top: 0.7rem;
+  border-top: 1px dashed color-mix(in srgb, var(--vk-ornament) 45%, var(--vk-border));
+  color: var(--vk-text-muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.vk-almanac-credit--top {
+  margin: 0 0 0.9rem;
+  padding: 0 0 0.7rem;
+  border-top: 0;
+  border-bottom: 1px dashed color-mix(in srgb, var(--vk-ornament) 45%, var(--vk-border));
+}
+
+/* Three Unboxed Material Plates */
+.vk-customs-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+  border-top: 1px solid color-mix(in srgb, var(--vk-ornament) 52%, var(--vk-border));
+}
+
+.vk-customs-trio-item {
+  padding: 1.35rem 0 0.5rem;
+}
+
+.vk-customs-trio-item h3 {
+  margin: 0.85rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: 1.18rem;
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-customs-trio-item p {
+  margin: 0.4rem 0 0;
+  color: var(--vk-text-muted);
+  font-size: 0.89rem;
+  line-height: 1.58;
+}
+
+/* ============================================================
+   PAGE 02 — TÍN NGƯỠNG & TÔN GIÁO
+   Sacred Scroll Header + Triptych + Interactive Sanctuary Folio
+   ============================================================ */
+.vk-beliefs-hero {
+  padding-block: clamp(1rem, 2.4vw, 1.75rem) clamp(2rem, 4vw, 3rem);
+  border-bottom: 1px solid color-mix(in srgb, var(--vk-ornament) 48%, var(--vk-border));
+}
+
+.vk-beliefs-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 1.25rem 2.5rem;
+  align-items: end;
+}
+
+.vk-beliefs-header h1 {
+  margin: 0.5rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(2.15rem, 4vw, 3.25rem);
+  font-weight: var(--vk-weight-semibold);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.vk-beliefs-triptych {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+  margin-top: 1.35rem;
+}
+
+.vk-beliefs-triptych .vk-plate-frame,
+.vk-beliefs-triptych .vk-plate:last-child .vk-plate-frame {
+  aspect-ratio: 16 / 10;
+}
+
+/* Interactive 3-Tradition Sanctuary Explorer */
+.vk-sanctuary-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.vk-sanctuary-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  min-height: 68px;
+  padding: 0.85rem 1.05rem;
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 48%, var(--vk-border));
+  border-radius: 6px;
+  background: var(--vk-panel-surface);
+  color: var(--vk-ink);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color var(--vk-motion-fast) var(--vk-ease),
+    background-color var(--vk-motion-fast) var(--vk-ease);
+}
+
+.vk-sanctuary-btn span {
+  color: var(--vk-son);
+  font-size: 0.72rem;
+  font-weight: var(--vk-weight-bold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.vk-sanctuary-btn strong {
+  font-family: var(--vk-serif);
+  font-size: 1.12rem;
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-sanctuary-btn:hover {
+  border-color: var(--vk-son);
+}
+
+.vk-sanctuary-btn.is-active {
+  border-color: var(--vk-son);
+  background: color-mix(in srgb, var(--vk-son) 8%, #fffdf9);
+}
+
+.vk-sanctuary-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  gap: clamp(1.5rem, 3.5vw, 2.75rem);
+  align-items: center;
+  margin-top: 1.35rem;
+  padding: clamp(1.25rem, 2.6vw, 1.85rem);
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 55%, var(--vk-border));
+  border-radius: 8px;
+  background: var(--vk-panel-surface);
+}
+
+.vk-sanctuary-copy h3 {
+  margin: 0.35rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-sanctuary-copy p {
+  margin: 0.7rem 0 0;
+  color: var(--vk-text);
+  font-size: 0.95rem;
+  line-height: 1.72;
+}
+
+.vk-sanctuary-specs {
+  margin: 1rem 0 0;
+  border-top: 1px solid color-mix(in srgb, var(--vk-ornament) 42%, var(--vk-border));
+}
+
+.vk-sanctuary-spec-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--vk-ornament) 28%, var(--vk-border));
+  font-size: 0.85rem;
+}
+
+.vk-sanctuary-spec-row dt {
+  color: var(--vk-text-muted);
+  font-weight: var(--vk-weight-medium);
+}
+
+.vk-sanctuary-spec-row dd {
+  margin: 0;
+  color: var(--vk-ink);
+  font-weight: var(--vk-weight-semibold);
+  text-align: right;
+}
+
+/* Sacred Portrait & Pull-Quote Editorial Flow */
+.vk-beliefs-monograph {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(1.75rem, 4.5vw, 3.5rem);
+  align-items: start;
+}
+
+.vk-beliefs-portrait .vk-plate-frame {
+  aspect-ratio: 2 / 3;
+}
+
+.vk-beliefs-portrait .vk-plate-frame img {
+  object-position: 50% 15%;
+}
+
+.vk-beliefs-essay blockquote {
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+  border-top: 1px solid color-mix(in srgb, var(--vk-ornament) 55%, var(--vk-border));
+  border-bottom: 1px solid color-mix(in srgb, var(--vk-ornament) 55%, var(--vk-border));
+  background: color-mix(in srgb, var(--vk-paper-aged) 22%, #fffdf9);
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: 1.08rem;
+  font-style: italic;
+  line-height: 1.62;
+}
+
+.vk-beliefs-essay blockquote footer {
+  margin-top: 0.4rem;
+  color: var(--vk-son);
+  font-family: var(--vk-sans);
+  font-size: 0.78rem;
+  font-style: normal;
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.vk-beliefs-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+  margin-top: 1.35rem;
+}
+
+/* ============================================================
+   PAGE 03 — NGHỆ THUẬT TRUYỀN THỐNG
+   Museum Plate Gallery & Material Specimen Inspector
+   ============================================================ */
+.vk-arts-hero {
+  padding-block: clamp(1rem, 2.4vw, 1.75rem) clamp(2rem, 4vw, 3rem);
+  border-bottom: 1px solid color-mix(in srgb, var(--vk-ornament) 48%, var(--vk-border));
+}
+
+.vk-arts-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+}
+
+.vk-arts-hero h1 {
+  margin: 0.5rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(2.15rem, 4vw, 3.25rem);
+  font-weight: var(--vk-weight-semibold);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.vk-arts-hero-duo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.95rem;
+  align-items: stretch;
+}
+
+.vk-arts-hero-duo .vk-plate-frame {
+  aspect-ratio: 4 / 3;
+}
+
+.vk-arts-monograph-note {
+  padding: 1.25rem 1.4rem;
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 52%, var(--vk-border));
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--vk-paper-aged) 25%, #fffdf9);
+}
+
+.vk-arts-monograph-note h3 {
+  margin: 0.35rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: 1.38rem;
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-arts-monograph-note p {
+  margin: 0.65rem 0 0;
+  color: var(--vk-text);
+  font-size: 0.94rem;
+  line-height: 1.68;
+}
+
+.vk-specimen-tag {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.6rem;
+  z-index: 2;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 65%, var(--vk-border));
+  border-radius: 3px;
+  background: rgb(255 253 249 / 92%);
+  color: var(--vk-son);
+  font-size: 0.7rem;
+  font-weight: var(--vk-weight-bold);
+  letter-spacing: 0.06em;
+}
+
+/* Curatorial Material Bench */
+.vk-arts-lens-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin-top: 1.45rem;
+}
+
+.vk-arts-lens-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  min-height: 66px;
+  padding: 0.85rem 1rem;
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 48%, var(--vk-border));
+  border-radius: 6px;
+  background: var(--vk-panel-surface);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color var(--vk-motion-fast) var(--vk-ease),
+    background-color var(--vk-motion-fast) var(--vk-ease);
+}
+
+.vk-arts-lens-btn span {
+  color: var(--vk-son);
+  font-size: 0.72rem;
+  font-weight: var(--vk-weight-bold);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.vk-arts-lens-btn strong {
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: 1.08rem;
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-arts-lens-btn:hover {
+  border-color: var(--vk-son);
+}
+
+.vk-arts-lens-btn.is-active {
+  border-color: var(--vk-son);
+  background: var(--vk-son);
+}
+
+.vk-arts-lens-btn.is-active span,
+.vk-arts-lens-btn.is-active strong {
+  color: var(--vk-paper);
+}
+
+.vk-arts-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(1.5rem, 3.5vw, 2.75rem);
+  align-items: center;
+  margin-top: 1.35rem;
+  padding: clamp(1.2rem, 2.5vw, 1.75rem);
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 55%, var(--vk-border));
+  border-radius: 8px;
+  background: var(--vk-panel-surface);
+}
+
+.vk-arts-showcase-copy h3 {
+  margin: 0.35rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(1.4rem, 2.15vw, 1.8rem);
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-arts-showcase-copy p {
+  margin: 0.65rem 0 0;
+  color: var(--vk-text);
+  font-size: 0.94rem;
+  line-height: 1.68;
+}
+
+.vk-arts-showcase-meta {
+  margin: 1rem 0 0;
+  border-top: 1px solid color-mix(in srgb, var(--vk-ornament) 42%, var(--vk-border));
+}
+
+.vk-arts-showcase-credit {
+  margin-top: 0.85rem !important;
+  padding-top: 0.7rem;
+  border-top: 1px dashed color-mix(in srgb, var(--vk-ornament) 45%, var(--vk-border));
+  color: var(--vk-text-muted) !important;
+  font-size: 0.81rem !important;
+}
+
+/* Asymmetric Architecture, Sculpture & Folk Art Exhibition */
+.vk-arts-gallery-row {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+}
+
+.vk-arts-gallery-row--tower {
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 0.9fr) minmax(0, 1.2fr);
+  align-items: start;
+}
+
+.vk-arts-gallery-row--tower .vk-plate-frame {
+  aspect-ratio: 3 / 4;
+}
+
+.vk-arts-gallery-row--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+}
+
+.vk-arts-gallery-row--three .vk-plate-frame {
+  aspect-ratio: 3 / 4;
+}
+
+.vk-arts-folk-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.vk-arts-folk-split .vk-plate-frame {
+  aspect-ratio: 3 / 2;
+}
+
+/* ============================================================
+   PAGE 04 — LỄ HỘI & ĐỜI SỐNG
+   Processional Rhythm + Interactive Festival Chronicle Folio
+   ============================================================ */
+.vk-fest-hero {
+  padding-block: clamp(1rem, 2.4vw, 1.75rem) clamp(2rem, 4vw, 3rem);
+  border-bottom: 1px solid color-mix(in srgb, var(--vk-ornament) 48%, var(--vk-border));
+}
+
+.vk-fest-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+}
+
+.vk-fest-hero h1 {
+  margin: 0.5rem 0 0;
+  color: var(--vk-son);
+  font-family: var(--vk-serif);
+  font-size: clamp(2.25rem, 4.2vw, 3.45rem);
+  font-weight: var(--vk-weight-bold);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+}
+
+.vk-fest-hero .vk-plate-frame {
+  aspect-ratio: 16 / 10;
+}
+
+/* Typographic Procession Rhythm (No heavy cards) */
+.vk-fest-rhythm-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.vk-fest-rhythm-list {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid color-mix(in srgb, var(--vk-ornament) 45%, var(--vk-border));
+}
+
+.vk-fest-rhythm-item {
+  display: grid;
+  grid-template-columns: 10.5rem minmax(0, 1fr);
+  gap: 0.65rem 1.5rem;
+  align-items: baseline;
+  padding: 1.1rem 0;
+  border-top: 1px solid color-mix(in srgb, var(--vk-ornament) 45%, var(--vk-border));
+}
+
+.vk-fest-rhythm-item strong {
+  color: var(--vk-son);
+  font-family: var(--vk-serif);
+  font-size: 1.38rem;
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-fest-rhythm-item p {
+  margin: 0;
+  color: var(--vk-text);
+  font-size: 0.94rem;
+  line-height: 1.64;
+}
+
+/* Interactive 4-Festival Chronicle Folio */
+.vk-fest-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-top: 1.45rem;
+}
+
+.vk-fest-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  min-height: 64px;
+  padding: 0.8rem 0.95rem;
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 48%, var(--vk-border));
+  border-radius: 6px;
+  background: var(--vk-panel-surface);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color var(--vk-motion-fast) var(--vk-ease),
+    background-color var(--vk-motion-fast) var(--vk-ease);
+}
+
+.vk-fest-tab span {
+  color: var(--vk-son);
+  font-size: 0.72rem;
+  font-weight: var(--vk-weight-bold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.vk-fest-tab strong {
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: 1.04rem;
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-fest-tab:hover {
+  border-color: var(--vk-son);
+}
+
+.vk-fest-tab.is-active {
+  border-color: var(--vk-son);
+  background: color-mix(in srgb, var(--vk-son) 8%, #fffdf9);
+}
+
+.vk-fest-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 3.5vw, 2.75rem);
+  align-items: center;
+  margin-top: 1.25rem;
+  padding: clamp(1.2rem, 2.5vw, 1.75rem);
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 55%, var(--vk-border));
+  border-radius: 8px;
+  background: var(--vk-panel-surface);
+}
+
+.vk-fest-stage-copy h3 {
+  margin: 0.35rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-fest-stage-copy p {
+  margin: 0.65rem 0 0;
+  color: var(--vk-text);
+  font-size: 0.94rem;
+  line-height: 1.68;
+}
+
+.vk-fest-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.vk-fest-strip .vk-plate-frame {
+  aspect-ratio: 4 / 3;
+}
+
+/* ============================================================
+   #bai-viet · Related Dossiers · Cross-Navigation · 4-Topic Switcher
+   ============================================================ */
+.vk-topic-links {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 1.35rem;
+}
+
+.vk-topic-links--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.vk-topic-links--grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.vk-topic-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 48%, var(--vk-border));
+  border-radius: 6px;
+  background: var(--vk-panel-surface);
+  color: var(--vk-ink);
+  text-decoration: none;
+  transition:
+    border-color var(--vk-motion-fast) var(--vk-ease),
+    transform var(--vk-motion-fast) var(--vk-ease);
+}
+
+.vk-topic-link:hover {
+  border-color: var(--vk-son);
+  transform: translateY(-2px);
+}
+
+.vk-topic-link-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.vk-topic-link-kind {
+  color: var(--vk-son);
+  font-size: 0.7rem;
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.vk-topic-link strong {
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: 1.08rem;
+  font-weight: var(--vk-weight-semibold);
+}
+
+.vk-topic-link small {
+  color: var(--vk-text-muted);
+  font-size: 0.85rem;
+  line-height: 1.48;
+}
+
+.vk-topic-link-arrow {
+  color: var(--vk-son);
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.vk-topic-empty {
+  margin: 0;
+  padding: 1rem 1.15rem;
+  border: 1px dashed color-mix(in srgb, var(--vk-ornament) 52%, var(--vk-border));
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--vk-paper-aged) 22%, #fffdf9);
+  color: var(--vk-text-muted);
+}
+
+/* ============================================================
+   Reduced Motion
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  .vk-plate-frame img,
+  .vk-culture-jump-link,
+  .vk-topic-link {
+    transition: none;
+  }
+
+  .vk-plate:hover .vk-plate-frame img,
+  .vk-culture-jump-link:hover,
+  .vk-topic-link:hover {
+    transform: none;
+  }
+}
+
+/* ============================================================
+   Responsive Breakpoints
+   ============================================================ */
+@media (max-width: 960px) {
+  .vk-customs-hero-grid,
+  .vk-village-spread,
+  .vk-almanac-grid,
+  .vk-beliefs-header,
+  .vk-sanctuary-stage,
+  .vk-beliefs-monograph,
+  .vk-arts-hero-grid,
+  .vk-arts-showcase,
+  .vk-arts-gallery-row--tower,
+  .vk-fest-hero-grid,
+  .vk-fest-rhythm-grid,
+  .vk-fest-stage,
+  .vk-topic-links--two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vk-beliefs-triptych,
+  .vk-arts-gallery-row--three,
+  .vk-fest-strip,
+  .vk-customs-trio {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .vk-customs-trio-item {
+    padding: 1.15rem 0;
+    border-right: 0;
+    border-bottom: 1px solid color-mix(in srgb, var(--vk-ornament) 34%, var(--vk-border));
+  }
+
+  .vk-customs-trio-item:not(:first-child) {
+    padding-left: 0;
+  }
+
+  .vk-customs-trio-item:last-child {
+    border-bottom: 0;
+  }
+
+  .vk-sanctuary-tabs,
+  .vk-arts-lens-tabs,
+  .vk-fest-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .vk-village-diptych,
+  .vk-beliefs-triptych,
+  .vk-beliefs-pair,
+  .vk-arts-hero-duo,
+  .vk-arts-gallery-row--three,
+  .vk-arts-folk-split,
+  .vk-fest-strip,
+  .vk-customs-trio,
+  .vk-sanctuary-tabs,
+  .vk-arts-lens-tabs,
+  .vk-fest-tabs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vk-village-diptych .vk-plate:last-child {
+    margin-top: 0;
+  }
+
+  .vk-fest-rhythm-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.25rem;
+  }
+
+  .vk-season-tab {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.2rem;
+  }
+
+  .vk-season-tab small {
+    grid-column: 1;
+  }
+
+  .vk-beliefs-triptych .vk-plate-frame,
+  .vk-arts-hero-duo .vk-plate-frame,
+  .vk-arts-gallery-row--tower .vk-plate-frame,
+  .vk-arts-gallery-row--three .vk-plate-frame,
+  .vk-arts-folk-split .vk-plate-frame,
+  .vk-fest-strip .vk-plate-frame {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+}

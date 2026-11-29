@@ -550,5 +550,15 @@
   "/van-hoa/nghe-thuat/vi-giam-nghe-tinh": "cul0023",
   "/van-hoa/nghe-thuat/nghe-thuat-bai-choi-mien-trung": "cul0024",
   "/van-hoa/nghe-thuat/nghe-lam-gom-cua-nguoi-cham": "cul0025",
-  "/van-hoa/le-hoi/nghi-le-va-tro-choi-keo-co": "cul0026"
+  "/van-hoa/le-hoi/nghi-le-va-tro-choi-keo-co": "cul0026",
+  "/dau-xua/hien-vat/chan-tang-rong-chua-phat-tich": "cul0030",
+  "/dau-xua/hien-vat/cot-da-cham-rong-thang-long": "cul0031",
+  "/dau-xua/hien-vat/gach-vu-nu-long-doi": "cul0032",
+  "/dau-xua/hien-vat/gom-men-ngoc-ly-tran": "cul0033",
+  "/dau-xua/hien-vat/thap-gom-hoa-nau-thoi-tran": "cul0034",
+  "/dau-xua/hien-vat/trong-dong-long-doi-son": "cul0035",
+  "/dau-xua/dia-danh/chua-mot-cot": "plc0004",
+  "/dau-xua/dia-danh/thap-binh-son": "plc0007",
+  "/dau-xua/dia-danh/yen-tu": "plc0009",
+  "/dau-xua/dia-danh/den-tran-pho-minh": "plc0010"
 }

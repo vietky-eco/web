@@ -46,9 +46,64 @@ const ARTIFACT_META = {
     material: "Cọc gỗ vót nhọn",
     repository: "Bảo tàng Lịch sử Quốc gia",
   },
+  cul0030: {
+    code: "VK-HV-07",
+    kind: "architecture",
+    kindLabel: "Kiến trúc & Gốm",
+    material: "Đá xanh chạm khắc",
+    repository: "Bảo tàng Lịch sử Quốc gia",
+  },
+  cul0031: {
+    code: "VK-HV-08",
+    kind: "architecture",
+    kindLabel: "Kiến trúc & Gốm",
+    material: "Đá chạm nổi",
+    repository: "Bảo tàng Lịch sử Quốc gia",
+  },
+  cul0032: {
+    code: "VK-HV-09",
+    kind: "architecture",
+    kindLabel: "Kiến trúc & Gốm",
+    material: "Đất nung chạm nổi",
+    repository: "Bảo tàng Mỹ thuật Việt Nam",
+  },
+  cul0033: {
+    code: "VK-HV-10",
+    kind: "architecture",
+    kindLabel: "Kiến trúc & Gốm",
+    material: "Gốm men ngọc",
+    repository: "Bảo tàng Lịch sử Quốc gia",
+  },
+  cul0034: {
+    code: "VK-HV-11",
+    kind: "architecture",
+    kindLabel: "Kiến trúc & Gốm",
+    material: "Gốm hoa nâu",
+    repository: "Bảo tàng Lịch sử Quốc gia",
+  },
+  cul0035: {
+    code: "VK-HV-12",
+    kind: "relic",
+    kindLabel: "Tín ngưỡng & Quân sự",
+    material: "Đồng đúc",
+    repository: "Bảo tàng Lịch sử Quốc gia",
+  },
 };
 
-const DISPLAY_ORDER = ["cul0001", "cul0002", "cul0003", "cul0004", "cul0005", "cul0006"];
+const DISPLAY_ORDER = [
+  "cul0001",
+  "cul0002",
+  "cul0003",
+  "cul0004",
+  "cul0005",
+  "cul0006",
+  "cul0030",
+  "cul0031",
+  "cul0032",
+  "cul0033",
+  "cul0034",
+  "cul0035",
+];
 
 const featuredWrap = document.getElementById("artifact-featured-wrap");
 const featuredImg = document.getElementById("featured-artifact-img");

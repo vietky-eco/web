@@ -1,0 +1,27 @@
+{
+  "id": "cul0032",
+  "type": "culture",
+  "categoryId": "hien-vat",
+  "title": "Gạch đất nung khắc hình vũ nữ chùa Long Đọi",
+  "status": "draft",
+  "summary": "Phiến gạch đất nung trang trí niên đại 1118–1121 từ chùa Long Đọi Sơn (Hà Nam), chạm nổi hình vũ nữ uyển chuyển trong trang phục cung đình thời Lý.",
+  "periodIds": [
+    "per0003"
+  ],
+  "articleId": "art0122",
+  "coverImageId": "img0049",
+  "sourceIds": [
+    "src0122"
+  ],
+  "related": [
+    {
+      "targetId": "plc0002",
+      "label": "Kinh thành Thăng Long"
+    },
+    {
+      "targetId": "ppl0003",
+      "label": "Lý Công Uẩn (Lý Thái Tổ)"
+    }
+  ],
+  "editorialNotes": "Hiện vật bảo tàng bổ sung từ chuyên mục Văn hóa vào Dấu xưa -> Hiện vật lịch sử."
+}

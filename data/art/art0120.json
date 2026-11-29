@@ -1,0 +1,38 @@
+{
+  "id": "art0120",
+  "entityId": "cul0030",
+  "title": "Chân tảng đá chạm đôi rồng chùa Phật Tích",
+  "status": "draft",
+  "coverImageId": "img0047",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "Đặc điểm tạo hình và bố cục rồng chầu",
+      "body": "Chân tảng được tạc từ khối đá xanh nguyên khối, phần thân chạm nổi đôi rồng thời Lý uốn khúc nhịp nhàng hướng về viên ngọc ở chính giữa. Đường nét thân rồng tròn trơn, mào lửa thanh mảnh và dải hoa văn hoa sen – sóng nước bao quanh tạo bố cục cân xứng nhưng vẫn giàu chuyển động.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-2",
+      "heading": "Vai trò trong kiến trúc chùa tháp thời Lý",
+      "body": "Trong kết cấu kiến trúc gỗ lớn thế kỷ XI như chùa Phật Tích (Bắc Ninh), chân tảng đá vừa làm nhiệm vụ chịu lực kê chân cột gỗ tránh ẩm mục, vừa đóng vai trò trang trí ở tầm mắt của người chiêm bái, kết hợp mỹ cảm cung đình Thăng Long với tinh thần Phật giáo.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-3",
+      "heading": "Bảo quản và trưng bày hiện nay",
+      "body": "Hiện vật có xuất xứ từ khu vực chùa Phật Tích (Bắc Ninh), hiện được bảo quản và trưng bày trong hệ thống sưu tập điêu khắc đá thời Lý tại Bảo tàng Lịch sử Quốc gia.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0120"
+  ],
+  "references": [
+    {
+      "citation": "Marie-Lan Nguyen. Column base with dragons Phat Tich NMVH EDAV.jpg. Wikimedia Commons (Public domain).",
+      "url": "https://commons.wikimedia.org/wiki/File:Column_base_with_dragons_Phat_Tich_NMVH_EDAV.jpg",
+      "locator": "Hồ sơ ảnh hiện vật trưng bày tại Bảo tàng Lịch sử Quốc gia."
+    }
+  ],
+  "editorialNotes": "Hồ sơ biên tập đồng bộ từ chuyên mục Văn hóa vào danh mục Dấu xưa (968–1400)."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "plc0009",
+  "type": "place",
+  "title": "Quần thể Yên Tử & Vườn tháp Huệ Quang",
+  "status": "draft",
+  "summary": "Không gian Phật giáo gắn liền với hành trình tu hành của Trần Nhân Tông và sự hình thành Thiền phái Trúc Lâm, lưu giữ nhiều dấu ấn văn hóa, tâm linh thời Trần.",
+  "periodIds": [
+    "per0004"
+  ],
+  "articleId": "art0128",
+  "coverImageId": "img0055",
+  "sourceIds": [
+    "src0128"
+  ],
+  "related": [
+    {
+      "targetId": "plc0010",
+      "label": "Đền Trần – Tháp Phổ Minh"
+    },
+    {
+      "targetId": "ppl0006",
+      "label": "Trần Quốc Tuấn (Trần Hưng Đạo)"
+    }
+  ],
+  "editorialNotes": "Địa danh di tích lịch sử bổ sung từ chuyên mục Văn hóa vào Dấu xưa -> Địa danh lịch sử."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "cul0031",
+  "type": "culture",
+  "categoryId": "hien-vat",
+  "title": "Cột đá chạm rồng và sóng nước khu vực Thăng Long",
+  "status": "draft",
+  "summary": "Hiện vật cột đá thế kỷ XI–XIII khai quật tại khu vực Thăng Long, chạm khắc nổi hình tượng rồng thời Lý quấn quanh thân cột cùng hoa văn sóng nước và đài sen.",
+  "periodIds": [
+    "per0003"
+  ],
+  "articleId": "art0121",
+  "coverImageId": "img0048",
+  "sourceIds": [
+    "src0121"
+  ],
+  "related": [
+    {
+      "targetId": "plc0002",
+      "label": "Kinh thành Thăng Long"
+    },
+    {
+      "targetId": "evt0010",
+      "label": "Dời đô ra Thăng Long (1010)"
+    }
+  ],
+  "editorialNotes": "Hiện vật bảo tàng bổ sung từ chuyên mục Văn hóa vào Dấu xưa -> Hiện vật lịch sử."
+}

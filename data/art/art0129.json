@@ -1,0 +1,38 @@
+{
+  "id": "art0129",
+  "entityId": "plc0010",
+  "title": "Tháp Phổ Minh & Hành cung Tức Mặc",
+  "status": "draft",
+  "coverImageId": "img0056",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "Đất phát tích Tức Mặc và hành cung Thiên Trường",
+      "body": "Làng Tức Mặc (nay thuộc thành phố Nam Định) là quê hương của nhà Trần. Sau khi lập triều đại năm 1225, các vua Trần xây dựng nơi đây thành phủ Thiên Trường — trung tâm hành chính, nghỉ dưỡng của các Thái thượng hoàng và nơi diễn ra nhiều nghi lễ triều đình.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-2",
+      "heading": "Tháp Phổ Minh và nghệ thuật chạm khắc thời Trần",
+      "body": "Nằm liền kề khu hành cung là chùa Phổ Minh cùng bảo tháp 14 tầng dựng vào đầu thế kỷ XIV trên bệ đá hoa sen, đồng thời lưu giữ bộ cánh cửa gỗ chạm rồng quý hiếm mang phong cách điêu khắc khỏe khoắn thời Trần.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-3",
+      "heading": "Không gian tưởng niệm và lễ hội đầu xuân",
+      "body": "Hằng năm, khu di tích Đền Trần là nơi người dân hành hương tưởng nhớ công lao 14 vị vua và các danh tướng triều Trần trong sự nghiệp dựng nước, ba lần kháng chiến chống quân Mông – Nguyên.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0129"
+  ],
+  "references": [
+    {
+      "citation": "Hoangvantoanajc. Den Tran Nam Dinh.jpg. Wikimedia Commons (CC0).",
+      "url": "https://commons.wikimedia.org/wiki/File:Den_Tran_Nam_Dinh.jpg",
+      "locator": "Ảnh cổng nghi môn khu di tích Đền Trần tại Nam Định."
+    }
+  ],
+  "editorialNotes": "Hồ sơ biên tập đồng bộ từ chuyên mục Văn hóa vào danh mục Dấu xưa (968–1400)."
+}

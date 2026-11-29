@@ -1,0 +1,38 @@
+{
+  "id": "art0123",
+  "entityId": "cul0033",
+  "title": "Đĩa gốm men ngọc thế kỷ XI–XIV",
+  "status": "draft",
+  "coverImageId": "img0050",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "Kỹ thuật xương gốm và men ngọc",
+      "body": "Chiếc đĩa được chuốt trên bàn xoay bằng đất sét lọc mịn, vành miệng lượn nhẹ hình cánh hoa. Trước khi phủ lớp men ngọc ánh vàng xanh và nung ở nhiệt độ cao, thợ gốm đã khắc chìm các đường sóng nước và cánh sen đều đặn trong lòng đĩa.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-2",
+      "heading": "Chứng tích nếp ăn ở dân gian và kinh kỳ",
+      "body": "Khác với đồ thờ tự cỡ lớn, bát và đĩa gốm men ngọc là vật dụng sinh hoạt thường ngày phổ biến suốt thời Lý – Trần, phản ánh trình độ phát triển của nghề thủ công gốm sứ và nếp sống gia đình Việt thế kỷ XI–XIV.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-3",
+      "heading": "Lưu giữ tại Bảo tàng Lịch sử Quốc gia",
+      "body": "Hiện vật được trưng bày cùng nhóm bát gốm men ngọc cùng niên đại tại Bảo tàng Lịch sử Quốc gia.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0123"
+  ],
+  "references": [
+    {
+      "citation": "Daderot. Dish for domestic use, Ly-Tran dynasty, 11th-14th century AD, celadon glazed ceramic. Wikimedia Commons (CC0).",
+      "url": "https://commons.wikimedia.org/wiki/File:Dish_for_domestic_use,_Ly-Tran_dynasty,_11th-14th_century_AD,_celadon_glazed_ceramic_-_National_Museum_of_Vietnamese_History_-_Hanoi,_Vietnam_-_DSC05519.JPG",
+      "locator": "Nhãn trưng bày gốm sinh hoạt Lý – Trần tại Bảo tàng Lịch sử Quốc gia."
+    }
+  ],
+  "editorialNotes": "Hồ sơ biên tập đồng bộ từ chuyên mục Văn hóa vào danh mục Dấu xưa (968–1400)."
+}
