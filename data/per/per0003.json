@@ -16,7 +16,7 @@
     { "targetId": "plc0006", "label": "Văn Miếu – Quốc Tử Giám" },
     { "targetId": "evt0017", "label": "Phòng tuyến sông Như Nguyệt (1077)" }
   ],
-  "status": "draft",
+  "status": "published",
   "sourceIds": [
     "src0004",
     "src0005"

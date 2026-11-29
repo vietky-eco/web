@@ -59,9 +59,10 @@ test("trang thường hiển thị timeline mặc định trên localhost và t�
   await expect(page.locator(".tl-card", { hasText: "Xem chi tiết" })).toHaveCount(0);
 
   await page.goto(`${timelinePath}?preview=0`);
-  await expect(page.locator("#event-count")).toHaveText("Chưa có thời kỳ được công bố.");
-  await expect(page.locator(".period-scroll")).toBeHidden();
-  await expect(page.locator("[data-timeline-item]")).toHaveCount(0);
+  await expect(page.locator(".period-scroll")).toBeVisible();
+  await expect(page.locator('[data-event-id="evt0009"]')).toBeVisible();
+  await expect(page.locator('[data-event-id="evt0025"]')).toHaveCount(0);
+  await expect(page.locator(".tl-card-media img")).toHaveCount(0);
 });
 
 test("đổi từ kỳ trống sang kỳ có sự kiện phục hồi danh sách", async ({ page }) => {

@@ -12,7 +12,7 @@
     { "targetId": "evt0007", "label": "Kháng chiến chống quân Mông Cổ (1258)" },
     { "targetId": "plc0005", "label": "Thành Tây Đô" }
   ],
-  "status": "draft",
+  "status": "published",
   "sourceIds": [
     "src0011",
     "src0015",
