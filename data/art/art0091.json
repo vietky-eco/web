@@ -6,23 +6,38 @@
   "sections": [
     {
       "id": "sec001",
-      "heading": "Một dịp trong năm",
-      "body": "Tết Trung thu gắn với rằm tháng tám âm lịch. Bài viết về Tết Việt do Bảo tàng Lịch sử quốc gia đăng tải nhắc đến đây như một dịp trông trăng trong chuỗi các ngày Tết. Tên gọi và sinh hoạt quanh dịp này cho thấy cách con người gắn lịch thời gian với đời sống văn hóa."
+      "heading": "Rằm tháng tám và dịp sum họp",
+      "body": "Tết Trung thu diễn ra vào rằm tháng tám âm lịch. Bảo tàng Lịch sử quốc gia giới thiệu dịp này với những tên gọi như Tết trông Trăng và Tết Đoàn viên, gắn với việc bày cỗ, ngắm trăng và vui chơi.\n\nNhững tên gọi ấy gợi nhiều góc nhìn về cùng một dịp: thời điểm theo lịch, cuộc gặp gỡ gia đình và niềm vui của trẻ em. Cách đón Tết có thể khác nhau theo địa phương, thế hệ và hoàn cảnh mỗi nhà."
     },
     {
       "id": "sec002",
-      "heading": "Từ ngắm trăng đến vui hội",
-      "body": "Tư liệu của bảo tàng ghi lại những cuộc rước đèn, múa lân, sinh hoạt quanh mâm cỗ và việc thưởng trăng trong các bối cảnh khác nhau. Những mô tả ấy thuộc các thời điểm và cộng đồng cụ thể; không phải hoạt động nào cũng xuất hiện trong mọi gia đình hay địa phương."
+      "heading": "Đèn, đồ chơi và mâm cỗ",
+      "body": "Trong bài giới thiệu chương trình Trung thu năm 2015, Bảo tàng Lịch sử quốc gia nhắc đến đèn ông sao, mặt nạ, đèn kéo quân, bánh nướng và bánh dẻo. Đèn được treo trong nhà hoặc mang theo khi trẻ em rước đèn; mâm cỗ là nơi mọi người cùng gặp gỡ.\n\nĐồ chơi không chỉ được nhìn ngắm. Khi cầm đèn, đánh trống hay cùng bạn bè tham gia cuộc vui, trẻ em góp phần tạo nên không khí của đêm hội. Không phải gia đình hay cộng đồng nào cũng thực hành đầy đủ những hoạt động này."
     },
     {
       "id": "sec003",
-      "heading": "Đọc tư liệu và ký ức",
-      "body": "Các bài viết về Trung thu có thể kể lại truyền thuyết và đưa ra nhiều cách giải thích về nguồn gốc. Khi đọc, cần phân biệt câu chuyện dân gian với kết luận lịch sử có bằng chứng. Những thay đổi trong đồ chơi, không gian vui hội và cách gia đình gặp gỡ cũng là một phần của câu chuyện đương đại."
+      "heading": "Một hình ảnh Trung thu trong tư liệu",
+      "body": "Một bài viết của Bảo tàng Lịch sử quốc gia giới thiệu bức trấn phong có cảnh trẻ em chơi Trung thu ở miền Bắc. Trong hình có các nhóm múa sư tử, rước các loại đèn, phá cỗ và chơi bên ao.\n\nMột hiện vật như vậy cho ta quan sát những chi tiết cụ thể về cách người làm ra nó hình dung ngày hội. Đồng thời, đó là một hình ảnh trong một tư liệu, không đại diện cho mọi đêm Trung thu trong quá khứ."
+    },
+    {
+      "id": "sec004",
+      "heading": "Đọc ký ức và truyền thuyết",
+      "body": "Những bài viết về Trung thu có thể kể nhiều truyền thuyết hoặc đưa ra các cách giải thích nguồn gốc khác nhau. Nên đọc chúng như những câu chuyện có bối cảnh riêng và phân biệt với kết luận lịch sử cần thêm bằng chứng.\n\nCó thể bắt đầu từ một câu hỏi gần gũi: người thân từng chơi đồ gì, bày cỗ ra sao, hay nhớ điều gì nhất về đêm rằm? Đặt các ký ức cạnh tư liệu giúp thấy vừa có nét chung, vừa có sự thay đổi qua thời gian."
     }
   ],
   "sourceIds": [
     "src0078",
     "src0069"
   ],
-  "editorialNotes": "Bản thảo chờ biên tập và kiểm chứng; các nhận định giới hạn theo nguồn dẫn."
+  "editorialNotes": "Bản thảo chờ biên tập và kiểm chứng; các nhận định giới hạn theo nguồn dẫn.",
+  "references": [
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia (2015). Chương trình “Trung thu yêu thương”.",
+      "url": "https://baotanglichsu.vn/vi/Articles/3090/18631/chuong-trinh-trung-thu-yeu-thuong-tai-bao-tang-lich-su-quoc-gia.html"
+    },
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Vũ hội áo dài trên bức trấn phong xưa.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/19882/vu-hoi-ao-dai-tren-buc-tran-phong-xua.html"
+    }
+  ]
 }
