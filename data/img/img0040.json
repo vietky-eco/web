@@ -1,0 +1,25 @@
+{
+  "id": "img0040",
+  "title": "Cảnh quan sông Cầu (sông Như Nguyệt)",
+  "status": "draft",
+  "sourceIds": [
+    "src0067"
+  ],
+  "path": "assets/img/img0040.webp",
+  "alt": "Dòng sông Cầu (sông Như Nguyệt xưa) chảy qua vùng đồng bằng Bắc Bộ",
+  "width": 1200,
+  "height": 900,
+  "caption": "Khúc sông Cầu (gắn với tên gọi sông Như Nguyệt trong sử sách). Ảnh chụp hiện đại.",
+  "credit": "Bùi Thế Tâm",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "kind": "photograph",
+  "subjectIds": [
+    "plc0008"
+  ],
+  "articleIds": [
+    "art0019"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Ảnh chụp thực tế từ Wikimedia Commons, thu nhỏ về chiều rộng 1200px và chuyển sang WebP."
+}
