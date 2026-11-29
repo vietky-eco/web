@@ -1,0 +1,56 @@
+{
+  "id": "art0022",
+  "entityId": "cul0002",
+  "title": "Tiền đồng Thái Bình Hưng Bảo",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0005",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Quy cách tiền tròn lỗ vuông",
+      "body": "Đồng tiền đúc bằng hợp kim đồng, hình tròn có lỗ vuông ở chính giữa và vành gờ nổi đều hai mặt. Trải qua thời gian, bề mặt hiện vật phủ lớp gỉ xanh tự nhiên.",
+      "imageId": "img0005",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec002",
+      "heading": "Mặt chữ “Thái Bình Hưng Bảo”",
+      "body": "Mặt chính đúc bốn chữ Hán “Thái Bình Hưng Bảo” (ứng với niên hiệu Thái Bình đặt năm 970 thời Đinh), mặt lưng mang chữ “Đinh”. Đây là dấu hiệu nhận diện trực tiếp dòng tiền tệ bản địa thế kỷ X.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec003",
+      "heading": "Giá trị tư liệu tiền tệ",
+      "body": "Hiện vật là mẫu vật thực chứng sớm nhất còn biết về tiền kim loại mang niên hiệu riêng của nhà nước phong kiến Việt Nam.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0001",
+    "src0039"
+  ],
+  "references": [
+    {
+      "citation": "Jean-Michel Moullec (2014). Tiền Thái Bình Hưng Bảo thời Đinh. Wikimedia Commons. CC BY 2.0.",
+      "url": "https://commons.wikimedia.org/wiki/File:An36_Dinh_Bo_Linh_Thai_Binh_(12537160424).jpg",
+      "locator": "Mục Summary và Licensing."
+    },
+    {
+      "citation": "Hồng Ánh (2012). Nhà Đinh với sự nghiệp thống nhất đất nước. Bảo tàng Lịch sử quốc gia, đăng lại từ Tạp chí Xưa & Nay.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html",
+      "locator": "Đoạn mở đầu về năm 968 và các đoạn về niên hiệu Thái Bình (970), tước Giao Chỉ Quận vương (973)."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Tiền tròn lỗ vuông",
+      "description": "Quy cách tiền đúc truyền thống Đông Á, tiện xâu chuỗi bảo quản và trao đổi."
+    },
+    {
+      "term": "Niên hiệu Thái Bình",
+      "description": "Niên hiệu dùng từ năm 970 dưới triều Đinh Tiên Hoàng."
+    }
+  ],
+  "editorialNotes": "Hồ sơ hiện vật súc tích theo src0001 và src0039."
+}
