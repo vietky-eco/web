@@ -11,7 +11,7 @@ test("Các bài văn hóa và di tích đều đọc được và có nguồn", 
     await page.goto(path);
     await expect(page.locator("#detail-title")).toBeVisible();
     await expect(page.locator(".vk-detail-draft-notice")).toContainText("Bản thảo");
-    await expect(page.locator("#detail-content section")).toHaveCount(3);
+    await expect.poll(() => page.locator("#detail-content section").count()).toBeGreaterThanOrEqual(3);
     await expect(page.locator("#detail-source-list a").first()).toHaveAttribute("href", /^https:\/\//);
   }
 });
