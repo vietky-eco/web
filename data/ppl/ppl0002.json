@@ -6,10 +6,36 @@
     "per0001",
     "per0002"
   ],
-  "articleId": null,
+  "articleId": "art0007",
+  "avatarImageId": "img0030",
+  "coverImageId": "img0030",
   "status": "draft",
   "sourceIds": [
-    "src0002"
+    "src0002",
+    "src0003",
+    "src0018"
+  ],
+  "related": [
+    {
+      "targetId": "evt0002",
+      "label": "Biến cố cung đình nhà Đinh (979)"
+    },
+    {
+      "targetId": "evt0003",
+      "label": "Lê Hoàn lên ngôi (980)"
+    },
+    {
+      "targetId": "evt0004",
+      "label": "Kháng chiến chống Tống (981)"
+    },
+    {
+      "targetId": "evt0028",
+      "label": "Lễ tịch điền Đọi Sơn (987)"
+    },
+    {
+      "targetId": "plc0001",
+      "label": "Kinh đô Hoa Lư"
+    }
   ],
   "editorialNotes": "Đối chiếu ngày 2026-11-06: BTLSQG đăng lại kienthuc.net.vn, Những vua chúa đánh trận siêu đẳng trong sử Việt (2); mục Lê Đại Hành, đoạn 979 và 981: https://baotanglichsu.vn/vi/Articles/3098/14210/nhung-vua-chua-djanh-tran-sieu-djang-trong-su-viet-2.html\nBản nháp chờ nhóm review nội dung; chuẩn hóa bản ghi Source/sourceIds trong IE104-64. Không coi ghi chú này là phê duyệt công bố.\nKhông tự thêm ngày sinh, ngày mất hoặc quan hệ gia đình ngoài nội dung đã đối chiếu.",
   "title": "Lê Hoàn (Lê Đại Hành)",

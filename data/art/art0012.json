@@ -1,0 +1,53 @@
+{
+  "id": "art0012",
+  "entityId": "ppl0015",
+  "title": "Lý Thái Tông",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0032",
+  "context": "Lý Thái Tông (tên húy là Lý Phật Mã) là vị vua thứ hai của vương triều Lý, kế vị vua cha Lý Thái Tổ từ năm 1028 và trị vì tới năm 1054.\n\nTriều đại của ông đánh dấu bước chuyển quan trọng từ giai đoạn đặt nền móng ban đầu sang thời kỳ củng cố pháp chế, ổn định quyền lực trung ương và phát triển kinh tế – văn hóa tại kinh đô Thăng Long.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Ổn định ngôi báu và củng cố kỷ cương triều đình",
+      "body": "Năm 1028, khi Lý Thái Tổ qua đời, ba người em của thái tử Lý Phật Mã là Vũ Đức vương, Dực Thánh vương và Đông Chinh vương đã đem quân vây hoàng thành để tranh ngôi, sử gọi là loạn Tam vương.\n\nVới sự trung thành của các tướng lĩnh như Lê Phụng Hiểu và lực lượng cấm quân, Lý Phật Mã nhanh chóng dẹp yên biến cố, lên ngôi hoàng đế tức Lý Thái Tông, đồng thời chọn cách xử lý khoan dung đối với các anh em còn lại để ổn định hoàng tộc.\n\nSau sự kiện này, triều đình thiết lập nghi thức hội thề hằng năm tại đền Đồng Cổ để ràng buộc lòng trung thành của quan lại và củng cố trật tự chính trị."
+    },
+    {
+      "id": "sec002",
+      "heading": "Ban hành bộ Hình thư năm 1042",
+      "body": "Một trong những dấu ấn lớn nhất của triều Lý Thái Tông là việc cho biên soạn và ban hành bộ Hình thư vào năm 1042 — bộ luật thành văn đầu tiên được ghi nhận trong lịch sử các triều đại phong kiến Việt Nam.\n\nTrước đó, việc xét xử dựa nhiều vào lệ cũ và phán quyết tùy nghi của quan lại địa phương, dễ dẫn tới chồng chéo hoặc bất công.\n\nBộ Hình thư chia thành điều khoản rõ ràng, giúp việc xét xử có chuẩn mực thống nhất hơn và giảm bớt tình trạng oan sai, phản ánh bước trưởng thành của thể chế nhà nước Đại Cồ Việt ở thế kỷ XI.",
+      "imageId": "img0020",
+      "imageAfterParagraph": 3
+    },
+    {
+      "id": "sec003",
+      "heading": "Khuyến nông, bảo vệ biên giới và dựng chùa Diên Hựu",
+      "body": "Trong lĩnh vực kinh tế, Lý Thái Tông chú trọng sản xuất nông nghiệp và thủ công nghiệp: nhà vua khuyến khích dùng hàng dệt trong nước, tổ chức nghi lễ cày tịch điền và chăm lo trật tự điền sản.\n\nVề mặt văn hóa – tín ngưỡng, năm 1049 ông cho khởi dựng chùa Diên Hựu (thường gọi là chùa Một Cột) tại kinh thành Thăng Long — công trình kiến trúc mang đậm dấu ấn nghệ thuật thời Lý.\n\nQua 26 năm trị vì, Lý Thái Tông đã củng cố vững chắc nền pháp chế và uy quyền của nhà nước trung ương, mở đường cho giai đoạn hưng thịnh tiếp theo dưới thời Lý Thánh Tông."
+    }
+  ],
+  "sourceIds": [
+    "src0005"
+  ],
+  "references": [
+    {
+      "citation": "Trần Thị Vinh (2010). Thể chế chính trị ở Việt Nam thế kỷ XI–XIII dưới thời Lý. Bảo tàng Lịch sử quốc gia.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/7063/the-che-chinh-tri-o-viet-nam-the-ky-xi-xiii-duoi-thoi-ly.html",
+      "locator": "Phần pháp chế thời Lý viết về Lý Thái Tông và việc ban hành Hình thư năm 1042."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "loạn Tam vương",
+      "description": "Cuộc tranh chấp ngôi kế vị năm 1028 giữa các hoàng tử ngay sau khi vua Lý Thái Tổ băng hà."
+    },
+    {
+      "term": "Hình thư",
+      "description": "Bộ luật thành văn được ban hành năm 1042 dưới thời Lý Thái Tông."
+    },
+    {
+      "term": "chùa Diên Hựu",
+      "description": "Ngôi chùa nổi tiếng xây dựng năm 1049 tại Thăng Long, còn gọi là chùa Một Cột."
+    }
+  ],
+  "editorialNotes": "Hồ sơ nhân vật Lý Thái Tông, đối chiếu src0005. Dùng tranh minh họa nhân vật img0032 làm ảnh bìa và hiện vật đầu chim phượng thời Lý img0020 minh họa di sản kiến trúc tại Thăng Long."
+}

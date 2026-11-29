@@ -1,0 +1,22 @@
+{
+  "id": "img0035",
+  "title": "Tranh minh họa Trần Cảnh (Trần Thái Tông)",
+  "status": "draft",
+  "sourceIds": [],
+  "path": "assets/img/img0035.webp",
+  "alt": "Tranh minh họa chân dung Trần Cảnh trong triều phục và giáp lễ triều Trần thế kỷ XIII",
+  "width": 896,
+  "height": 1200,
+  "caption": "Tranh minh họa biên tập chân dung Trần Cảnh (Trần Thái Tông) gắn với buổi đầu triều Trần và cuộc kháng chiến năm 1258.",
+  "credit": "Minh họa biên tập Việt Ký",
+  "license": "Tư liệu minh họa dự án",
+  "kind": "illustration",
+  "subjectIds": [
+    "ppl0005"
+  ],
+  "articleIds": [
+    "art0010"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Tranh minh họa nhân vật trên nền giấy gió ấm; không phải chân dung đương thời."
+}

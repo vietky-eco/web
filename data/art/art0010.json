@@ -1,0 +1,60 @@
+{
+  "id": "art0010",
+  "entityId": "ppl0005",
+  "title": "Trần Cảnh (Trần Thái Tông)",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0035",
+  "context": "Trần Cảnh, tức vua Trần Thái Tông, là vị hoàng đế đầu tiên của vương triều Trần, trị vì trong giai đoạn bản lề chuyển giao từ nhà Lý sang nhà Trần đầu thế kỷ XIII.\n\nLên ngôi khi tuổi đời còn rất trẻ giữa năm 1225 sau cuộc nhường ngôi của Lý Chiêu Hoàng, ông từng bước cùng triều đình củng cố bộ máy nhà nước mới, ổn định trật tự xã hội và trực tiếp chỉ huy quân dân Đại Việt đánh bại cuộc xâm lược lần thứ nhất của quân Mông Cổ năm 1258.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Bước chuyển giao triều đại năm 1225",
+      "body": "Đầu thế kỷ XIII, triều Lý suy yếu nghiêm trọng bởi nội loạn và mất khả năng kiểm soát các thế lực địa phương. Họ Trần ở vùng Hải Ấp trở thành chỗ dựa quân sự và chính trị quan trọng nhất của triều đình Thăng Long.\n\nSau khi vua Lý Huệ Tông nhường ngôi cho công chúa Lý Chiêu Hoàng năm 1224, Thái sư Trần Thủ Độ sắp đặt cuộc hôn nhân giữa Trần Cảnh và Lý Chiêu Hoàng, rồi đến cuối năm 1225 diễn ra lễ nhường ngôi, lập nên vương triều Trần.\n\nTrong những năm đầu trị vì, dưới sự phò tá của Trần Thủ Độ và các tôn thất họ Trần, Trần Thái Tông từng bước ổn định nội chính, chỉnh đốn hành chính, luật pháp và hệ thống đê điều ở đồng bằng Bắc Bộ."
+    },
+    {
+      "id": "sec002",
+      "heading": "Trực tiếp cầm quân chống quân Mông Cổ năm 1258",
+      "body": "Đầu năm 1258, đội quân Mông Cổ do Ngột Lương Hợp Thai chỉ huy từ Vân Nam tiến dọc sông Thao xuống đánh Đại Việt. Trước thế tiến công cơ động của kỵ binh Mông Cổ ở Bình Lệ Nguyên, Trần Thái Tông trực tiếp chỉ huy mặt trận nhưng nhận thấy không nên quyết chiến tiêu hao ở vùng đồng bằng trống trải.\n\nTriều đình nhà Trần chủ động rút khỏi kinh thành Thăng Long, thực hiện kế hoạch làm trống kinh thành khiến quân Mông Cổ dù vào được Thăng Long vẫn bị thiếu hụt nghiêm trọng lương thực và gặp phải sự quấy rối từ các địa phương.\n\nKhi đối phương suy yếu, quân Trần do Trần Thái Tông cùng Thái tử Trần Hoảng và các tướng lĩnh mở cuộc phản công lớn tại Đông Bộ Đầu, buộc quân Mông Cổ phải rút chạy khỏi bờ cõi."
+    },
+    {
+      "id": "sec003",
+      "heading": "Chế độ Thái thượng hoàng và tư tưởng trị nước",
+      "body": "Năm 1258, sau khi đánh tan quân Mông Cổ, Trần Thái Tông nhường ngôi cho con là Trần Thánh Tông và lui về giữ vị trí Thái thượng hoàng — thiết lập tiền lệ phối hợp giữa hai thế hệ vua trong suốt triều Trần để giữ sự ổn định chuyển giao quyền lực.\n\nBên cạnh vai trò chính trị và quân sự, ông còn để lại trước tác tư tưởng tiêu biểu như Khóa hư lục, phản ánh tinh thần dung hòa Nho – Phật – Đạo đặc trưng của thời Trần.\n\nSự điềm tĩnh trước biến cố chuyển triều và bản lĩnh lãnh đạo trong cuộc kháng chiến năm 1258 đã đặt nền móng vững chắc cho sức mạnh của nhà Trần trong cả thế kỷ XIII."
+    }
+  ],
+  "sourceIds": [
+    "src0011"
+  ],
+  "references": [
+    {
+      "citation": "Minh Vượng (tổng hợp). Trần Thái Tông, vị vua đầu tiên trong Triều Trần (1225–1400). Bảo tàng Lịch sử quốc gia.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/14320/tran-thai-tong-vi-vua-djau-tien-trong-trieu-tran-1225-1400.html",
+      "locator": "Ghi chép về việc Trần Cảnh lên ngôi năm 1225, kháng chiến chống Mông Cổ năm 1258 và trận phản công Đông Bộ Đầu."
+    },
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Có hay không lễ cưới của Lý Chiêu Hoàng?",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/7508/co-hay-khong-le-cuoi-cua-ly-chieu-hoang.html",
+      "locator": "Tư liệu về bối cảnh chuyển giao triều đại từ Lý Chiêu Hoàng sang Trần Cảnh năm 1225."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Thái sư",
+      "description": "Chức đại thần đầu triều giữ vai trò phụ chính trọng yếu trong bộ máy quân chủ."
+    },
+    {
+      "term": "Đông Bộ Đầu",
+      "description": "Khu vực bến sông Hồng ở Thăng Long, nơi quân Trần mở trận phản công quyết định năm 1258."
+    },
+    {
+      "term": "Thái thượng hoàng",
+      "description": "Danh hiệu của vị vua đã nhường ngôi cho con nhưng vẫn cùng tham gia định hướng việc lớn của triều đình."
+    },
+    {
+      "term": "Khóa hư lục",
+      "description": "Tác phẩm triết học và thiền học tiêu biểu gắn với vua Trần Thái Tông."
+    }
+  ],
+  "editorialNotes": "Hồ sơ nhân vật Trần Cảnh (Trần Thái Tông), đối chiếu src0011 và src0023. Dùng tranh minh họa nhân vật img0035 làm ảnh bìa; giữ nguyên mốc năm và nội dung đã đối chiếu."
+}
