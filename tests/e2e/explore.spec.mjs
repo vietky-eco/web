@@ -58,18 +58,25 @@ test("trang Khám phá đáp ứng mượt trên mobile và không tràn ngang",
   expect(overflowMobile).toBe(false);
 });
 
-test("Khám phá công khai ẩn bản thảo và có trạng thái khi lỗi tải danh mục", async ({ page }) => {
+test("Khám phá công khai hiển thị các mục tuyển tập đã chọn khi catalog còn là bản thảo", async ({ page }) => {
   await page.route("**/data/catalog.json", async (route) => {
     const response = await route.fetch();
     const records = await response.json();
     await route.fulfill({ response, json: records.map(record => ({ ...record, status: "draft" })) });
   });
   await page.goto("/kham-pha?preview=0");
-  await expect(page.locator("#exp-showcase-grid")).toHaveText("Nội dung tuyển tập đang được biên tập.");
-  await expect(page.locator(".vk-exp-showcase-card")).toHaveCount(0);
+  const cards = page.locator(".vk-exp-showcase-card");
+  await expect(cards).toHaveCount(6);
+  await expect(cards.first()).toContainText("Thống nhất đất nước");
+  await expect(page.locator("#exp-lens-highlights li")).toHaveCount(0);
+  await page.getByRole("button", { name: "Danh nhân" }).click();
+  await expect(cards).toHaveCount(6);
+  await expect(cards.first()).toContainText("Đinh Bộ Lĩnh");
+});
 
+test("Khám phá vẫn chuyển được thời kỳ khi lỗi tải danh mục", async ({ page }) => {
   await page.route("**/data/catalog.json", route => route.abort());
-  await page.reload();
+  await page.goto("/kham-pha?preview=0");
   await expect(page.locator("#exp-showcase-grid")).toContainText("Chưa tải được tuyển tập");
   await page.locator('.vk-exp-lens-tab[data-dynasty="per0004"]').click();
   await expect(page.locator("#exp-lens-title")).toHaveText("Thời Trần (1225–1400)");

@@ -364,9 +364,7 @@ async function init() {
   if (main) renderExploreIcons(main);
 
   try {
-    const showcaseIds = [
-      ...new Set(Object.values(SHOWCASE_GROUPS).flat().map(item => item.id)),
-    ];
+    const showcaseIds = new Set(Object.values(SHOWCASE_GROUPS).flat().map(item => item.id));
     const dynastyImageIds = Object.values(DYNASTY_META).map(item => item.imageId);
     const fallbackImageIds = [
       ...new Set(Object.values(SHOWCASE_GROUPS).flat().map(item => item.fallbackImageId)),
@@ -399,11 +397,14 @@ async function init() {
       return;
     }
 
-    const visibleShowcaseIds = showcaseIds.filter(id => recordsById.has(id));
-    const recordCoverById = await loadRecordImages(visibleShowcaseIds, initialImages);
+    // Tuyển tập hiển thị các mục đã được chọn riêng cho trang Khám phá.
+    const showcaseRecordsById = new Map(catalog
+      .filter(record => showcaseIds.has(record.id))
+      .map(record => [record.id, record]));
+    const recordCoverById = await loadRecordImages([...showcaseRecordsById.keys()], initialImages);
 
     setupShowcase({
-      recordsById,
+      recordsById: showcaseRecordsById,
       recordCoverById,
       imagesById: initialImages,
       pathsById,
