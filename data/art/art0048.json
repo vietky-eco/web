@@ -1,0 +1,29 @@
+{
+  "id": "art0048",
+  "entityId": "evt0008",
+  "title": "Kháng chiến chống quân Nguyên (1285)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Chuẩn bị trước cuộc chiến",
+      "body": "Trước cuộc xâm lược năm 1285, triều Trần bàn kế phòng thủ và tổ chức lực lượng. Các bài viết do Bảo tàng Lịch sử quốc gia đăng tải nhắc đến Bình Than, Diên Hồng và việc bố trí quân ở những vị trí quan trọng.\n\nNhững cuộc gặp và quyết định ấy diễn ra ở các thời điểm khác nhau. Có thể đọc từng sự kiện riêng để hiểu thành phần tham dự và giới hạn của từng ghi chép."
+    },
+    {
+      "id": "sec002",
+      "heading": "Rút lui và chuyển sang phản công",
+      "body": "Trong cuộc chiến, quân Trần rút lui trước sức tiến công của đối phương rồi tổ chức phản công trên nhiều hướng. Những bài viết về Trần Nhật Duật và Trần Quang Khải nhắc đến Hàm Tử, Chương Dương trong quá trình phản công.\n\nCác hoạt động đó góp phần thay đổi cục diện và tạo điều kiện cho việc trở lại Thăng Long. Không nên đồng nhất từng trận đánh với toàn bộ cuộc kháng chiến."
+    },
+    {
+      "id": "sec003",
+      "heading": "Đối chiếu các lớp tư liệu",
+      "body": "Bài giới thiệu hiện đại có thể khác nhau về ngày tháng hoặc cách chia các đợt chiến đấu. Cần đối chiếu sử liệu khi dựng niên biểu chi tiết, đặc biệt trước khi chuyển ngày âm lịch sang dương lịch.\n\nCuộc kháng chiến năm 1285 cũng khác với cuộc chiến 1287–1288, khi các trận Vân Đồn và Bạch Đằng diễn ra. Phân biệt từng cuộc giúp người đọc theo dõi đúng bối cảnh."
+    }
+  ],
+  "sourceIds": [
+    "src0012",
+    "src0013",
+    "src0014"
+  ],
+  "editorialNotes": "Bản thảo theo nguồn dẫn; chờ biên tập và kiểm chứng trước khi công bố."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "art0049",
+  "entityId": "evt0025",
+  "title": "Phát hành tiền giấy (1396)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Tiền giấy Thông bảo hội sao",
+      "body": "Năm 1396, triều đình cuối thời Trần phát hành tiền giấy Thông bảo hội sao. Bài nghiên cứu về cải cách kinh tế của Hồ Quý Ly do Bảo tàng Lịch sử quốc gia đăng tải dẫn ghi chép về việc phát hành và đổi tiền đồng lấy tiền giấy.\n\nSự kiện thuộc giai đoạn Hồ Quý Ly có ảnh hưởng lớn trong triều đình nhưng diễn ra trước khi nhà Hồ được thành lập năm 1400."
+    },
+    {
+      "id": "sec002",
+      "heading": "Đổi tiền và lưu thông",
+      "body": "Nguồn dẫn sử cũ mô tả nhiều mệnh giá, hình vẽ trên tiền và quy định liên quan đến việc đổi, sử dụng tiền. Những chi tiết ấy cho thấy chính sách không chỉ là làm ra một vật mang giá trị mà còn liên quan tới cách nhà nước tổ chức lưu thông.\n\nMột quy định được ghi trong sử không tự cho biết đầy đủ người dân ở từng nơi đã sử dụng tiền như thế nào. Tác động thực tế cần được tìm hiểu qua nghiên cứu và bằng chứng khác."
+    },
+    {
+      "id": "sec003",
+      "heading": "Một phần của chương trình cải cách",
+      "body": "Bài viết của bảo tàng đặt tiền giấy bên cạnh các thay đổi khác về quản lý và kinh tế cuối thời Trần. Đọc chúng cùng nhau giúp hiểu bối cảnh chính sách, đồng thời tránh coi mọi cải cách diễn ra cùng lúc hoặc có cùng kết quả.\n\nCác nhận định về mục tiêu và hiệu quả của tiền giấy là cách lý giải của tác giả; người đọc có thể đối chiếu thêm để thấy những tranh luận lịch sử."
+    }
+  ],
+  "sourceIds": [
+    "src0016"
+  ],
+  "editorialNotes": "Bản thảo theo nguồn dẫn; chờ biên tập và kiểm chứng trước khi công bố."
+}

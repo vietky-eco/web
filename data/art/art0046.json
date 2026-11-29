@@ -1,0 +1,27 @@
+{
+  "id": "art0046",
+  "entityId": "evt0019",
+  "title": "Chuyển giao Lý – Trần (1225)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Từ nhà Lý sang nhà Trần",
+      "body": "Năm 1225, Lý Chiêu Hoàng nhường ngôi cho Trần Cảnh, người sau đó trở thành vua Trần Thái Tông. Bài giới thiệu về Trần Thái Tông của Bảo tàng Lịch sử quốc gia đặt sự chuyển giao này vào giai đoạn cuối triều Lý.\n\nĐây là mốc thường dùng để xác định sự khởi đầu của vương triều Trần. Việc đổi triều đại không có nghĩa mọi thiết chế và quan hệ xã hội trước đó đều thay đổi trong một ngày."
+    },
+    {
+      "id": "sec002",
+      "heading": "Những người trong cuộc",
+      "body": "Nguồn bảo tàng nhắc đến vai trò của Trần Thủ Độ trong quá trình sắp đặt chuyển giao. Lý Chiêu Hoàng và Trần Cảnh khi ấy còn nhỏ; việc tìm hiểu các nhân vật cần được đặt trong bối cảnh chính trị của triều đình.\n\nNhững chi tiết về đời sống cá nhân trong sử cũ cũng cần được đọc như ghi chép từ một bối cảnh và góc nhìn cụ thể, thay vì suy diễn suy nghĩ của người trong cuộc."
+    },
+    {
+      "id": "sec003",
+      "heading": "Từ sự kiện đến một triều đại",
+      "body": "Nhà Trần tiếp tục tổ chức bộ máy và đối diện nhiều vấn đề về quản lý đất nước. Về sau, cuộc kháng chiến chống quân Mông Cổ năm 1258 là một mốc khác gắn với thời Trần Thái Tông.\n\nPhân biệt việc nhường ngôi năm 1225 với những diễn biến sau giúp người đọc theo dõi tiến trình dài thay vì gom tất cả vào một bước ngoặt."
+    }
+  ],
+  "sourceIds": [
+    "src0011"
+  ],
+  "editorialNotes": "Bản thảo theo nguồn dẫn; chờ biên tập và kiểm chứng trước khi công bố."
+}

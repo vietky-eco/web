@@ -1,0 +1,27 @@
+{
+  "id": "art0045",
+  "entityId": "evt0018",
+  "title": "Lập trang Vân Đồn (1149)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Trang Vân Đồn năm 1149",
+      "body": "Theo bài giới thiệu di tích trên cổng thông tin Quảng Ninh, triều Lý lập trang Vân Đồn năm 1149, dưới thời Lý Anh Tông. Đây là một mốc gắn với hoạt động giao thương đường biển của Đại Việt.\n\nVị trí ở vùng biển đảo Đông Bắc giúp Vân Đồn gắn với các tuyến đi lại bằng thuyền. Việc lập trang cần được tìm hiểu cùng cách triều đình tổ chức hoạt động trao đổi với thương nhân từ bên ngoài."
+    },
+    {
+      "id": "sec002",
+      "heading": "Một mạng lưới bến thuyền",
+      "body": "Nguồn địa phương mô tả thương cảng trong một không gian rộng gồm các đảo, vụng neo đậu và điểm trao đổi thuộc vùng vịnh Bái Tử Long. Vì vậy, không nên hình dung toàn bộ thương cảng như một bến duy nhất.\n\nNhững địa điểm trong mạng lưới có thể giữ vai trò khác nhau theo thời gian. Nguồn cũng giới thiệu dấu tích khảo cổ như mảnh gốm, sành, sứ tại một số địa điểm."
+    },
+    {
+      "id": "sec003",
+      "heading": "Đọc dấu tích và thời gian",
+      "body": "Mốc năm 1149 nói về việc lập trang dưới thời Lý. Hoạt động tại vùng Vân Đồn còn kéo dài qua những giai đoạn sau, vì thế một hiện vật hoặc bến cảng cụ thể cần được xem cùng niên đại của chính nó.\n\nVân Đồn cũng xuất hiện trong câu chuyện kháng chiến năm 1288. Hoạt động thương mại và trận đánh là những chủ đề liên quan đến cùng vùng biển nhưng không phải một sự kiện."
+    }
+  ],
+  "sourceIds": [
+    "src0010"
+  ],
+  "editorialNotes": "Bản thảo theo nguồn dẫn; chờ biên tập và kiểm chứng trước khi công bố."
+}
