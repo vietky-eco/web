@@ -1,0 +1,57 @@
+{
+  "id": "art0016",
+  "entityId": "plc0003",
+  "title": "Sông Bạch Đằng",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0015",
+  "context": "Sông Bạch Đằng là tuyến sông chiến lược nối vùng đồng bằng Bắc Bộ với cửa biển Đông Bắc, gắn liền với những chiến thắng thủy chiến lừng lẫy trong lịch sử giữ nước của dân tộc Việt Nam.\n\nTừ trận thủy chiến năm 938 của Ngô Quyền, cuộc kháng chiến chống Tống năm 981 dưới thời Lê Hoàn cho đến chiến thắng quyết định năm 1288 của quân dân nhà Trần, địa hình sông nước và quy luật thủy triều nơi đây đã nhiều lần trở thành lợi thế lớn cho quân đội Đại Việt.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Địa thế sông nước và quy luật thủy triều",
+      "body": "Lưu vực sông Bạch Đằng có lòng sông rộng, nhiều nhánh sông nhỏ, bãi bồi và rừng ngập mặn đan xen, lại chịu ảnh hưởng mạnh mẽ của chế độ nhật triều với biên độ lên xuống của con nước rất rõ rệt.\n\nĐặc điểm tự nhiên ấy cho phép quân phòng thủ dễ dàng giấu quân mai phục trong các nhánh sông phụ, đồng thời tận dụng sự chênh lệch mực nước giữa triều lên và triều xuống để khống chế tàu thuyền đối phương."
+    },
+    {
+      "id": "sec002",
+      "heading": "Chiến sự năm 981 dưới thời Tiền Lê",
+      "body": "Đầu năm 981, khi thủy quân nhà Tống do Hầu Nhân Bảo và Lưu Trừng tiến đánh Đại Cồ Việt, vùng sông Bạch Đằng trở thành một trong những địa bàn giao tranh quyết liệt đầu tiên.\n\nDù gặp nhiều thử thách trước lực lượng thủy quân đông đảo của đối phương, vua Lê Đại Hành vẫn kiên trì tổ chức kháng cự, làm tiêu hao và kìm chân quân Tống trước khi tung đòn phản công quyết định đánh bại cuộc xâm lược.",
+      "imageId": "img0021",
+      "imageAfterParagraph": 2
+    },
+    {
+      "id": "sec003",
+      "heading": "Trận địa cọc và chiến thắng Bạch Đằng năm 1288",
+      "body": "Gần ba thế kỷ sau, ngày 9 tháng 4 năm 1288, Quốc công Tiết chế Trần Quốc Tuấn chọn sông Bạch Đằng làm nơi chặn đánh đạo thủy quân rút lui của Ô Mã Nhi và Phàn Tiếp.\n\nHàng loạt bãi cọc gỗ vót nhọn đầu được đóng ngầm tại các cửa lạch; khi nước triều rút, thuyền chiến nhà Nguyên mắc kẹt giữa trận địa cọc và bị quân dân nhà Trần hợp kích tiêu diệt, khép lại hoàn toàn cuộc xâm lược lần thứ ba của đế quốc Nguyên.",
+      "imageId": "img0024",
+      "imageAfterParagraph": 2
+    }
+  ],
+  "sourceIds": [
+    "src0002",
+    "src0015"
+  ],
+  "references": [
+    {
+      "citation": "Hoàng Phương (2013). Những vua chúa đánh trận siêu đẳng trong sử Việt (2). Bảo tàng Lịch sử quốc gia, đăng lại từ kienthuc.net.vn.",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/14210/nhung-vua-chua-djanh-tran-sieu-djang-trong-su-viet-2.html",
+      "locator": "Mục Lê Đại Hành, ghi nhận chiến sự trên sông Bạch Đằng năm 981."
+    },
+    {
+      "citation": "Hoàng Phương (2013). 10 trận thủy chiến kinh điển trong sử Việt (2). Bảo tàng Lịch sử quốc gia, đăng lại từ kienthuc.net.vn.",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66590/10-tran-thuy-chien-kinh-djien-trong-su-viet-2.html",
+      "locator": "Mục Trận Bạch Đằng năm 1288."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "thủy triều",
+      "description": "Hiện tượng nước biển dâng lên và hạ xuống theo chu kỳ, được quân Đại Việt vận dụng trong trận Bạch Đằng."
+    },
+    {
+      "term": "bãi cọc Bạch Đằng",
+      "description": "Hệ thống cọc gỗ vót nhọn đóng ngầm dưới lòng sông để ngăn chặn và phá vỡ đội hình thuyền chiến địch khi nước rút."
+    }
+  ],
+  "editorialNotes": "Hồ sơ địa danh Sông Bạch Đằng, đối chiếu src0002 và src0015; dùng ảnh cửa sông Bạch Đằng img0015, tranh trưng bày img0021 và hiện vật cọc gỗ img0024."
+}

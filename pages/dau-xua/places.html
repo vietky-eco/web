@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Những vùng đất gắn liền với lịch sử" />
+  <meta name="description" content="Khám phá bảy địa danh lịch sử tiêu biểu gắn liền với các kinh đô, chiến địa sông nước và di tích văn hiến Việt Nam từ thế kỷ X đến XIV." />
   <meta name="theme-color" content="#E1CFB8" />
   <title>Địa danh lịch sử | Việt Ký</title>
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Địa danh lịch sử | Việt Ký" />
-  <meta property="og:description" content="Những vùng đất gắn liền với lịch sử" />
+  <meta property="og:description" content="Những vùng đất gắn liền với lịch sử Việt Nam" />
   <meta property="og:url" content="https://vietky.tdmdev.top/dau-xua/dia-danh" />
   <meta property="og:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
   <meta property="og:locale" content="vi_VN" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Địa danh lịch sử | Việt Ký" />
-  <meta name="twitter:description" content="Những vùng đất gắn liền với lịch sử" />
+  <meta name="twitter:description" content="Những vùng đất gắn liền với lịch sử Việt Nam" />
   <meta name="twitter:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
 
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
@@ -32,31 +32,126 @@
   <link rel="stylesheet" href="/css/components/footer.css" />
   <link rel="stylesheet" href="/css/components/scroll-progress.css" />
   <link rel="stylesheet" href="/css/components/back-to-top.css" />
-  <link rel="stylesheet" href="/css/pages/information.css" />
+  <link rel="stylesheet" href="/css/pages/places.css" />
 </head>
-<body id="top" class="vk-info-page">
+<body id="top" class="vk-places-body">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="vk-info-main">
-    <p class="vk-info-eyebrow">DẤU XƯA</p>
-    <h1>Địa danh lịch sử</h1>
-    <p>Những vùng đất gắn liền với lịch sử</p>
-    <h2>Cùng chuyên mục</h2>
-    <nav aria-label="Cùng chuyên mục">
-      <ul>
-        <li><a href="/dau-xua/di-tich">Di tích &amp; Kiến trúc</a></li>
-        <li><a href="/dau-xua/hien-vat">Hiện vật lịch sử</a></li>
-        <li><a href="/dau-xua/ban-do">Bản đồ lịch sử</a></li>
-      </ul>
-    </nav>
-    <p class="vk-info-note">
-      Nội dung đang được biên soạn. Các bài viết sẽ được bổ sung tại đây.
-    </p>
+
+  <main id="main-content" class="vk-places-page">
+    <div class="vk-places-container">
+      <nav class="vk-places-breadcrumb" aria-label="Đường dẫn trang">
+        <ol>
+          <li><a href="/">Trang chủ</a></li>
+          <li><span class="vk-places-sep" aria-hidden="true">/</span></li>
+          <li><a href="/kham-pha#dau-xua">Dấu xưa</a></li>
+          <li><span class="vk-places-sep" aria-hidden="true">/</span></li>
+          <li><span aria-current="page">Địa danh lịch sử</span></li>
+        </ol>
+      </nav>
+
+      <header class="vk-places-hero">
+        <div class="vk-places-hero-copy">
+          <p class="vk-places-eyebrow">DẤU XƯA · 968–1400</p>
+          <h1 class="vk-places-title">Địa danh lịch sử</h1>
+          <p class="vk-places-lead">
+            Những kinh đô, bến sông và không gian văn hiến ghi dấu bước chuyển của Đại Cồ Việt – Đại Việt qua bốn triều đại Đinh, Tiền Lê, Lý và Trần.
+          </p>
+        </div>
+        <div class="vk-places-search-wrap">
+          <label for="places-filter-input" class="vk-places-search-label">Tìm kiếm địa danh</label>
+          <input
+            id="places-filter-input"
+            class="vk-places-search-input"
+            type="search"
+            placeholder="Tìm theo tên địa danh, thời kỳ hoặc sự kiện…"
+            autocomplete="off"
+          />
+        </div>
+      </header>
+
+      <section id="place-featured-wrap" class="vk-place-featured-wrap" aria-label="Địa danh tiêu điểm">
+        <article id="place-featured" class="vk-place-featured">
+          <figure class="vk-place-featured-media">
+            <img id="featured-place-img" src="" alt="" decoding="async" />
+            <span id="featured-place-kind" class="vk-place-kind-badge"></span>
+          </figure>
+          <div class="vk-place-featured-body">
+            <p class="vk-places-eyebrow">ĐỊA DANH TIÊU ĐIỂM</p>
+            <h2 id="featured-place-title" class="vk-place-featured-title">Đang tải…</h2>
+            <p id="featured-place-periods" class="vk-place-featured-periods"></p>
+            <p id="featured-place-summary" class="vk-place-featured-summary"></p>
+            <ul id="featured-place-tags" class="vk-place-tags" aria-label="Sự kiện và nhân vật gắn liền"></ul>
+            <a id="featured-place-cta" class="vk-place-featured-cta" href="/dau-xua/dia-danh/hoa-lu">
+              Khám phá địa danh <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <section class="vk-places-filter-panel" aria-label="Lọc địa danh theo loại hình và thời kỳ">
+        <div class="vk-places-filter-row">
+          <span class="vk-places-filter-label" id="filter-kind-label">Loại hình</span>
+          <div id="places-kind-filters" class="vk-places-filters" role="group" aria-labelledby="filter-kind-label">
+            <button type="button" class="vk-places-filter is-active" data-kind="all" aria-pressed="true">Tất cả</button>
+            <button type="button" class="vk-places-filter" data-kind="capital" aria-pressed="false">Kinh đô</button>
+            <button type="button" class="vk-places-filter" data-kind="river" aria-pressed="false">Chiến địa sông nước</button>
+            <button type="button" class="vk-places-filter" data-kind="heritage" aria-pressed="false">Di tích văn hiến</button>
+          </div>
+        </div>
+        <div class="vk-places-filter-row">
+          <span class="vk-places-filter-label" id="filter-era-label">Thời kỳ</span>
+          <div id="places-period-filters" class="vk-places-filters" role="group" aria-labelledby="filter-era-label">
+            <button type="button" class="vk-places-filter vk-places-filter--era is-active" data-period="all" aria-pressed="true">Mọi thời kỳ</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="vk-places-status-bar">
+        <p id="places-count" class="vk-places-count" role="status" aria-live="polite">
+          Đang tải danh sách địa danh…
+        </p>
+      </div>
+
+      <section id="places-grid" class="vk-places-grid" aria-label="Danh sách địa danh lịch sử"></section>
+
+      <section id="places-empty" class="vk-places-empty" hidden>
+        <h2>Không tìm thấy địa danh phù hợp</h2>
+        <p>Thử đổi loại hình, thời kỳ hoặc xóa từ khóa tìm kiếm.</p>
+        <button type="button" id="places-reset-btn" class="vk-places-reset-btn">
+          Xem tất cả địa danh
+        </button>
+      </section>
+
+      <section class="vk-places-crossnav" aria-labelledby="crossnav-title">
+        <div class="vk-places-crossnav-head">
+          <p class="vk-places-eyebrow">CÙNG CHUYÊN MỤC</p>
+          <h2 id="crossnav-title">Tiếp tục khám phá Dấu xưa</h2>
+        </div>
+        <nav class="vk-places-crossnav-grid" aria-label="Cùng chuyên mục">
+          <a class="vk-places-crossnav-card" href="/dau-xua/di-tich">
+            <strong>Di tích &amp; Kiến trúc</strong>
+            <span>Những công trình lưu dấu thời gian</span>
+          </a>
+          <a class="vk-places-crossnav-card" href="/dau-xua/hien-vat">
+            <strong>Hiện vật lịch sử</strong>
+            <span>Những chứng tích từ quá khứ</span>
+          </a>
+          <a class="vk-places-crossnav-card" href="/dau-xua/ban-do">
+            <strong>Bản đồ lịch sử</strong>
+            <span>Lịch sử qua không gian địa lý</span>
+          </a>
+        </nav>
+      </section>
+    </div>
   </main>
+
   <div class="back-to-top-anchor"></div>
   <div id="site-footer"></div>
   <div id="site-scroll-progress"></div>
+
   <script src="/js/components/back-to-top.js" defer></script>
   <script type="module" src="/js/core/component-loader.js?v=2"></script>
+  <script type="module" src="/js/pages/places.js"></script>
 </body>
 </html>
