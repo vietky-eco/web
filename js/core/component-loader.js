@@ -49,34 +49,24 @@ function markActivePage() {
     });
 }
 
-async function initComponents() {
-  // Một component tải lỗi không chặn component còn lại.
-  const [headerResult, footerResult, progressResult] = await Promise.allSettled([
-    loadComponent("site-header", "header.html"),
-    loadComponent("site-footer", "footer.html"),
-    loadComponent("site-scroll-progress", "scroll-progress.html"),
-  ]);
-
-  if (headerResult.status === "rejected") {
-    console.error("Không tải được Header:", headerResult.reason);
-    document.getElementById("site-header").innerHTML =
-      '<a href="/">Việt Ký</a>';
+function initComponents() {
+  // Từng thành phần sẵn sàng độc lập; footer chậm không chặn điều hướng.
+  const headerHost = document.getElementById("site-header");
+  if (headerHost) {
+    loadComponent("site-header", "header.html").then(host => {
+      const header = host?.querySelector(".vk-header");
+      if (!header) throw new Error("Header không hợp lệ.");
+      initHeader(header);
+      markActivePage();
+    }).catch(error => {
+      console.error("Không tải được Header:", error);
+      headerHost.innerHTML = '<a href="/">Việt Ký</a>';
+    });
   }
-
-  if (footerResult.status === "rejected") {
-    console.error("Không tải được Footer:", footerResult.reason);
-  }
-
-  if (progressResult.status === "fulfilled") {
-    initScrollProgress(progressResult.value);
-  } else {
-    console.error("Không tải được thanh tiến độ:", progressResult.reason);
-  }
-
-  if (headerResult.status === "fulfilled") {
-    markActivePage();
-    initHeader(headerResult.value?.querySelector(".vk-header"));
-  }
+  loadComponent("site-footer", "footer.html").then(markActivePage)
+    .catch(error => console.error("Không tải được Footer:", error));
+  loadComponent("site-scroll-progress", "scroll-progress.html").then(initScrollProgress)
+    .catch(error => console.error("Không tải được thanh tiến độ:", error));
 }
 
 initComponents();
