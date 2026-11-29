@@ -77,11 +77,15 @@
   font-size: 15px;
   font-weight: var(--vk-weight-medium);
   text-decoration: none;
-  transition: background-color var(--vk-motion-fast) var(--vk-ease);
+  transition:
+    background-color var(--vk-motion-fast) var(--vk-ease),
+    transform var(--vk-motion-fast) var(--vk-ease);
 }
 
 .vk-beliefs-cta:hover {
   background: var(--vk-action-hover);
+  color: var(--vk-on-action);
+  transform: translateY(-1px);
 }
 
 .vk-beliefs-cta:focus-visible,
@@ -203,6 +207,11 @@
 
 .vk-beliefs-articles .vk-topic-link:hover strong {
   color: var(--vk-action);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.vk-beliefs-articles [data-topic-articles] > a:hover {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
