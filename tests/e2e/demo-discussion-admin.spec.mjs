@@ -130,6 +130,28 @@ test("Thảo luận 5 bài chuyên sâu: mẫu tĩnh không nhân đôi, chặn 
   expect(errors).toEqual([]);
 });
 
+test("Trang admin giữ nội dung đang nhập khi dữ liệu gốc tải chậm", async ({ page }) => {
+  let release;
+  const gate = new Promise(resolve => { release = resolve; });
+  await page.route("**/data/evt/evt0021.json", async route => {
+    await gate;
+    await route.continue();
+  });
+
+  await page.goto("/admin", { waitUntil: "domcontentloaded" });
+  await page.locator("#admin-post-title").fill("Tiêu đề đang biên tập");
+  await page.locator("#admin-post-content").fill("Nội dung đang biên tập");
+  await page.locator("#admin-save-draft-btn").click();
+  await expect(page.locator("#admin-draft-badge")).toHaveText("Đã có bản nháp cục bộ");
+  release();
+  await expect(page.locator("#admin-event-summary")).not.toBeEmpty();
+  await expect(page.locator("#admin-post-title")).toHaveValue("Tiêu đề đang biên tập");
+  await expect(page.locator("#admin-post-content")).toHaveValue("Nội dung đang biên tập");
+  await page.reload();
+  await expect(page.locator("#admin-post-title")).toHaveValue("Tiêu đề đang biên tập");
+  await expect(page.locator("#admin-post-content")).toHaveValue("Nội dung đang biên tập");
+});
+
 test("Trang /admin demo đăng bài: lưu nháp, xuất bản, nháp không ghi đè xuất bản, gỡ xuất bản về JSON gốc", async ({ page }) => {
   const errors = [];
   page.on("pageerror", error => errors.push(error.message));

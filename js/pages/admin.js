@@ -69,44 +69,18 @@ function validateForm({ title, content }) {
   return true;
 }
 
-async function initAdmin() {
-  let defaultTitle = "Hội nghị Diên Hồng (trước kháng chiến 1285)";
-  let defaultSummary = "";
-
-  try {
-    const [entity, slugIndex] = await Promise.all([
-      loadContent(DEMO_ADMIN_EVENT_ID),
-      loadSlugIndex().catch(() => ({})),
-    ]);
-    defaultTitle = entity.title || defaultTitle;
-    defaultSummary = entity.summary || "";
-    const paths = indexDetailPaths(slugIndex);
-    const resolvedUrl = detailPath(DEMO_ADMIN_EVENT_ID, paths);
-    if (resolvedUrl && !resolvedUrl.startsWith("/pages/detail")) {
-      viewLinkEl.href = resolvedUrl;
-    }
-  } catch {
-    showFeedback("Không tải được JSON sự kiện gốc, dùng thông tin dự phòng.", true);
-  }
-
+function initAdmin() {
+  const defaultTitle = "Hội nghị Diên Hồng (trước kháng chiến 1285)";
   eventNameEl.textContent = `${defaultTitle} (${DEMO_ADMIN_EVENT_ID})`;
-  eventSummaryEl.textContent = defaultSummary;
-
   const draft = getDemoDraft(DEMO_ADMIN_EVENT_ID);
   const published = getDemoPublished(DEMO_ADMIN_EVENT_ID);
-
-  if (draft) {
-    titleInput.value = draft.title;
-    contentInput.value = draft.content;
-  } else if (published) {
-    titleInput.value = published.title;
-    contentInput.value = published.content;
-  } else {
-    titleInput.value = defaultTitle;
-    contentInput.value = defaultSummary
-      ? `${defaultSummary}\n\nTriều Trần triệu tập các phụ lão cả nước về kinh đô Thăng Long trước cuộc kháng chiến chống quân Nguyên lần thứ hai năm 1285, thể hiện sự đồng lòng giữa triều đình và dân chúng trước nguy cơ ngoại xâm.`
-      : "";
-  }
+  const saved = draft || published;
+  titleInput.value = saved?.title ?? defaultTitle;
+  contentInput.value = saved?.content ?? "";
+  let formTouched = Boolean(saved);
+  const markTouched = () => { formTouched = true; };
+  titleInput.addEventListener("input", markTouched);
+  contentInput.addEventListener("input", markTouched);
 
   updateBadges();
 
@@ -143,6 +117,26 @@ async function initAdmin() {
     updateBadges();
     showFeedback("Đã gỡ bản xuất bản demo. Trang sự kiện đã trở về nội dung JSON gốc.");
   });
+
+  loadContent(DEMO_ADMIN_EVENT_ID).then(entity => {
+    const title = entity.title || defaultTitle;
+    const summary = entity.summary || "";
+    eventNameEl.textContent = `${title} (${DEMO_ADMIN_EVENT_ID})`;
+    eventSummaryEl.textContent = summary;
+    if (!formTouched) {
+      titleInput.value = title;
+      contentInput.value = summary
+        ? `${summary}\n\nTriều Trần triệu tập các phụ lão cả nước về kinh đô Thăng Long trước cuộc kháng chiến chống quân Nguyên lần thứ hai năm 1285, thể hiện sự đồng lòng giữa triều đình và dân chúng trước nguy cơ ngoại xâm.`
+        : "";
+    }
+  }).catch(() => {
+    if (!formTouched) showFeedback("Không tải được JSON sự kiện gốc, dùng thông tin dự phòng.", true);
+  });
+
+  loadSlugIndex().then(slugIndex => {
+    const resolvedUrl = detailPath(DEMO_ADMIN_EVENT_ID, indexDetailPaths(slugIndex));
+    if (resolvedUrl && !resolvedUrl.startsWith("/pages/detail")) viewLinkEl.href = resolvedUrl;
+  }).catch(() => {});
 }
 
 initAdmin();
