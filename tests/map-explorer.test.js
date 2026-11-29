@@ -11,4 +11,5 @@ test("chỉ đặt các địa danh có điểm đại diện và tọa độ n�
   assert.ok(nodes.every(item => item.x >= 70 && item.x <= 620 && item.y >= 40 && item.y <= 390));
   assert.equal(projectCoordinates(100, 20), null);
   assert.deepEqual(getPlaceNodes([], refs.points), []);
+  assert.deepEqual(getPlaceNodes(catalog, [null, {}, { placeId: "plc0002", latitude: 21, longitude: 105.8 }]), []);
 });

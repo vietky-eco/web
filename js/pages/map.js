@@ -7,6 +7,7 @@ const content = document.getElementById("map-content");
 const select = document.getElementById("map-place-select");
 const diagram = document.getElementById("map-diagram");
 const details = document.getElementById("map-details");
+const coordinateStatus = document.getElementById("map-coordinate-status");
 const svgNamespace = "http://www.w3.org/2000/svg";
 
 function svgElement(name, attributes = {}) {
@@ -15,8 +16,15 @@ function svgElement(name, attributes = {}) {
   return element;
 }
 
-function renderPlaces(places, references, paths) {
+function renderPlaces(places, references, paths, coordinatesAvailable) {
   const nodes = getPlaceNodes(places, references);
+  diagram.replaceChildren();
+  select.replaceChildren();
+  diagram.toggleAttribute("hidden", !coordinatesAvailable || !nodes.length);
+  coordinateStatus.hidden = coordinatesAvailable && nodes.length > 0;
+  coordinateStatus.textContent = coordinatesAvailable
+    ? "Chưa có điểm tọa độ được đối chiếu trong vùng hiển thị. Bạn vẫn có thể chọn địa danh ở danh sách."
+    : "Không tải được tọa độ. Bạn vẫn có thể chọn và đọc các địa danh trong danh sách.";
   const grid = svgElement("g", { "aria-hidden": "true", class: "map-grid" });
   [["105,4°Đ", 70, 410], ["106,05°Đ", 620, 410], ["21,2°B", 10, 45], ["19,9°B", 10, 390]].forEach(([label, x, y]) => {
     const mark = svgElement("text", { x, y });
@@ -61,12 +69,19 @@ function renderPlaces(places, references, paths) {
     if (reference) {
       location.textContent = `Điểm đại diện: ${reference.name} · ${reference.coordinateText}. `;
       const source = document.createElement("a");
-      source.href = reference.source;
-      source.textContent = "Nguồn tọa độ UNESCO";
-      source.target = "_blank";
-      source.rel = "noopener noreferrer";
-      location.append(source);
-    } else location.textContent = "Chưa có tọa độ đại diện được đối chiếu; địa danh này chưa được đặt trên bản đồ.";
+      try {
+        const url = new URL(reference.source);
+        if (["http:", "https:"].includes(url.protocol) && !url.username && !url.password) {
+          source.href = url.href;
+          source.textContent = "Nguồn tọa độ";
+          source.target = "_blank";
+          source.rel = "noopener noreferrer";
+          location.append(source);
+        }
+      } catch { /* Không hiển thị liên kết khi nguồn không hợp lệ. */ }
+    } else location.textContent = coordinatesAvailable
+      ? "Chưa có tọa độ đại diện được đối chiếu; địa danh này chưa được đặt trên bản đồ."
+      : "Không thể xác định tọa độ vì dữ liệu chưa tải được.";
     details.replaceChildren(title, summary, location, link);
   }
   select.addEventListener("change", () => update(select.value));
@@ -75,17 +90,24 @@ function renderPlaces(places, references, paths) {
 
 async function initMap() {
   try {
-    const [catalog, index, referenceResponse] = await Promise.all([
-      loadCatalog(), loadSlugIndex().catch(() => ({})), fetch(new URL("../../data/map/coordinate-references.json", import.meta.url)),
+    const [catalog, index, references] = await Promise.all([
+      loadCatalog(),
+      loadSlugIndex().catch(() => ({})),
+      fetch(new URL("../../data/map/coordinate-references.json", import.meta.url))
+        .then(response => {
+          if (!response.ok) throw new Error("Không tải được nguồn tọa độ.");
+          return response.json();
+        })
+        .then(data => {
+          if (!Array.isArray(data.points)) throw new Error("Dữ liệu tọa độ không hợp lệ.");
+          return data.points;
+        }).catch(() => null),
     ]);
-    if (!referenceResponse.ok) throw new Error("Không tải được nguồn tọa độ.");
-    const references = await referenceResponse.json();
-    if (!Array.isArray(references.points)) throw new Error("Dữ liệu tọa độ không hợp lệ.");
     const url = new URL(window.location.href);
     const preview = ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname) && url.searchParams.get("preview") === "1";
     const places = catalog.filter(item => item.type === "place" && (item.status === "published" || preview));
     if (!places.length) { status.textContent = "Địa danh đang được biên tập. Mời bạn quay lại sau."; return; }
-    renderPlaces(places, references.points, indexDetailPaths(index));
+    renderPlaces(places, references ?? [], indexDetailPaths(index), references !== null);
     status.hidden = true;
     content.hidden = false;
   } catch {
