@@ -100,3 +100,8 @@ button {
     scroll-behavior: auto;
   }
 }
+
+.vk-directory-recovery { margin: 1rem 0; padding: 1rem 1.25rem; background: var(--vk-surface-muted); color: var(--vk-text); line-height: var(--vk-leading-reading); }
+.vk-directory-recovery p { margin: 0 0 .75rem; }
+.vk-directory-recovery button { min-height: 44px; padding: .5rem .9rem; border: 1px solid var(--vk-action); background: transparent; color: var(--vk-action); font: inherit; font-weight: 600; cursor: pointer; }
+.vk-directory-recovery button:focus-visible { outline: 2px solid var(--vk-focus); outline-offset: 3px; }

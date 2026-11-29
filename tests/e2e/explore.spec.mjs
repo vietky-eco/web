@@ -27,3 +27,26 @@ test("trang Khám phá có trạng thái trống công khai và không tràn tr�
   await expect(page.locator("#van-hoa a")).toHaveCount(4);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
+
+test("nhóm nội dung thu gọn, mở rộng bằng bàn phím và không mất liên kết", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/kham-pha?preview=1");
+  const group = page.locator("#explore-topics .explore-group").first();
+  await expect(group).toBeVisible();
+  await expect(group.locator("li:visible")).toHaveCount(3);
+  const all = await group.locator("li").count();
+  expect(all).toBeGreaterThan(3);
+  const toggle = group.locator(".explore-show-more");
+  await expect(toggle).toContainText("Xem thêm");
+  await toggle.focus();
+  await page.keyboard.press("Enter");
+  await expect(toggle).toHaveAttribute("aria-expanded", "true");
+  await expect(group.locator("li:visible")).toHaveCount(all);
+  await expect(toggle).toHaveText("Thu gọn");
+  await page.keyboard.press("Enter");
+  await expect(toggle).toHaveAttribute("aria-expanded", "false");
+  await expect(group.locator("li:visible")).toHaveCount(3);
+  await expect(toggle).toBeFocused();
+  await expect(page.locator(".explore-intro")).toHaveCSS("display", "grid");
+  await expect(page.locator(".explore-intro-image img")).toBeVisible();
+});

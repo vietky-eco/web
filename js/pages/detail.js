@@ -5,6 +5,7 @@ import {
   loadSlugIndex,
 } from "../core/detail-routes.js";
 import { renderArticle } from "../engine/article-renderer.js";
+import { renderStoryLinks } from "../components/story-links.js";
 import { initArticleContents } from "../components/article-contents.js";
 import { initArticleGlossary } from "../components/article-glossary.js";
 import { initArticleAudio, isValidArticleAudio } from "../components/article-audio.js";
@@ -209,11 +210,18 @@ async function initDetail() {
   try {
     const { id, index, path } = await resolveRoute();
     const entity = await loadContent(id);
-    const article = entity.articleId
-      ? await loadContent(entity.articleId)
-      : null;
-    if (article && article.entityId !== entity.id) {
-      throw new Error("Bài viết không khớp với tư liệu đang mở.");
+    let article = null;
+    let articleUnavailable = false;
+    if (entity.articleId) {
+      try {
+        article = await loadContent(entity.articleId);
+        if (article.entityId !== entity.id) {
+          article = null;
+          articleUnavailable = true;
+        }
+      } catch {
+        articleUnavailable = true;
+      }
     }
     const relatedIds = new Set((entity.related ?? []).map(item => item.targetId));
     const personIds = [...new Set(entity.personIds ?? [])]
@@ -246,6 +254,20 @@ async function initDetail() {
       sectionImages: images,
       meta: periodMeta,
     });
+    if (articleUnavailable) {
+      const notice = document.createElement("div");
+      notice.className = "vk-detail-recovery";
+      notice.setAttribute("role", "status");
+      const message = document.createElement("p");
+      message.textContent = "Không tải được bài viết đầy đủ. Bạn vẫn có thể đọc tóm tắt và xem các nguồn bên dưới.";
+      const retry = document.createElement("button");
+      retry.type = "button";
+      retry.textContent = "Tải lại bài viết";
+      retry.addEventListener("click", () => location.reload());
+      notice.append(message, retry);
+      articleElement.querySelector("#detail-summary").after(notice);
+      articleElement.querySelector("#detail-content .vk-detail-empty")?.remove();
+    }
     if (entity.type === "culture" && ["phong-tuc", "tin-nguong", "nghe-thuat", "le-hoi", "di-tich"].includes(entity.categoryId) && entity.status !== "published") {
       const notice = document.createElement("p");
       notice.className = "vk-detail-draft-notice";
@@ -275,6 +297,7 @@ async function initDetail() {
       entity.title;
     articleElement.hidden = false;
     document.getElementById("detail-back").hidden = false;
+    renderStoryLinks(articleElement, entity, article);
     initArticleContents(articleElement);
     if (article?.glossary?.length) {
       articleElement.classList.add("vk-detail-article--glossary");

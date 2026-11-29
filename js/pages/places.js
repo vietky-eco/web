@@ -1,3 +1,4 @@
+import { showDirectoryRecovery, showFeaturedImage } from "../components/directory-recovery.js";
 import { loadCatalog } from "../core/catalog-loader.js";
 import { loadContent } from "../core/content-loader.js";
 import { detailPath, indexDetailPaths, loadSlugIndex } from "../core/detail-routes.js";
@@ -77,8 +78,7 @@ function renderFeatured(place) {
   }
   featuredWrap.hidden = false;
   const meta = PLACE_META[place.id] ?? { kindLabel: "Địa danh lịch sử" };
-  featuredImg.src = place.image?.path ? `/${place.image.path}` : "";
-  featuredImg.alt = place.image?.alt || place.title;
+  showFeaturedImage(featuredImg, place.image, place.title);
   featuredKind.textContent = meta.kindLabel;
   featuredTitle.textContent = place.title;
   featuredPeriods.textContent = formatPeriods(place.periodIds);
@@ -229,10 +229,14 @@ async function initPlacesPage() {
       image: imgById.get(place.coverImageId ?? PLACE_META[place.id]?.imageId) ?? null,
     }));
 
+    const missing = loadedPlaces.filter(item => !item).length + loadedPeriods.filter(item => !item).length;
+    if (missing) showDirectoryRecovery(countLabel, `Một số tư liệu (${missing}) chưa tải được; danh sách có thể chưa đầy đủ.`);
     buildFilterButtons();
     renderPlaces();
   } catch {
-    countLabel.textContent = "Không thể tải danh sách địa danh. Vui lòng tải lại trang.";
+    featuredWrap.hidden = true;
+    countLabel.textContent = "Không thể tải danh sách địa danh.";
+    showDirectoryRecovery(countLabel, "Vui lòng thử tải lại danh sách.");
   }
 }
 
