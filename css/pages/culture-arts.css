@@ -192,6 +192,7 @@
 
 .vk-arts-exhibit-source a:hover {
   color: var(--vk-action);
+  text-decoration: underline;
 }
 
 /* Danh sách bài viết */
@@ -255,6 +256,11 @@
   text-underline-offset: 0.2em;
 }
 
+.vk-arts-articles [data-topic-articles] > a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .vk-arts-articles .vk-topic-link > span:last-child {
   flex: 0 0 auto;
   align-self: center;
@@ -298,11 +304,15 @@
   color: var(--vk-text-inverse);
   font: var(--vk-weight-semibold) 0.9375rem/1.2 var(--vk-sans);
   text-decoration: none;
-  transition: background-color var(--vk-motion-fast) var(--vk-ease);
+  transition:
+    background-color var(--vk-motion-fast) var(--vk-ease),
+    transform var(--vk-motion-fast) var(--vk-ease);
 }
 
 .vk-arts-next-cta:hover {
   background: var(--vk-action-hover);
+  color: var(--vk-on-action);
+  transform: translateY(-1px);
 }
 
 .vk-arts-next-cta:focus-visible {
