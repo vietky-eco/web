@@ -10,6 +10,8 @@ import { initArticleContents } from "../components/article-contents.js";
 import { initArticleGlossary } from "../components/article-glossary.js";
 import { initArticleAudio, isValidArticleAudio } from "../components/article-audio.js";
 import { initArticleStages, isValidStageExplorer } from "../components/article-stages.js";
+import { initArticleDiscussion } from "../components/article-discussion.js";
+import { DEMO_ADMIN_EVENT_ID, getDemoPublished } from "../core/demo-posts.js";
 
 const CATEGORIES = {
   "/chuyen-su/su-kien": ["Sự kiện lịch sử", "CHUYỆN SỬ"],
@@ -210,9 +212,17 @@ async function initDetail() {
   try {
     const { id, index, path } = await resolveRoute();
     const entity = await loadContent(id);
+    const demoPost = entity.id === DEMO_ADMIN_EVENT_ID ? getDemoPublished(entity.id) : null;
+    const displayEntity = demoPost ? { ...entity, title: demoPost.title } : entity;
     let article = null;
     let articleUnavailable = false;
-    if (entity.articleId) {
+    if (demoPost) {
+      article = {
+        entityId: entity.id,
+        title: demoPost.title,
+        sections: [{ id: "demo-article", heading: "Nội dung bài viết", body: demoPost.content }],
+      };
+    } else if (entity.articleId) {
       try {
         article = await loadContent(entity.articleId);
         if (article.entityId !== entity.id) {
@@ -245,7 +255,7 @@ async function initDetail() {
       href: detailPath(item.targetId, pathsById),
     }));
     const articleElement = document.getElementById("detail-article");
-    renderArticle(articleElement, entity, article, {
+    renderArticle(articleElement, displayEntity, article, {
       sources,
       related,
       people: people.filter(person => person?.type === "person" && person.title)
@@ -254,6 +264,13 @@ async function initDetail() {
       sectionImages: images,
       meta: periodMeta,
     });
+    if (demoPost) {
+      const badge = document.createElement("span");
+      badge.id = "detail-demo-badge";
+      badge.className = "vk-detail-demo-badge";
+      badge.textContent = "Bài viết demo";
+      document.getElementById("detail-eyebrow").after(badge);
+    }
     if (articleUnavailable) {
       const notice = document.createElement("div");
       notice.className = "vk-detail-recovery";
@@ -290,11 +307,11 @@ async function initDetail() {
       article?.presentation === "immersive",
     );
     updateCategory(path, id);
-    document.title = `${entity.title} | Việt Ký`;
+    document.title = `${displayEntity.title} | Việt Ký`;
     document.querySelector('meta[name="description"]').content =
       entity.summary || entity.title;
     document.getElementById("detail-breadcrumb-current").textContent =
-      entity.title;
+      displayEntity.title;
     articleElement.hidden = false;
     document.getElementById("detail-back").hidden = false;
     renderStoryLinks(articleElement, entity, article);
@@ -312,6 +329,7 @@ async function initDetail() {
     if (isValidStageExplorer(article?.stageExplorer)) {
       initArticleStages(articleElement, article.stageExplorer, images);
     }
+    initArticleDiscussion(articleElement, entity.id);
   } catch (error) {
     showError(error);
   } finally {
