@@ -225,6 +225,7 @@ test("Trang /admin demo đăng bài: lưu nháp, xuất bản, nháp không ghi 
 
   await page.locator("#admin-view-link").click();
   await expect(page.locator("#detail-demo-badge")).toHaveText("Bài viết demo");
+  await expect(page.locator(".vk-detail-draft-notice")).toHaveCount(0);
   await expect(page.locator("#detail-title")).toHaveText(pubTitle);
   await expect(page.locator("#detail-content")).toContainText("Thể hiện khí thế đồng lòng năm 1285.");
 
