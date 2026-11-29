@@ -1,0 +1,38 @@
+{
+  "id": "art0128",
+  "entityId": "plc0009",
+  "title": "Quần thể Yên Tử & Vườn tháp Huệ Quang",
+  "status": "draft",
+  "coverImageId": "img0055",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "Nơi hình thành Thiền phái Trúc Lâm Yên Tử",
+      "body": "Sau khi lãnh đạo quân dân nhà Trần chiến thắng ngoại xâm và nhường ngôi cho con, Thượng hoàng Trần Nhân Tông về núi Yên Tử xuất gia vào năm 1299, thống nhất các dòng thiền đương thời thành Thiền phái Trúc Lâm mang đậm tinh thần nhập thế Đại Việt.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-2",
+      "heading": "Vườn tháp Huệ Quang và hệ thống am chùa trên núi",
+      "body": "Nằm trên sườn núi cao, Vườn tháp Huệ Quang là nơi đặt tháp Tổ lưu giữ xá lợi Trần Nhân Tông cùng các vị cao tăng kế thế như Pháp Loa, Huyền Quang, kết nối thành tuyến di tích chùa Hoa Yên, Bảo Sái, Vân Tiêu lên đỉnh Chùa Đồng.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-3",
+      "heading": "Dấu tích nhiều lần trùng tu",
+      "body": "Quần thể di tích Yên Tử được xây dựng từ thời Trần và tiếp tục tu bổ qua các triều đại Lê – Nguyễn sau này, phản ánh sức sống liên tục của truyền thống văn hóa Trúc Lâm.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0128"
+  ],
+  "references": [
+    {
+      "citation": "Thang Nguyen. Vườn tháp Huệ Quang, chùa Đồng, Yên Tử.jpg. Wikimedia Commons (CC BY-SA 2.0).",
+      "url": "https://commons.wikimedia.org/wiki/File:V%C6%B0%E1%BB%9Dn_th%C3%A1p_Hu%E1%BB%87_Quang,_ch%C3%B9a_%C4%90%E1%BB%93ng,_Y%C3%AAn_T%E1%BB%AD.jpg",
+      "locator": "Ảnh quần thể Vườn tháp Huệ Quang tại núi Yên Tử, Quảng Ninh."
+    }
+  ],
+  "editorialNotes": "Hồ sơ biên tập đồng bộ từ chuyên mục Văn hóa vào danh mục Dấu xưa (968–1400)."
+}

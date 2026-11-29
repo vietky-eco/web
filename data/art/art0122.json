@@ -1,0 +1,38 @@
+{
+  "id": "art0122",
+  "entityId": "cul0032",
+  "title": "Gạch đất nung khắc hình vũ nữ chùa Long Đọi",
+  "status": "draft",
+  "coverImageId": "img0049",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "Phù điêu đất nung không men (1118–1121)",
+      "body": "Phiến gạch vuông bằng đất nung được tạo hình khuôn nổi trước khi đưa vào lò nung chín. Nhân vật trung tâm là vũ nữ trong tư thế xoay người uyển chuyển, hai tay nâng dải lụa mềm giữa nền hoa văn cúc dây và mây cuốn.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-2",
+      "heading": "Gắn với quần thể tháp Sùng Thiện Diên Linh",
+      "body": "Chùa Long Đọi Sơn tại Duy Tiên (Hà Nam) được triều Lý Nhân Tông cho xây dựng tháp Sùng Thiện Diên Linh trong khoảng 1118–1121. Các viên gạch chạm hình vũ nữ và nhạc công cho thấy mối liên hệ mật thiết giữa điêu khắc chùa tháp với sinh hoạt ca múa cung đình thời Lý.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-3",
+      "heading": "Hiện vật trưng bày tại Hà Nội",
+      "body": "Hiện vật gốc được lưu giữ và giới thiệu tại Bảo tàng Mỹ thuật Việt Nam như một tác phẩm tiêu biểu của nghệ thuật đất nung Đại Việt thế kỷ XII.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0122"
+  ],
+  "references": [
+    {
+      "citation": "Daderot. Female dancer decorated brick, Long Doi pagoda, Duy Tien, Ha Nam, 1118-1121 AD, terracotta. Wikimedia Commons (CC0).",
+      "url": "https://commons.wikimedia.org/wiki/File:Female_dancer_decorated_brick,_Long_Doi_pagoda,_Duy_Tien,_Ha_Nam,_1118-1121_AD,_terracotta_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC04768.JPG",
+      "locator": "Nhãn trưng bày tại Bảo tàng Mỹ thuật Việt Nam."
+    }
+  ],
+  "editorialNotes": "Hồ sơ biên tập đồng bộ từ chuyên mục Văn hóa vào danh mục Dấu xưa (968–1400)."
+}

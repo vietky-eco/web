@@ -1,0 +1,27 @@
+{
+  "id": "cul0034",
+  "type": "culture",
+  "categoryId": "hien-vat",
+  "title": "Thạp gốm hoa nâu thế kỷ XIII–XIV",
+  "status": "draft",
+  "summary": "Đồ gốm hoa nâu cỡ lớn thời Trần thế kỷ XIII–XIV, kết hợp men ngà với kỹ thuật cạo men tô nâu khắc họa dải hoa cúc và hình tượng chiến sĩ tuần hành.",
+  "periodIds": [
+    "per0004"
+  ],
+  "articleId": "art0124",
+  "coverImageId": "img0051",
+  "sourceIds": [
+    "src0124"
+  ],
+  "related": [
+    {
+      "targetId": "plc0010",
+      "label": "Đền Trần – Tháp Phổ Minh"
+    },
+    {
+      "targetId": "ppl0006",
+      "label": "Trần Quốc Tuấn (Trần Hưng Đạo)"
+    }
+  ],
+  "editorialNotes": "Hiện vật bảo tàng bổ sung từ chuyên mục Văn hóa vào Dấu xưa -> Hiện vật lịch sử."
+}

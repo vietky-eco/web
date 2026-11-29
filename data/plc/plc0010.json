@@ -1,0 +1,26 @@
+{
+  "id": "plc0010",
+  "type": "place",
+  "title": "Tháp Phổ Minh & Hành cung Tức Mặc",
+  "status": "draft",
+  "summary": "Quần thể di tích tại Nam Định gắn liền với quê hương và vương triều Trần, lưu giữ những dấu ấn về kiến trúc, Phật giáo và đời sống cung đình.",
+  "periodIds": [
+    "per0004"
+  ],
+  "articleId": "art0129",
+  "coverImageId": "img0056",
+  "sourceIds": [
+    "src0129"
+  ],
+  "related": [
+    {
+      "targetId": "plc0009",
+      "label": "Yên Tử & Vườn tháp Huệ Quang"
+    },
+    {
+      "targetId": "ppl0006",
+      "label": "Trần Quốc Tuấn (Trần Hưng Đạo)"
+    }
+  ],
+  "editorialNotes": "Địa danh di tích lịch sử bổ sung từ chuyên mục Văn hóa vào Dấu xưa -> Địa danh lịch sử."
+}

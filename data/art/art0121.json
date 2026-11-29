@@ -1,0 +1,38 @@
+{
+  "id": "art0121",
+  "entityId": "cul0031",
+  "title": "Cột đá chạm rồng và sóng nước khu vực Thăng Long",
+  "status": "draft",
+  "coverImageId": "img0048",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "Chất liệu đá và kỹ thuật chạm nổi vòng tròn",
+      "body": "Thân cột đá xanh được tạo khối trụ đứng vững chắc, bề mặt chạm khắc nổi theo bố cục xoắn quanh trục. Hình tượng rồng uốn lượn mềm mại, không góc cạnh gắt, xen kẽ lớp hoa văn sóng nước và cánh sen xếp tầng.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-2",
+      "heading": "Dấu tích mỹ thuật kiến trúc kinh thành",
+      "body": "Được tìm thấy tại khu vực kinh thành Thăng Long với niên đại khoảng thế kỷ XI–XIII, cột đá phản ánh trình độ chế tác đá tinh xảo phục vụ các công trình tôn giáo và hoàng gia dưới triều Lý.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-3",
+      "heading": "Lưu giữ tại bảo tàng",
+      "body": "Hiện vật đang được trưng bày trong phòng chuyên đề Lý – Trần tại Bảo tàng Lịch sử Quốc gia (Hà Nội), là tư liệu đối chiếu trực quan về hình tượng rồng Đại Việt.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0121"
+  ],
+  "references": [
+    {
+      "citation": "Daderot. Column with dragon and wave motifs, Thang Long citadel, Hanoi, Ly dynasty, 11th-13th century AD. Wikimedia Commons (CC0).",
+      "url": "https://commons.wikimedia.org/wiki/File:Column_with_dragon_and_wave_motifs,_Thang_Long_citadel,_Hanoi,_Ly_dynasty,_11th-13th_century_AD,_carved_stone_-_National_Museum_of_Vietnamese_History_-_Hanoi,_Vietnam_-_DSC05538.JPG",
+      "locator": "Nhãn hiện vật trưng bày tại Bảo tàng Lịch sử Quốc gia."
+    }
+  ],
+  "editorialNotes": "Hồ sơ biên tập đồng bộ từ chuyên mục Văn hóa vào danh mục Dấu xưa (968–1400)."
+}

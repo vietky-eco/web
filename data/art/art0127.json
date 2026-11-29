@@ -1,0 +1,38 @@
+{
+  "id": "art0127",
+  "entityId": "plc0007",
+  "title": "Tháp Bình Sơn",
+  "status": "draft",
+  "coverImageId": "img0054",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "Kết cấu gạch mộng khớp không dùng vữa dày",
+      "body": "Tháp Bình Sơn (trong khuôn viên chùa Vĩnh Khánh, Sông Lô, Vĩnh Phúc) được dựng hoàn toàn bằng gạch đất nung chế tác riêng theo từng vị trí chịu lực, liên kết chặt chẽ bằng mộng khớp tạo khối tháp vuông thu dần lên cao.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-2",
+      "heading": "Nghệ thuật chạm khắc phù điêu đất nung thời Trần",
+      "body": "Mặt ngoài các tầng tháp được ốp phủ kín các viên gạch chạm nổi hoa văn lá đề, rồng, sư tử và hoa cúc trước khi nung. Nét chạm khỏe khoắn và rành mạch thể hiện rõ phong cách mỹ thuật thời Trần thế kỷ XIII–XIV.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-3",
+      "heading": "Giá trị di tích kiến trúc cổ",
+      "body": "Đây là một trong số rất ít tháp đất nung quy mô lớn từ thời Trần còn đứng vững đến nay, trở thành tư liệu quý để nghiên cứu kỹ thuật nung gạch và tạo hình tôn giáo Đại Việt.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0127"
+  ],
+  "references": [
+    {
+      "citation": "Viethavvh. Binh Son tower 2.jpg. Wikimedia Commons (Public domain).",
+      "url": "https://commons.wikimedia.org/wiki/File:Binh_Son_tower_2.jpg",
+      "locator": "Ảnh di tích Tháp Bình Sơn tại Vĩnh Phúc."
+    }
+  ],
+  "editorialNotes": "Hồ sơ biên tập đồng bộ từ chuyên mục Văn hóa vào danh mục Dấu xưa (968–1400)."
+}

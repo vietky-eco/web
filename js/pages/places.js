@@ -14,13 +14,29 @@ const PLACE_META = {
   plc0001: { kind: "capital", imageId: "img0001" },
   plc0002: { kind: "capital", imageId: "img0016" },
   plc0003: { kind: "river", imageId: "img0015" },
+  plc0004: { kind: "heritage", imageId: "img0053" },
   plc0005: { kind: "capital", imageId: "img0038", periodLabel: "Khởi dựng năm 1397" },
   plc0006: { kind: "heritage", imageId: "img0039" },
+  plc0007: { kind: "heritage", imageId: "img0054" },
   plc0008: { kind: "river", imageId: "img0040" },
+  plc0009: { kind: "heritage", imageId: "img0055" },
+  plc0010: { kind: "heritage", imageId: "img0056" },
   plc0018: { kind: "river", imageId: "img0041" },
 };
 
-const DISPLAY_ORDER = ["plc0001", "plc0002", "plc0003", "plc0008", "plc0006", "plc0018", "plc0005"];
+const DISPLAY_ORDER = [
+  "plc0001",
+  "plc0002",
+  "plc0003",
+  "plc0008",
+  "plc0006",
+  "plc0004",
+  "plc0007",
+  "plc0009",
+  "plc0010",
+  "plc0018",
+  "plc0005",
+];
 
 const featuredWrap = document.getElementById("place-featured-wrap");
 const featuredImg = document.getElementById("featured-place-img");

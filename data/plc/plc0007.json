@@ -1,0 +1,26 @@
+{
+  "id": "plc0007",
+  "type": "place",
+  "title": "Tháp Bình Sơn",
+  "status": "draft",
+  "summary": "Công trình kiến trúc bằng đất nung tiêu biểu của thời Trần, nổi bật với những tầng tháp được trang trí hoa văn tinh xảo, thể hiện trình độ nghệ thuật và kỹ thuật xây dựng đương thời.",
+  "periodIds": [
+    "per0004"
+  ],
+  "articleId": "art0127",
+  "coverImageId": "img0054",
+  "sourceIds": [
+    "src0127"
+  ],
+  "related": [
+    {
+      "targetId": "plc0010",
+      "label": "Đền Trần – Tháp Phổ Minh"
+    },
+    {
+      "targetId": "plc0009",
+      "label": "Yên Tử & Vườn tháp Huệ Quang"
+    }
+  ],
+  "editorialNotes": "Địa danh di tích lịch sử bổ sung từ chuyên mục Văn hóa vào Dấu xưa -> Địa danh lịch sử."
+}

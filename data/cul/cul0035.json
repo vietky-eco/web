@@ -1,0 +1,28 @@
+{
+  "id": "cul0035",
+  "type": "culture",
+  "categoryId": "hien-vat",
+  "title": "Trống đồng Long Đọi Sơn",
+  "status": "draft",
+  "summary": "Trống đồng loại Heger IV phát hiện tại vùng Long Đọi Sơn (Duy Tiên, Hà Nam), lưu giữ tại Bảo tàng Lịch sử Quốc gia, gắn với truyền thống nhạc khí nghi lễ vùng châu thổ.",
+  "periodIds": [
+    "per0003",
+    "per0004"
+  ],
+  "articleId": "art0125",
+  "coverImageId": "img0052",
+  "sourceIds": [
+    "src0125"
+  ],
+  "related": [
+    {
+      "targetId": "plc0001",
+      "label": "Kinh đô Hoa Lư"
+    },
+    {
+      "targetId": "evt0010",
+      "label": "Dời đô ra Thăng Long (1010)"
+    }
+  ],
+  "editorialNotes": "Hiện vật bảo tàng bổ sung từ chuyên mục Văn hóa vào Dấu xưa -> Hiện vật lịch sử."
+}

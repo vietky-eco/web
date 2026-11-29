@@ -1,0 +1,26 @@
+{
+  "id": "plc0004",
+  "type": "place",
+  "title": "Chùa Một Cột (Diên Hựu tự)",
+  "status": "draft",
+  "summary": "Khởi dựng năm 1049 dưới thời Lý Thái Tông, ngôi chùa nổi bật với kiến trúc Liên Hoa Đài, gợi hình ảnh đóa sen vươn lên giữa mặt nước.",
+  "periodIds": [
+    "per0003"
+  ],
+  "articleId": "art0126",
+  "coverImageId": "img0053",
+  "sourceIds": [
+    "src0126"
+  ],
+  "related": [
+    {
+      "targetId": "plc0002",
+      "label": "Thăng Long"
+    },
+    {
+      "targetId": "evt0010",
+      "label": "Dời đô ra Thăng Long (1010)"
+    }
+  ],
+  "editorialNotes": "Địa danh di tích lịch sử bổ sung từ chuyên mục Văn hóa vào Dấu xưa -> Địa danh lịch sử."
+}

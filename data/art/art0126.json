@@ -1,0 +1,38 @@
+{
+  "id": "art0126",
+  "entityId": "plc0004",
+  "title": "Chùa Một Cột (Diên Hựu tự)",
+  "status": "draft",
+  "coverImageId": "img0053",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "Khởi dựng năm 1049 dưới triều Lý Thái Tông",
+      "body": "Theo chính sử, chùa Diên Hựu (thường gọi là Chùa Một Cột) được khởi dựng vào năm 1049 phía tây kinh thành Thăng Long. Công trình tạo hình đài sen bằng gỗ vươn lên từ mặt nước trên một cột trụ đá duy nhất, biểu trưng cho tinh thần Phật giáo nhập thế thời Lý.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-2",
+      "heading": "Nơi cử hành nghi lễ quốc tự thời Lý – Trần",
+      "body": "Dưới triều Lý – Trần, chùa Diên Hựu là một trong những quốc tự quan trọng của kinh đô Thăng Long, được vua Lý Nhân Tông cho mở rộng quy mô, đúc chuông lớn và đào hồ Linh Chiểu xung quanh.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-3",
+      "heading": "Lưu ý về kiến trúc hiện tồn",
+      "body": "Trải qua biến thiên lịch sử và đợt phục dựng quy mô sau năm 1954, công trình hiện nay là kết quả nhiều lần trùng tu trên nền tảng quy hoạch cổ, cần phân biệt rành mạch với nguyên bản vật chất thế kỷ XI.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0126"
+  ],
+  "references": [
+    {
+      "citation": "Daderot. One Pillar Pagoda, Hanoi (1345321938).jpg. Wikimedia Commons (CC0).",
+      "url": "https://commons.wikimedia.org/wiki/File:One_Pillar_Pagoda,_Hanoi_(1345321938).jpg",
+      "locator": "Ảnh tư liệu di tích Chùa Một Cột tại Hà Nội."
+    }
+  ],
+  "editorialNotes": "Hồ sơ biên tập đồng bộ từ chuyên mục Văn hóa vào danh mục Dấu xưa (968–1400)."
+}

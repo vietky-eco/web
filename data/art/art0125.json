@@ -1,0 +1,38 @@
+{
+  "id": "art0125",
+  "entityId": "cul0035",
+  "title": "Trống đồng Long Đọi Sơn",
+  "status": "draft",
+  "coverImageId": "img0052",
+  "sections": [
+    {
+      "id": "sec-1",
+      "heading": "Cấu tạo và hoa văn mặt trống",
+      "body": "Trống thuộc phân loại Heger IV bằng đồng đúc, mặt trống rộng bằng hoặc hơi chờm nhẹ tang trống, chính giữa trang trí hình ngôi sao nhiều cánh cùng các vành hoa văn hình học đồng tâm sắc nét.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-2",
+      "heading": "Nhạc khí trong nghi lễ và hội làng châu thổ",
+      "body": "Phát hiện tại vùng Long Đọi Sơn (Hà Nam) — địa bàn gắn với Lễ tịch điền thời Tiền Lê và chùa Long Đọi thời Lý, chiếc trống minh chứng cho sự kế thừa lâu dài của truyền thống dùng trống đồng làm nhạc khí nghi lễ và hiệu lệnh cộng đồng.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec-3",
+      "heading": "Hiện vật trưng bày",
+      "body": "Hiện vật gốc được bảo quản và trưng bày tại Bảo tàng Lịch sử Quốc gia (Hà Nội).",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0125"
+  ],
+  "references": [
+    {
+      "citation": "Daderot. Long Doi Son bronze drum, Type IV, heger, Duy Tien district, Ha Nam province, bronze. Wikimedia Commons (CC0).",
+      "url": "https://commons.wikimedia.org/wiki/File:Long_Doi_Son_bronze_drum,_Type_IV,_heger,_Duy_Tien_district,_Ha_Nam_province,_bronze_-_National_Museum_of_Vietnamese_History_-_Hanoi,_Vietnam_-_DSC05550.JPG",
+      "locator": "Nhãn trưng bày hiện vật tại Bảo tàng Lịch sử Quốc gia."
+    }
+  ],
+  "editorialNotes": "Hồ sơ biên tập đồng bộ từ chuyên mục Văn hóa vào danh mục Dấu xưa (968–1400)."
+}

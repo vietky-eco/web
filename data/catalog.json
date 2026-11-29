@@ -325,6 +325,92 @@
     "categoryId": "le-hoi"
   },
   {
+    "id": "cul0030",
+    "type": "culture",
+    "title": "Chân tảng đá chạm đôi rồng chùa Phật Tích",
+    "summary": "Chân tảng cột đá xanh thời Lý thế kỷ XI chạm nổi đôi rồng chầu ngọc giữa hoa văn sóng nước và hoa sen, hiện lưu giữ tại Bảo tàng Lịch sử Quốc gia.",
+    "year": null,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "articleId": "art0120",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0031",
+    "type": "culture",
+    "title": "Cột đá chạm rồng và sóng nước khu vực Thăng Long",
+    "summary": "Hiện vật cột đá thế kỷ XI–XIII khai quật tại khu vực Thăng Long, chạm khắc nổi hình tượng rồng thời Lý quấn quanh thân cột cùng hoa văn sóng nước và đài sen.",
+    "year": null,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "articleId": "art0121",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0032",
+    "type": "culture",
+    "title": "Gạch đất nung khắc hình vũ nữ chùa Long Đọi",
+    "summary": "Phiến gạch đất nung trang trí niên đại 1118–1121 từ chùa Long Đọi Sơn (Hà Nam), chạm nổi hình vũ nữ uyển chuyển trong trang phục cung đình thời Lý.",
+    "year": null,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "articleId": "art0122",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0033",
+    "type": "culture",
+    "title": "Đĩa gốm men ngọc thế kỷ XI–XIV",
+    "summary": "Đồ gốm men ngọc thế kỷ XI–XIV dùng trong sinh hoạt thường nhật, lòng đĩa khắc chìm họa tiết cánh sen và sóng nước dưới lớp men xanh ngà trong suốt.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [
+      "per0003",
+      "per0004"
+    ],
+    "status": "draft",
+    "articleId": "art0123",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0034",
+    "type": "culture",
+    "title": "Thạp gốm hoa nâu thế kỷ XIII–XIV",
+    "summary": "Đồ gốm hoa nâu cỡ lớn thời Trần thế kỷ XIII–XIV, kết hợp men ngà với kỹ thuật cạo men tô nâu khắc họa dải hoa cúc và hình tượng chiến sĩ tuần hành.",
+    "year": null,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "articleId": "art0124",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0035",
+    "type": "culture",
+    "title": "Trống đồng Long Đọi Sơn",
+    "summary": "Trống đồng loại Heger IV phát hiện tại vùng Long Đọi Sơn (Duy Tiên, Hà Nam), lưu giữ tại Bảo tàng Lịch sử Quốc gia, gắn với truyền thống nhạc khí nghi lễ vùng châu thổ.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [
+      "per0003",
+      "per0004"
+    ],
+    "status": "draft",
+    "articleId": "art0125",
+    "categoryId": "hien-vat"
+  },
+  {
     "id": "evt0001",
     "type": "event",
     "title": "Thống nhất đất nước, lập Đại Cồ Việt (968)",
@@ -1089,6 +1175,19 @@
     "articleId": "art0016"
   },
   {
+    "id": "plc0004",
+    "type": "place",
+    "title": "Chùa Một Cột (Diên Hựu tự)",
+    "summary": "Khởi dựng năm 1049 dưới thời Lý Thái Tông, ngôi chùa nổi bật với kiến trúc Liên Hoa Đài, gợi hình ảnh đóa sen vươn lên giữa mặt nước.",
+    "year": null,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "articleId": "art0126"
+  },
+  {
     "id": "plc0005",
     "type": "place",
     "title": "Thành Tây Đô",
@@ -1116,6 +1215,19 @@
     "articleId": "art0018"
   },
   {
+    "id": "plc0007",
+    "type": "place",
+    "title": "Tháp Bình Sơn",
+    "summary": "Công trình kiến trúc bằng đất nung tiêu biểu của thời Trần, nổi bật với những tầng tháp được trang trí hoa văn tinh xảo, thể hiện trình độ nghệ thuật và kỹ thuật xây dựng đương thời.",
+    "year": null,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "articleId": "art0127"
+  },
+  {
     "id": "plc0008",
     "type": "place",
     "title": "Sông Như Nguyệt",
@@ -1127,6 +1239,32 @@
     ],
     "status": "draft",
     "articleId": "art0019"
+  },
+  {
+    "id": "plc0009",
+    "type": "place",
+    "title": "Quần thể Yên Tử & Vườn tháp Huệ Quang",
+    "summary": "Không gian Phật giáo gắn liền với hành trình tu hành của Trần Nhân Tông và sự hình thành Thiền phái Trúc Lâm, lưu giữ nhiều dấu ấn văn hóa, tâm linh thời Trần.",
+    "year": null,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "articleId": "art0128"
+  },
+  {
+    "id": "plc0010",
+    "type": "place",
+    "title": "Tháp Phổ Minh & Hành cung Tức Mặc",
+    "summary": "Quần thể di tích tại Nam Định gắn liền với quê hương và vương triều Trần, lưu giữ những dấu ấn về kiến trúc, Phật giáo và đời sống cung đình.",
+    "year": null,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "articleId": "art0129"
   },
   {
     "id": "plc0018",
