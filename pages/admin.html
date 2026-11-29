@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Trang biên tập và xuất bản bài viết thử nghiệm cục bộ của Việt Ký." />
+  <meta name="theme-color" content="#E1CFB8" />
+  <title>Biên tập bài viết demo | Việt Ký</title>
+
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/assets/icons/favicon.ico" sizes="any" />
+  <link rel="icon" href="/assets/icons/favicon-32x32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link rel="stylesheet" href="/css/token.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/components/header.css" />
+  <link rel="stylesheet" href="/css/components/footer.css" />
+  <link rel="stylesheet" href="/css/components/scroll-progress.css" />
+  <link rel="stylesheet" href="/css/components/back-to-top.css" />
+  <link rel="stylesheet" href="/css/pages/admin.css" />
+</head>
+<body id="top" class="vk-admin-page">
+  <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
+  <div id="site-header"></div>
+
+  <main id="main-content" class="vk-admin-main">
+    <div class="vk-admin-wrap">
+      <header class="vk-admin-head">
+        <p class="vk-admin-mode-banner">Chế độ demo · Dữ liệu chỉ lưu trên trình duyệt này</p>
+        <h1>Biên tập bài viết sự kiện</h1>
+        <p class="vk-admin-lead">
+          Soạn nháp, xuất bản hoặc gỡ bản demo trên trình duyệt hiện tại mà không làm thay đổi dữ liệu lịch sử gốc trong JSON.
+        </p>
+      </header>
+
+      <section class="vk-admin-card" aria-labelledby="admin-form-title">
+        <div class="vk-admin-target">
+          <div>
+            <span class="vk-admin-target-label">Sự kiện được chọn</span>
+            <h2 id="admin-form-title" class="vk-admin-event-name">Đang tải thông tin sự kiện…</h2>
+            <p id="admin-event-summary" class="vk-admin-event-summary"></p>
+          </div>
+          <div class="vk-admin-statuses">
+            <span id="admin-draft-badge" class="vk-admin-badge">Chưa có bản nháp</span>
+            <span id="admin-publish-badge" class="vk-admin-badge">Đang hiển thị JSON gốc</span>
+          </div>
+        </div>
+
+        <form id="admin-editor-form" class="vk-admin-form" novalidate>
+          <div class="vk-admin-field">
+            <label for="admin-post-title">Tiêu đề bài viết</label>
+            <input
+              id="admin-post-title"
+              name="title"
+              type="text"
+              maxlength="200"
+              required
+              placeholder="Nhập tiêu đề bài viết demo…"
+            />
+          </div>
+
+          <div class="vk-admin-field">
+            <label for="admin-post-content">Nội dung bài viết</label>
+            <textarea
+              id="admin-post-content"
+              name="content"
+              rows="10"
+              required
+              placeholder="Nhập nội dung bài viết. Phân tách đoạn bằng một dòng trống…"
+            ></textarea>
+          </div>
+
+          <div class="vk-admin-actions">
+            <button type="button" id="admin-save-draft-btn" class="vk-admin-btn vk-admin-btn--secondary">
+              Lưu nháp
+            </button>
+            <button type="button" id="admin-publish-btn" class="vk-admin-btn vk-admin-btn--primary">
+              Xuất bản
+            </button>
+            <button type="button" id="admin-unpublish-btn" class="vk-admin-btn vk-admin-btn--danger">
+              Gỡ xuất bản
+            </button>
+            <a id="admin-view-link" class="vk-admin-btn vk-admin-btn--link" href="/chuyen-su/su-kien/hoi-nghi-dien-hong-truoc-khang-chien-1285">
+              Xem bài →
+            </a>
+          </div>
+
+          <p id="admin-feedback" class="vk-admin-feedback" role="status" aria-live="polite" hidden></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <div class="back-to-top-anchor"></div>
+  <div id="site-footer"></div>
+  <div id="site-scroll-progress"></div>
+
+  <script src="/js/components/back-to-top.js" defer></script>
+  <script type="module" src="/js/core/component-loader.js?v=2"></script>
+  <script type="module" src="/js/pages/admin.js"></script>
+</body>
+</html>
