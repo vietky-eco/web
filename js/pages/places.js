@@ -199,7 +199,7 @@ function renderPlaces() {
 
 async function initPlacesPage() {
   try {
-    const [catalog, slugIndex] = await Promise.all([loadCatalog(), loadSlugIndex()]);
+    const [catalog, slugIndex] = await Promise.all([loadCatalog(), loadSlugIndex().catch(() => ({}))]);
     pathsById = indexDetailPaths(slugIndex);
 
     const periodIds = catalog.filter(entry => entry.type === "period").map(entry => entry.id);
