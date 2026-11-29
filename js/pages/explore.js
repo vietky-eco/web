@@ -23,7 +23,13 @@ function renderGroups(container, groups, paths) {
     const heading = document.createElement("h3");
     heading.textContent = group.title;
     const list = document.createElement("ul");
-    group.items.forEach(item => {
+    list.id = `explore-list-${group.id}`;
+    const firstByType = new Map();
+    for (const item of group.items) if (!firstByType.has(item.type)) firstByType.set(item.type, item);
+    const first = [...firstByType.values()];
+    const firstIds = new Set(first.map(item => item.id));
+    const ordered = [...first, ...group.items.filter(item => !firstIds.has(item.id))];
+    ordered.forEach((item, index) => {
       const row = document.createElement("li");
       const link = document.createElement("a");
       link.href = detailPath(item.id, paths);
@@ -33,9 +39,29 @@ function renderGroups(container, groups, paths) {
       summary.textContent = item.summary;
       link.append(title, summary);
       row.append(link);
+      row.hidden = index >= 3;
       list.append(row);
     });
-    section.append(heading, list);
+    const count = document.createElement("p");
+    count.className = "explore-group-count";
+    count.textContent = `${group.items.length} tư liệu`;
+    section.append(heading, count, list);
+    if (ordered.length > 3) {
+      const toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.className = "explore-show-more";
+      toggle.setAttribute("aria-controls", list.id);
+      toggle.setAttribute("aria-expanded", "false");
+      const extra = ordered.length - 3;
+      toggle.textContent = `Xem thêm ${extra} tư liệu`;
+      toggle.addEventListener("click", () => {
+        const expanded = toggle.getAttribute("aria-expanded") === "true";
+        [...list.children].forEach((row, index) => { row.hidden = expanded && index >= 3; });
+        toggle.setAttribute("aria-expanded", String(!expanded));
+        toggle.textContent = expanded ? `Xem thêm ${extra} tư liệu` : "Thu gọn";
+      });
+      section.append(toggle);
+    }
     return section;
   }));
 }
