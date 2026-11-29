@@ -11,8 +11,8 @@ const dots = $(".dots");
 const slots = 4;
 const canPreview = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname) ||
   /^vietky-[a-z0-9-]+\.vercel\.app$/.test(location.hostname);
-const explicitPreview = new URLSearchParams(location.search).get("preview");
-const preview = canPreview && explicitPreview !== "0";
+const params = new URLSearchParams(location.search);
+const preview = canPreview && params.get("preview") !== "0";
 const visible = record => preview || record.status === "published";
 let periods = [];
 let placesById = new Map();
@@ -129,7 +129,9 @@ async function init() {
     }
     $(".previous").hidden = $(".next").hidden = periods.length === 1;
     $(".period-scroll").hidden = false;
-    select(Math.max(0, periods.findIndex(p => p.id === "per0004")));
+    const requestedPeriod = periods.findIndex(period => period.id === params.get("period"));
+    const defaultPeriod = periods.findIndex(period => period.id === "per0004");
+    select(requestedPeriod >= 0 ? requestedPeriod : Math.max(0, defaultPeriod));
   } catch {
     count.textContent = "Không thể tải dòng thời gian. Vui lòng tải lại trang.";
   }
