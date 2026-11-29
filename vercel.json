@@ -83,6 +83,10 @@
       "destination": "/pages/sources"
     },
     {
+      "source": "/admin",
+      "destination": "/pages/admin"
+    },
+    {
       "source": "/dau-xua/dia-danh/:slug",
       "destination": "/pages/detail"
     },
