@@ -2,7 +2,7 @@
   "id": "art0050",
   "entityId": "evt0026",
   "title": "Xây thành Tây Đô (1397)",
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "sec001",
@@ -23,5 +23,6 @@
   "sourceIds": [
     "src0017"
   ],
-  "editorialNotes": "Bản thảo theo nguồn dẫn; chờ biên tập và kiểm chứng trước khi công bố."
+  "editorialNotes": "Đã đối chiếu nội dung với các nguồn dẫn ngày 2026-11-29.",
+  "coverImageId": "img0038"
 }

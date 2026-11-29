@@ -2,7 +2,7 @@
   "id": "art0055",
   "entityId": "evt0020",
   "title": "Hội nghị Bình Than (1282)",
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "sec001",
@@ -23,7 +23,7 @@
   "sourceIds": [
     "src0012"
   ],
-  "editorialNotes": "Bản thảo đối chiếu nguồn dẫn; cần biên tập và kiểm chứng thêm trước khi xuất bản.",
+  "editorialNotes": "Đã đối chiếu nội dung với các nguồn dẫn ngày 2026-11-29.",
   "references": [
     {
       "citation": "Bảo tàng Lịch sử quốc gia. Danh tướng trận hải chiến Vân Đồn.",

@@ -2,7 +2,7 @@
   "id": "art0043",
   "entityId": "evt0014",
   "title": "Khoa thi Nho học đầu tiên (1075)",
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "sec001",
@@ -21,9 +21,11 @@
     }
   ],
   "sourceIds": [
-    "src0008"
+    "src0008",
+    "src0007",
+    "src0130"
   ],
-  "editorialNotes": "Bản thảo dựa trên nguồn dẫn; chờ biên tập và kiểm chứng trước khi công bố.",
+  "editorialNotes": "Đã đối chiếu nội dung với các nguồn dẫn ngày 2026-11-29.",
   "references": [
     {
       "citation": "Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám. Lý Nhân Tông.",
