@@ -1,0 +1,34 @@
+{
+  "id": "art0043",
+  "entityId": "evt0014",
+  "title": "Khoa thi Nho học đầu tiên (1075)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Khoa thi năm 1075",
+      "body": "Trang giới thiệu Lý Nhân Tông của Văn Miếu – Quốc Tử Giám cho biết năm 1075 triều đình tổ chức khoa thi Minh kinh bác học và Nho học tam trường để chọn nhân tài. Đây là mốc thường được nhắc đến khi tìm hiểu bước đầu của khoa cử Nho học ở Việt Nam.\n\nViệc tổ chức thi là một cách tuyển chọn, cần được đặt trong bối cảnh cơ cấu quan lại và giáo dục đương thời."
+    },
+    {
+      "id": "sec002",
+      "heading": "Thi cử và giáo dục",
+      "body": "Một khoa thi và một cơ sở đào tạo không phải cùng một việc. Sau mốc thi năm 1075, Quốc Tử Giám được lập năm 1076 dưới thời Lý Nhân Tông theo trang giới thiệu của đơn vị quản lý di tích.\n\nKhi theo dõi quá trình phát triển khoa cử, cần phân biệt người học ở đâu, triều đình tổ chức thi như thế nào và người đỗ được sử dụng ra sao trong từng giai đoạn."
+    },
+    {
+      "id": "sec003",
+      "heading": "Điều tư liệu cho phép nói",
+      "body": "Các nguồn giới thiệu sự kiện ở những mức độ chi tiết khác nhau. Để biết thêm về tên khoa, người tham dự hoặc nội dung thi, cần đối chiếu sử liệu và nghiên cứu chuyên sâu thay vì suy từ một dòng niên biểu.\n\nMốc năm 1075 không có nghĩa hệ thống thi cử nhiều thế kỷ sau đã hình thành đầy đủ ngay trong lần tổ chức đầu tiên."
+    }
+  ],
+  "sourceIds": [
+    "src0008"
+  ],
+  "editorialNotes": "Bản thảo dựa trên nguồn dẫn; chờ biên tập và kiểm chứng trước khi công bố.",
+  "references": [
+    {
+      "citation": "Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám. Lý Nhân Tông.",
+      "url": "https://vanmieu.gov.vn/vi/ly-nhan-tong",
+      "locator": "Phần giới thiệu khoa thi năm 1075 và việc lập Quốc Tử Giám năm 1076."
+    }
+  ]
+}

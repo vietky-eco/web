@@ -1,0 +1,27 @@
+{
+  "id": "art0042",
+  "entityId": "evt0013",
+  "title": "Dựng Văn Miếu (1070)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Văn Miếu dưới thời Lý",
+      "body": "Theo trang giới thiệu của đơn vị quản lý di tích Văn Miếu – Quốc Tử Giám, Văn Miếu được khởi dựng năm 1070 dưới triều Lý Thánh Tông. Nơi đây gắn với việc thờ Khổng Tử và các bậc tiên hiền, tiên nho.\n\nMốc xây dựng cho thấy vai trò của không gian thờ tự trong lịch sử Nho học ở Thăng Long, bên cạnh những thiết chế và hoạt động giáo dục được tổ chức về sau."
+    },
+    {
+      "id": "sec002",
+      "heading": "Phân biệt những mốc gần nhau",
+      "body": "Văn Miếu năm 1070, khoa thi Nho học năm 1075 và việc lập Quốc Tử Giám năm 1076 là ba mốc riêng. Chúng liên quan đến lịch sử học tập và tuyển chọn người làm việc cho triều đình, nhưng không phải cùng một sự kiện.\n\nPhân biệt từng mốc giúp người đọc tránh cho rằng việc dựng Văn Miếu đồng thời là việc mở khoa thi hoặc thành lập Quốc Tử Giám."
+    },
+    {
+      "id": "sec003",
+      "heading": "Di tích qua nhiều thời kỳ",
+      "body": "Văn Miếu – Quốc Tử Giám hiện nay là một quần thể đã trải qua nhiều thế kỷ xây dựng và thay đổi. Không thể mặc định mọi công trình người tham quan nhìn thấy đều có từ năm 1070.\n\nKhi xem kiến trúc hoặc hiện vật, nên đọc thông tin về niên đại và tu bổ của từng hạng mục, bên cạnh lịch sử khởi dựng khu di tích."
+    }
+  ],
+  "sourceIds": [
+    "src0007"
+  ],
+  "editorialNotes": "Bản thảo dựa trên nguồn dẫn; chờ biên tập và kiểm chứng trước khi công bố."
+}

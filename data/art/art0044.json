@@ -1,0 +1,34 @@
+{
+  "id": "art0044",
+  "entityId": "evt0015",
+  "title": "Lập Quốc Tử Giám (1076)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Quốc Tử Giám năm 1076",
+      "body": "Theo trang Văn Miếu – Quốc Tử Giám, Quốc Tử Giám được lập năm 1076 dưới triều Lý Nhân Tông. Đây là một dấu mốc của thiết chế giáo dục triều đình, trong lịch sử học tập và đào tạo nhân lực ở Đại Việt.\n\nSự kiện diễn ra sau việc khởi dựng Văn Miếu năm 1070 và khoa thi năm 1075. Ba mốc có liên hệ nhưng cần được gọi đúng tên và đặt đúng năm."
+    },
+    {
+      "id": "sec002",
+      "heading": "Một thiết chế qua thời gian",
+      "body": "Quốc Tử Giám tồn tại và thay đổi qua nhiều triều đại. Tên gọi hiện nay gợi đến cả một lịch sử dài, không chỉ một thời điểm xây dựng.\n\nKhi tìm hiểu người học, nội dung học hay tổ chức giảng dạy, cần xác định đang nói tới giai đoạn nào; không nên lấy mô tả của một triều đại áp nguyên cho thời Lý."
+    },
+    {
+      "id": "sec003",
+      "heading": "Di tích và dấu vết còn lại",
+      "body": "Quần thể Văn Miếu – Quốc Tử Giám ngày nay chứa các kiến trúc, hiện vật của nhiều thời kỳ. Theo đơn vị quản lý di tích, những hiện vật và công trình được giới thiệu có dấu tích thuộc các giai đoạn Lê, Nguyễn.\n\nViệc đọc chú thích tại di tích giúp phân biệt mốc thành lập Quốc Tử Giám với niên đại của từng công trình còn thấy hiện nay."
+    }
+  ],
+  "sourceIds": [
+    "src0007"
+  ],
+  "editorialNotes": "Bản thảo dựa trên nguồn dẫn; chờ biên tập và kiểm chứng trước khi công bố.",
+  "references": [
+    {
+      "citation": "Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám. Lý Nhân Tông.",
+      "url": "https://vanmieu.gov.vn/vi/ly-nhan-tong",
+      "locator": "Phần giới thiệu khoa thi năm 1075 và việc lập Quốc Tử Giám năm 1076."
+    }
+  ]
+}
