@@ -3,14 +3,16 @@
   "entityId": "ppl0001",
   "title": "Đinh Bộ Lĩnh (Đinh Tiên Hoàng)",
   "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0029",
   "context": "Đinh Bộ Lĩnh là nhân vật trung tâm trong bước chuyển từ thời kỳ phân tán cuối nhà Ngô sang nhà nước quân chủ thống nhất ở thế kỷ X.\n\nSau khi Ngô Quyền mất năm 944 và Ngô Xương Văn tử trận năm 965, chính quyền trung ương suy yếu, nhiều thủ lĩnh địa phương nổi lên cát cứ. Từ căn cứ ban đầu tại vùng núi Hoa Lư, Đinh Bộ Lĩnh từng bước tập hợp lực lượng, chấm dứt loạn mười hai sứ quân và lập nên vương triều Đinh.",
   "sections": [
     {
       "id": "sec001",
       "heading": "Từ căn cứ Hoa Lư đến Vạn Thắng Vương",
       "body": "Giữa bối cảnh đất nước chia cắt bởi các thế lực cát cứ, Đinh Bộ Lĩnh xây dựng lực lượng tại vùng Hoa Lư, dựa vào địa thế hiểm trở và sự ủng hộ của cư dân địa phương.\n\nĐể mở rộng phạm vi hoạt động ra đồng bằng, ông cùng con trai là Đinh Liễn tìm đến liên kết với Trần Lãm (còn gọi là Trần Minh Công) ở Bố Hải Khẩu. Theo Đại Việt sử ký toàn thư, Trần Lãm nhận Đinh Bộ Lĩnh làm con nuôi và giao quyền cầm quân. Sau khi Trần Lãm qua đời, Đinh Bộ Lĩnh đưa quân về củng cố căn cứ Hoa Lư.\n\nTrong quá trình thống nhất đất nước, ông kết hợp cả thu phục lẫn đánh dẹp: những sứ quân như Phạm Bạch Hổ, Ngô Nhật Khánh, Ngô Xương Xí lần lượt quy phục, trong khi các lực lượng chống đối như Đỗ Cảnh Thạc, Nguyễn Siêu, Kiều Công Hãn bị đánh bại. Qua những thắng lợi liên tiếp, ông được tôn là Vạn Thắng Vương và đến năm 967 đã dẹp yên các thế lực cát cứ.",
-      "imageId": "img0004",
-      "imageAfterParagraph": 1
+      "imageId": "img0003",
+      "imageAfterParagraph": 3
     },
     {
       "id": "sec002",
@@ -22,7 +24,9 @@
     {
       "id": "sec003",
       "heading": "Cuối triều Đinh và dấu ấn trong lịch sử",
-      "body": "Năm 978, Đinh Tiên Hoàng lập người con nhỏ là Đinh Hạng Lang làm hoàng thái tử, phong Đinh Toàn làm Vệ vương. Mâu thuẫn về ngôi kế vị dẫn đến việc Đinh Liễn sai người sát hại Hạng Lang vào mùa xuân năm 979.\n\nCuối năm 979, Đinh Tiên Hoàng và Đinh Liễn bị sát hại tại kinh đô Hoa Lư. Đinh Toàn khi ấy mới sáu tuổi lên nối ngôi, còn Lê Hoàn giữ vai trò nhiếp chính trước khi triều Đinh khép lại vào năm 980.\n\nDù vương triều Đinh chỉ tồn tại trong thời gian ngắn, sự nghiệp chấm dứt tình trạng cát cứ và xây dựng nhà nước Đại Cồ Việt của Đinh Bộ Lĩnh đã đặt nền móng cho thể chế quốc gia độc lập, thống nhất của các triều đại tiếp theo."
+      "body": "Năm 978, Đinh Tiên Hoàng lập người con nhỏ là Đinh Hạng Lang làm hoàng thái tử, phong Đinh Toàn làm Vệ vương. Mâu thuẫn về ngôi kế vị dẫn đến việc Đinh Liễn sai người sát hại Hạng Lang vào mùa xuân năm 979.\n\nCuối năm 979, Đinh Tiên Hoàng và Đinh Liễn bị sát hại tại kinh đô Hoa Lư. Đinh Toàn khi ấy mới sáu tuổi lên nối ngôi, còn Lê Hoàn giữ vai trò nhiếp chính trước khi triều Đinh khép lại vào năm 980.\n\nDù vương triều Đinh chỉ tồn tại trong thời gian ngắn, sự nghiệp chấm dứt tình trạng cát cứ và xây dựng nhà nước Đại Cồ Việt của Đinh Bộ Lĩnh đã đặt nền móng cho thể chế quốc gia độc lập, thống nhất của các triều đại tiếp theo.",
+      "imageId": "img0006",
+      "imageAfterParagraph": 3
     }
   ],
   "sourceIds": [
@@ -59,5 +63,5 @@
       "description": "Chức chỉ huy quân đội mà Lê Hoàn nắm giữ dưới triều Đinh."
     }
   ],
-  "editorialNotes": "Bản nháp hồ sơ nhân vật Đinh Bộ Lĩnh (Đinh Tiên Hoàng), đối chiếu src0001, src0002, Đại Việt sử ký toàn thư và Việt Nam sử lược. Không thêm ngày sinh, ngày mất hoặc quan hệ gia đình ngoài nội dung đã đối chiếu. Dùng ảnh tượng thờ hiện đại img0004 làm ảnh đại diện và tiền Thái Bình Hưng Bảo img0005."
+  "editorialNotes": "Bản nháp hồ sơ nhân vật Đinh Bộ Lĩnh (Đinh Tiên Hoàng), đối chiếu src0001, src0002, Đại Việt sử ký toàn thư và Việt Nam sử lược. Bổ sung trình bày immersive, tranh minh họa nhân vật img0029 làm ảnh đại diện, kèm lược đồ img0003, tiền Thái Bình Hưng Bảo img0005 và cảnh quan Hoa Lư img0006."
 }

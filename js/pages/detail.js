@@ -153,6 +153,58 @@ function initImmersiveSpreads(articleElement) {
   }
 }
 
+function initPersonDossierHighlights(articleElement, entity, related, article) {
+  const intro = articleElement.querySelector(".vk-detail-intro");
+  if (!intro) return;
+  intro.querySelector(".vk-person-dossier")?.remove();
+  if (entity.type !== "person") return;
+
+  const doc = articleElement.ownerDocument;
+  const dossier = doc.createElement("div");
+  dossier.className = "vk-person-dossier";
+
+  const stats = doc.createElement("div");
+  stats.className = "vk-person-dossier-facts";
+  const sectionsCount = article?.sections?.length ?? 0;
+  const facts = [];
+  if (sectionsCount) facts.push(`${sectionsCount} phần tiểu sử`);
+  if (related.length) facts.push(`${related.length} tư liệu liên kết`);
+  if (article?.glossary?.length) facts.push(`${article.glossary.length} thuật ngữ chú giải`);
+
+  for (const text of facts) {
+    const badge = doc.createElement("span");
+    badge.className = "vk-person-fact";
+    badge.textContent = text;
+    stats.append(badge);
+  }
+  if (facts.length) dossier.append(stats);
+
+  if (related.length) {
+    const nav = doc.createElement("nav");
+    nav.className = "vk-person-milestones";
+    nav.setAttribute("aria-label", "Dấu mốc và địa danh liên quan");
+
+    const label = doc.createElement("p");
+    label.className = "vk-person-milestones-label";
+    label.textContent = "Dấu mốc & Địa danh gắn liền";
+    nav.append(label);
+
+    const list = doc.createElement("div");
+    list.className = "vk-person-milestone-chips";
+    for (const item of related.slice(0, 4)) {
+      const chip = doc.createElement("a");
+      chip.className = "vk-person-milestone-chip";
+      chip.href = item.href;
+      chip.textContent = item.label;
+      list.append(chip);
+    }
+    nav.append(list);
+    dossier.append(nav);
+  }
+
+  if (dossier.hasChildNodes()) intro.append(dossier);
+}
+
 async function initDetail() {
   try {
     const { id, index, path } = await resolveRoute();
@@ -166,11 +218,19 @@ async function initDetail() {
     const relatedIds = new Set((entity.related ?? []).map(item => item.targetId));
     const personIds = [...new Set(entity.personIds ?? [])]
       .filter(personId => personId !== entity.id && !relatedIds.has(personId));
-    const [sources, images, people] = await Promise.all([
+    const [sources, images, people, periods] = await Promise.all([
       loadSources(entity, article),
       loadArticleImages(article),
       Promise.all(personIds.map(personId => loadContent(personId).catch(() => null))),
+      entity.type === "person" && !entity.time?.label && entity.periodIds?.length
+        ? Promise.all(entity.periodIds.map(periodId => loadContent(periodId).catch(() => null)))
+        : Promise.resolve([]),
     ]);
+    const periodMeta = periods
+      .filter(period => period?.title)
+      .sort((a, b) => (a.order ?? 99) - (b.order ?? 99))
+      .map(period => period.title)
+      .join(" · ");
     const pathsById = indexDetailPaths(index);
     const related = (entity.related ?? []).map((item) => ({
       label: item.label || item.targetId,
@@ -184,8 +244,13 @@ async function initDetail() {
         .map(person => ({ label: person.title, href: detailPath(person.id, pathsById) })),
       cover: images.get(article?.coverImageId),
       sectionImages: images,
+      meta: periodMeta,
     });
     document.body.classList.toggle("vk-detail-page--hoa-lu", entity.id === "plc0001");
+    document.body.classList.toggle("vk-detail-page--person", entity.type === "person");
+    initPersonDossierHighlights(articleElement, entity, related, article);
+    const coverImage = document.getElementById("detail-cover-image");
+    if (coverImage) coverImage.loading = entity.type === "person" ? "eager" : "lazy";
     document.body.classList.toggle(
       "vk-detail-page--artifact",
       entity.type === "culture" && entity.categoryId === "hien-vat",

@@ -5,10 +5,25 @@
   "periodIds": [
     "per0004"
   ],
-  "articleId": null,
+  "articleId": "art0020",
+  "coverImageId": "img0041",
   "status": "draft",
   "sourceIds": [
     "src0011"
+  ],
+  "related": [
+    {
+      "targetId": "evt0007",
+      "label": "Kháng chiến chống Mông Cổ (1258)"
+    },
+    {
+      "targetId": "ppl0005",
+      "label": "Trần Cảnh (Trần Thái Tông)"
+    },
+    {
+      "targetId": "plc0002",
+      "label": "Thăng Long"
+    }
   ],
   "editorialNotes": "Đối chiếu ngày 2026-11-06: Minh Vượng (tổng hợp), BTLSQG, Trần Thái Tông, vị vua đầu tiên trong Triều Trần (1225–1400); đoạn đầu năm 1258 và phản công Đông Bộ Đầu: https://baotanglichsu.vn/VI/Articles/3098/14320/tran-thai-tong-vi-vua-djau-tien-trong-trieu-tran-1225-1400.html\nBản nháp chờ nhóm review nội dung; sourceIds đã gắn với bản ghi nguồn. Việc truy xuất được nguồn không phải phê duyệt công bố.\nKhông suy diễn tọa độ, ranh giới hiện đại hoặc đồng nhất toàn bộ kiến trúc hiện còn với niên đại khởi dựng.\nRà soát nguồn ngày 2026-11-06: src0011, đoạn phản công Đông Bộ Đầu và giành lại Thăng Long năm 1258.",
   "title": "Đông Bộ Đầu",

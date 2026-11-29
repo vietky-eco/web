@@ -1,0 +1,47 @@
+{
+  "id": "art0020",
+  "entityId": "plc0018",
+  "title": "Đông Bộ Đầu",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0041",
+  "context": "Đông Bộ Đầu là bến sông trọng yếu nằm bên bờ sông Hồng, phía đông kinh thành Thăng Long xưa, giữ vai trò cửa ngõ giao thông thủy của hoàng thành.\n\nĐịa danh này đi vào lịch sử như nơi diễn ra trận phản công quyết định vào đầu năm 1258, khi quân dân nhà Trần đánh tan lực lượng Mông Cổ đang đóng giữ Thăng Long trong cuộc kháng chiến lần thứ nhất.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Bến sông cửa ngõ của kinh thành Thăng Long",
+      "body": "Nằm trên đoạn sông Hồng chảy qua phía đông thành Thăng Long, Đông Bộ Đầu vốn là bến đỗ quan trọng của thuyền bè triều đình và hoạt động giao thương đường thủy.\n\nVị trí sát bờ sông lớn giúp nơi đây vừa là đầu mối tiếp vận thuận lợi cho kinh thành, vừa có ý nghĩa quân sự quan trọng trong việc kiểm soát mặt sông phía đông."
+    },
+    {
+      "id": "sec002",
+      "heading": "Trận phản công giành lại Thăng Long năm 1258",
+      "body": "Đầu năm 1258, trước thế tiến công của quân Mông Cổ do Ngột Lương Hợp Thai chỉ huy, vua Trần Thái Tông chủ động rút khỏi Thăng Long để bảo toàn lực lượng và thực hiện kế hoạch làm trống kinh thành.\n\nSau khi quân Mông Cổ rơi vào cảnh thiếu lương thực và mệt mỏi, quân Trần sử dụng thủy quân và bộ binh mở cuộc tập kích bất ngờ vào căn cứ của đối phương tại bến Đông Bộ Đầu, đánh bật quân Mông Cổ khỏi Thăng Long và buộc chúng phải rút chạy về nước."
+    },
+    {
+      "id": "sec003",
+      "heading": "Ý nghĩa trong ba lần kháng chiến chống Mông – Nguyên",
+      "body": "Thắng lợi tại Đông Bộ Đầu năm 1258 chứng minh hiệu quả của chiến lược tránh chỗ mạnh ban đầu, chờ thời cơ phản công bằng ưu thế thủy chiến và địa bàn quen thuộc.\n\nChiến công này mở đầu cho truyền thống giữ nước hào hùng của quân dân nhà Trần trước đội quân Mông – Nguyên suốt nửa sau thế kỷ XIII."
+    }
+  ],
+  "sourceIds": [
+    "src0011"
+  ],
+  "references": [
+    {
+      "citation": "Minh Vượng (tổng hợp). Trần Thái Tông, vị vua đầu tiên trong Triều Trần (1225–1400). Bảo tàng Lịch sử quốc gia.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/14320/tran-thai-tong-vi-vua-djau-tien-trong-trieu-tran-1225-1400.html",
+      "locator": "Ghi chép về trận phản công tại Đông Bộ Đầu giành lại Thăng Long năm 1258."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Đông Bộ Đầu",
+      "description": "Bến sông Hồng ở phía đông thành Thăng Long, nơi diễn ra trận phản công năm 1258."
+    },
+    {
+      "term": "Ngột Lương Hợp Thai",
+      "description": "Tướng chỉ huy cánh quân Mông Cổ tiến đánh Đại Việt năm 1258."
+    }
+  ],
+  "editorialNotes": "Hồ sơ địa danh Đông Bộ Đầu, đối chiếu src0011; dùng tranh minh họa biên tập img0041 làm ảnh bìa."
+}

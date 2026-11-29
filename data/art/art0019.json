@@ -1,0 +1,47 @@
+{
+  "id": "art0019",
+  "entityId": "plc0008",
+  "title": "Sông Như Nguyệt",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0040",
+  "context": "Sông Như Nguyệt (tên cổ của đoạn sông Cầu chảy qua vùng Bắc Ninh – Bắc Giang ngày nay) là tuyến phòng ngự tự nhiên giữ vai trò then chốt ở cửa ngõ phía bắc kinh thành Thăng Long.\n\nVào đầu năm 1077, Thái úy Lý Thường Kiệt đã chọn dòng sông này để xây dựng phòng tuyến kiên cố chặn đứng cuộc tiến công của đại quân nhà Tống, bảo vệ vững chắc nền độc lập của Đại Việt.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Vị trí án ngữ cửa ngõ phía bắc Thăng Long",
+      "body": "Trên con đường tiến quân từ vùng biên giới Lạng Sơn xuống đồng bằng sông Hồng hướng về kinh thành Thăng Long, sông Như Nguyệt là chướng ngại sông nước lớn nhất nằm chắn ngang hướng tiến công.\n\nNhận rõ ưu thế của địa hình sông sâu nước chảy và bờ bãi thuận lợi cho việc lập lũy, Lý Thường Kiệt chủ động đưa chủ lực về cố thủ tại bờ nam dòng sông sau chiến dịch đánh chặn tại Ung – Khâm – Liêm."
+    },
+    {
+      "id": "sec002",
+      "heading": "Phòng tuyến bờ nam năm 1077",
+      "body": "Dọc bờ nam sông Như Nguyệt, quân dân nhà Lý đắp lũy đất cao và dựng nhiều lớp rào tre dày đặc dài hàng chục dặm, kết hợp lực lượng thủy binh tuần tra trên sông để ngăn không cho quân Tống do Quách Quỳ và Triệu Tiết chỉ huy vượt sang.\n\nNhiều đợt bắc cầu phao vượt sông của quân Tống đều bị bẻ gãy. Bị kìm chân dài ngày trong thế thiếu lương thực và khí hậu khắc nghiệt, quân Tống mất dần nhuệ khí, tạo thời cơ để quân Lý tổ chức phản công và buộc đối phương rút quân qua con đường hòa nghị."
+    },
+    {
+      "id": "sec003",
+      "heading": "Ký ức về bài thơ Nam quốc sơn hà",
+      "body": "Trong sử sách và ký ức dân gian, phòng tuyến sông Như Nguyệt còn gắn liền với sự tích bài thơ Nam quốc sơn hà vang lên từ ngôi đền thờ Trương Hát – Trương Hống bên sông, khích lệ tinh thần chiến đấu của quân sĩ Đại Việt.\n\nChiến thắng bên sông Như Nguyệt năm 1077 đã khẳng định ý chí bảo vệ chủ quyền và nghệ thuật phòng ngự địa hình xuất sắc của dân tộc dưới triều Lý."
+    }
+  ],
+  "sourceIds": [
+    "src0009"
+  ],
+  "references": [
+    {
+      "citation": "Vĩnh Khang (2011). Sức mạnh thủy quân qua các vương triều Đại Việt (kỳ 2). Bảo tàng Lịch sử quốc gia, đăng lại từ baodatviet.vn.",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/8882/suc-manh-thuy-quan-qua-cac-vuong-trieu-djai-viet-ky-2.html",
+      "locator": "Đoạn về phòng tuyến sông Như Nguyệt (sông Cầu) năm 1077 và vai trò của Lý Thường Kiệt."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "sông Như Nguyệt",
+      "description": "Tên gọi cổ của khúc sông Cầu, nơi lập phòng tuyến chống Tống năm 1077."
+    },
+    {
+      "term": "Nam quốc sơn hà",
+      "description": "Bài thơ khẳng định chủ quyền gắn với truyền thuyết cổ vũ quân sĩ tại phòng tuyến Như Nguyệt."
+    }
+  ],
+  "editorialNotes": "Hồ sơ địa danh Sông Như Nguyệt, đối chiếu src0009; dùng tranh minh họa biên tập img0040 làm ảnh bìa."
+}
