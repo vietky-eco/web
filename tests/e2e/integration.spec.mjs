@@ -25,7 +25,6 @@ test("Trang chủ → Timeline → Detail → nội dung liên quan", async ({ p
   await page.locator(".periods").getByRole("button", { name: /Thời Đinh/ }).click();
   const event = page.locator('[data-event-id="evt0001"]');
   await expect(event).toBeVisible();
-  await event.locator("summary").click();
   await event.getByRole("link", { name: /Thống nhất đất nước/ }).click();
   await expect(page.locator("#detail-title")).toContainText("Đại Cồ Việt");
   await page.locator("#detail-related-list").getByRole("link", { name: /Hoa Lư/ }).click();

@@ -1,0 +1,7 @@
+{
+  "description": "Điểm đại diện theo tọa độ di sản hiện nay; không biểu diễn toàn bộ địa danh hay ranh giới lịch sử.",
+  "points": [
+    { "placeId": "plc0002", "name": "Khu trung tâm Hoàng thành Thăng Long", "latitude": 21.03752, "longitude": 105.838623, "source": "https://whc.unesco.org/en/list/1328/maps/", "coordinateText": "21°02′15.072″B, 105°50′19.043″Đ" },
+    { "placeId": "plc0005", "name": "Thành Nội, Thành nhà Hồ", "latitude": 20.078056, "longitude": 105.604722, "source": "https://whc.unesco.org/en/list/1358/maps/", "coordinateText": "20°04′41″B, 105°36′17″Đ" }
+  ]
+}

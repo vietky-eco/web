@@ -146,5 +146,9 @@ export function searchCatalog(records, state) {
     if (title.includes(term)) return [item, 2];
     return [item, Number(words.every((word) => title.includes(word)))];
   }));
-  return matches.sort((a, b) => scores.get(b) - scores.get(a));
+  // Khi cùng mức khớp không dấu, ưu tiên tiêu đề khớp đúng dấu người dùng nhập.
+  const exactQuery = query.toLocaleLowerCase("vi");
+  return matches.sort((a, b) => scores.get(b) - scores.get(a) ||
+    Number(b.title.toLocaleLowerCase("vi").includes(exactQuery)) -
+    Number(a.title.toLocaleLowerCase("vi").includes(exactQuery)));
 }

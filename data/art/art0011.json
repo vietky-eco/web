@@ -1,0 +1,64 @@
+{
+  "id": "art0011",
+  "entityId": "ppl0006",
+  "title": "Trần Quốc Tuấn (Trần Hưng Đạo)",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0036",
+  "context": "Trần Quốc Tuấn, tước phong Hưng Đạo Đại vương (thường gọi là Trần Hưng Đạo), là Quốc công Tiết chế thống lĩnh quân dân Đại Việt trong các cuộc kháng chiến chống quân Mông – Nguyên thế kỷ XIII.\n\nSinh ra trong hoàng tộc nhà Trần, ông nổi bật cả về tầm nhìn chiến lược, tài tổ chức quân đội lẫn tinh thần đặt lợi ích quốc gia lên trên hiềm khích gia tộc, dẫn dắt Đại Việt giành thắng lợi quyết định trong năm 1285 và trận Bạch Đằng lịch sử năm 1288.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Quốc công Tiết chế và Hịch tướng sĩ",
+      "body": "Khi đế quốc Nguyên hoàn thành việc chinh phục Nam Tống và chuẩn bị mở cuộc tiến công quy mô lớn vào Đại Việt, triều đình nhà Trần tổ chức Hội nghị Bình Than (1282) và giao trọng trách Quốc công Tiết chế thống lĩnh toàn quân cho Trần Quốc Tuấn.\n\nNhằm khích lệ ý chí chiến đấu và tinh thần kỷ luật của các tướng lĩnh, ông soạn bài Hịch tướng sĩ, kêu gọi hàng ngũ chỉ huy chuyên tâm rèn luyện binh pháp, nêu cao lòng trung nghĩa bảo vệ xã tắc.\n\nTrước khi bước vào cuộc kháng chiến, ông cũng chủ động gạt bỏ mâu thuẫn riêng trong nội bộ tôn thất với Trần Quang Khải, tạo nên sự đoàn kết thống nhất trong tầng lớp lãnh đạo triều Trần.",
+      "imageId": "img0021",
+      "imageAfterParagraph": 3
+    },
+    {
+      "id": "sec002",
+      "heading": "Nghệ thuật giữ nước năm 1285 và chiến thắng Bạch Đằng 1288",
+      "body": "Trong cuộc kháng chiến chống quân Nguyên lần thứ hai năm 1285 và lần thứ ba năm 1287–1288, Trần Hưng Đạo tránh đối đầu trực diện ở thế bất lợi ban đầu, chủ trương rút lui chiến lược để bảo toàn chủ lực và kết hợp lực lượng triều đình với quân dân địa phương.\n\nSang năm 1288, sau khi đoàn thuyền tiếp vận lương thực của Trương Văn Hổ bị đánh tan tại Vân Đồn, thủy quân của Ô Mã Nhi và Phàn Tiếp buộc phải rút về nước theo đường sông Bạch Đằng.\n\nDựa vào địa hình nhiều nhánh sông và quy luật lên xuống của thủy triều, Trần Hưng Đạo chỉ huy dựng các bãi cọc gỗ nhọn trên sông Bạch Đằng. Ngày 9 tháng 4 năm 1288, khi nước triều rút, đội hình thuyền chiến nhà Nguyên mắc kẹt giữa trận địa cọc và bị quân Trần hợp kích tiêu diệt.",
+      "imageId": "img0024",
+      "imageAfterParagraph": 3
+    },
+    {
+      "id": "sec003",
+      "heading": "Tư tưởng quân sự và dấu ấn trong ký ức dân tộc",
+      "body": "Bên cạnh thực tiễn chỉ huy chiến trường, Trần Hưng Đạo còn tổng kết kinh nghiệm quân sự qua các binh thư như Binh thư yếu lược và Vạn Kiếp tông bí truyền thư.\n\nTheo sử sách, trước khi qua đời năm 1300, ông căn dặn vua Trần về kế sách giữ nước lâu dài với tinh thần “khoan thư sức dân để làm kế sâu rễ bền gốc”, coi sự đồng lòng của dân chúng là nền tảng bảo vệ đất nước.\n\nTên tuổi của Hưng Đạo Đại vương gắn liền với nhiều di tích, đền thờ tại vùng Kiếp Bạc, Nam Định và lưu vực sông Bạch Đằng, trở thành biểu tượng tiêu biểu về trí tuệ quân sự và lòng yêu nước trong lịch sử Việt Nam."
+    }
+  ],
+  "sourceIds": [
+    "src0015"
+  ],
+  "references": [
+    {
+      "citation": "Hoàng Phương (2013). 10 trận thủy chiến kinh điển trong sử Việt (2). Bảo tàng Lịch sử quốc gia, đăng lại từ kienthuc.net.vn.",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66590/10-tran-thuy-chien-kinh-djien-trong-su-viet-2.html",
+      "locator": "Mục Trận Bạch Đằng năm 1288 và vai trò tổng chỉ huy của Trần Hưng Đạo."
+    },
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Tìm hiểu về những chiếc cọc Bạch Đằng (năm 1288) hiện đang trưng bày ở Bảo tàng Lịch sử quốc gia.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/18594/tim-hieu-ve-nhung-chiec-coc-bach-djang-nam-1288-hien-djang-trung-bay-o-bao-tang-lich-su-quoc-gia.html",
+      "locator": "Tư liệu về trận địa cọc Bạch Đằng, thủy triều và sự chỉ huy của Trần Quốc Tuấn."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Quốc công Tiết chế",
+      "description": "Chức tổng chỉ huy tối cao nắm quyền điều động toàn bộ quân đội triều Trần trong chiến tranh."
+    },
+    {
+      "term": "Hịch tướng sĩ",
+      "description": "Bài văn chính luận do Trần Quốc Tuấn viết nhằm khích lệ ý chí chiến đấu của tướng sĩ trước cuộc kháng chiến chống Nguyên."
+    },
+    {
+      "term": "Ô Mã Nhi",
+      "description": "Tướng chỉ huy thủy quân nhà Nguyên bị bắt sống trong trận Bạch Đằng năm 1288."
+    },
+    {
+      "term": "khoan thư sức dân",
+      "description": "Kế sách nuôi dưỡng, giảm nhẹ gánh nặng cho nhân dân để giữ vững sức mạnh quốc gia."
+    }
+  ],
+  "editorialNotes": "Hồ sơ nhân vật Trần Quốc Tuấn (Trần Hưng Đạo), đối chiếu src0015 và các bài nghiên cứu của Bảo tàng Lịch sử quốc gia. Dùng tranh minh họa nhân vật img0036 làm ảnh bìa, kèm ảnh tranh trưng bày trận Bạch Đằng img0021 và hiện vật cọc Bạch Đằng img0024; không dùng ảnh tượng đài làm ảnh chính."
+}

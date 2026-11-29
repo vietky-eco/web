@@ -1,0 +1,25 @@
+{
+  "id": "img0020",
+  "title": "Đầu chim phượng đất nung thời Lý",
+  "status": "draft",
+  "sourceIds": [
+    "src0057"
+  ],
+  "path": "assets/img/img0020.webp",
+  "alt": "Hiện vật đầu chim phượng trang trí mái kiến trúc bằng đất nung thời Lý khai quật tại Hoàng thành Thăng Long",
+  "width": 1065,
+  "height": 820,
+  "caption": "Hiện vật đầu chim phượng trang trí kiến trúc thời Lý tại Hoàng thành Thăng Long.",
+  "credit": "Damian Vo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "kind": "photograph",
+  "subjectIds": [
+    "evt0010"
+  ],
+  "articleIds": [
+    "art0005"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Ảnh hiện vật trưng bày, giữ nguyên kích thước 1065x820 và chuyển sang WebP."
+}

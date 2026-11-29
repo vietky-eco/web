@@ -1,0 +1,27 @@
+{
+  "id": "art0086",
+  "entityId": "cul0011",
+  "title": "Dân ca Quan họ Bắc Ninh",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Cuộc gặp qua lời hát",
+      "body": "Quan họ Bắc Ninh gắn với các cộng đồng ở vùng Bắc Ninh và Bắc Giang. UNESCO mô tả hình thức hát đối đáp giữa từng cặp người hát: một bên cất câu, bên kia đáp lại bằng làn điệu tương ứng với lời khác. Cách hát làm cho cuộc gặp gỡ trở thành một cuộc trò chuyện bằng âm nhạc."
+    },
+    {
+      "id": "sec002",
+      "heading": "Không gian và tình cảm",
+      "body": "Quan họ có thể vang lên trong lễ hội, nghi lễ, các cuộc thi hoặc cuộc gặp thân mật. Lời ca diễn đạt nhiều trạng thái tình cảm, từ niềm vui gặp gỡ đến nỗi lưu luyến khi chia tay. Cùng với âm nhạc, trang phục và phong tục giao lưu góp phần tạo nên bản sắc của thực hành này."
+    },
+    {
+      "id": "sec003",
+      "heading": "Học hát và giữ mối quan hệ",
+      "body": "Theo UNESCO, người trẻ học các kỹ thuật hát trong những cuộc sinh hoạt có ca hát. Quan họ được ghi danh vào Danh sách Di sản văn hóa phi vật thể đại diện năm 2009. Việc bảo tồn không chỉ là ghi lại bài hát, mà còn liên quan tới những người hát và các mối quan hệ giữa cộng đồng."
+    }
+  ],
+  "sourceIds": [
+    "src0073"
+  ],
+  "editorialNotes": "Bản thảo chờ biên tập và kiểm chứng; các nhận định giới hạn theo nguồn dẫn."
+}

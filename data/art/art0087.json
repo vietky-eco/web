@@ -1,0 +1,27 @@
+{
+  "id": "art0087",
+  "entityId": "cul0012",
+  "title": "Hát Xoan Phú Thọ",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Âm nhạc trong không gian cộng đồng",
+      "body": "Hát Xoan Phú Thọ kết hợp giọng hát, múa, trống và phách. Theo UNESCO, thực hành này gắn chặt với tín ngưỡng thờ cúng Hùng Vương. Truyền thống diễn xướng trong những tháng đầu năm âm lịch và tại các không gian như đình, đền cho thấy mối liên hệ giữa âm nhạc và nghi lễ."
+    },
+    {
+      "id": "sec002",
+      "heading": "Vai trò của phường Xoan",
+      "body": "Các nghệ nhân và người thực hành gắn bó với bốn phường Xoan. Người đứng đầu phường giữ vai trò quan trọng trong việc gìn giữ bài bản, lựa chọn người học, truyền dạy và tổ chức sinh hoạt. Kiến thức được trao truyền bằng lời hát và sự thực hành cùng nhau."
+    },
+    {
+      "id": "sec003",
+      "heading": "Hành trình bảo vệ di sản",
+      "body": "Hát Xoan từng được UNESCO ghi danh vào danh sách cần bảo vệ khẩn cấp năm 2011. Năm 2017, sau những nỗ lực bảo vệ, di sản được chuyển sang Danh sách đại diện. Các lớp học và câu lạc bộ giúp mở rộng cơ hội thực hành, cùng với vai trò trực tiếp của nghệ nhân và cộng đồng."
+    }
+  ],
+  "sourceIds": [
+    "src0074"
+  ],
+  "editorialNotes": "Bản thảo chờ biên tập và kiểm chứng; các nhận định giới hạn theo nguồn dẫn."
+}

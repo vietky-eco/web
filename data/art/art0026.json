@@ -1,0 +1,56 @@
+{
+  "id": "art0026",
+  "entityId": "cul0006",
+  "title": "Cọc gỗ trận Bạch Đằng (1288)",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0024",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Hình dáng và dấu vết gia công trên thân gỗ",
+      "body": "Hiện vật là các thân gỗ nguyên cây có chiều cao lớn, một đầu được đẽo vát nhọn để đóng xuống nền bùn cát lòng sông. Bề mặt gỗ còn lưu giữ thớ dọc tự nhiên và dấu vết công cụ gia công thủ công.",
+      "imageId": "img0024",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec002",
+      "heading": "Tư liệu khảo cổ từ bãi cọc hạ lưu sông Bạch Đằng",
+      "body": "Các cây cọc được phát hiện qua các đợt khai quật khảo cổ vùng cửa sông Bạch Đằng, gắn với trận địa cọc phòng thủ năm 1288 thời Trần.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec003",
+      "heading": "Bảo quản và trưng bày tại bảo tàng",
+      "body": "Những cây cọc gỗ nguyên gốc được xử lý bảo quản chống mục và dựng trưng bày thẳng đứng trên bệ cố định tại Bảo tàng Lịch sử Quốc gia.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0015",
+    "src0061"
+  ],
+  "references": [
+    {
+      "citation": "Bình Giang. Cọc nhọn Bạch Đằng 1288. Bảo tàng Lịch sử Việt Nam / Wikimedia Commons. Phạm vi công cộng.",
+      "url": "https://commons.wikimedia.org/wiki/File:C%E1%BB%8Dc_nh%E1%BB%8Dn_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_1288.JPG",
+      "locator": "Mục Summary và Licensing."
+    },
+    {
+      "citation": "Hoàng Phương (2013). 10 trận thủy chiến kinh điển trong sử Việt (2). Bảo tàng Lịch sử quốc gia, đăng lại từ kienthuc.net.vn.",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66590/10-tran-thuy-chien-kinh-djien-trong-su-viet-2.html",
+      "locator": "Mục Trận Bạch Đằng năm 1288: quân thủy Nguyên rút qua sông Bạch Đằng; Trần Hưng Đạo bố trí cọc và quân mai phục, lợi dụng thủy triều."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Trận địa cọc",
+      "description": "Hệ thống cọc gỗ đóng dưới lòng sông để ngăn cản hoặc làm mắc cạn thuyền địch khi thủy triều rút."
+    },
+    {
+      "term": "Bảo quản gỗ khảo cổ",
+      "description": "Quy trình xử lý chống ẩm mốc, nứt tách đối với hiện vật gỗ ngâm nước lâu năm."
+    }
+  ],
+  "editorialNotes": "Trọng tâm mô tả hiện vật cọc gỗ bảo tàng theo src0061, không kể lại diễn biến trận đánh."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "cul0003",
+  "type": "culture",
+  "categoryId": "hien-vat",
+  "title": "Cột kinh Phật thời Đinh tại Hoa Lư",
+  "status": "draft",
+  "summary": "Hệ thống cột đá khắc kinh Phật dựng vào thời Đinh tại khu vực Cố đô Hoa Lư, phản ánh đời sống tín ngưỡng và điêu khắc đá thế kỷ X.",
+  "periodIds": [
+    "per0001"
+  ],
+  "articleId": "art0023",
+  "coverImageId": "img0009",
+  "sourceIds": [
+    "src0001",
+    "src0046"
+  ],
+  "related": [
+    {
+      "targetId": "plc0001",
+      "label": "Kinh đô Hoa Lư"
+    },
+    {
+      "targetId": "ppl0001",
+      "label": "Đinh Bộ Lĩnh (Đinh Tiên Hoàng)"
+    },
+    {
+      "targetId": "evt0002",
+      "label": "Biến cố cung đình nhà Đinh (979)"
+    }
+  ],
+  "editorialNotes": "Liên kết bối cảnh triều Đinh (src0001) và ảnh hiện vật cột kinh tại Cố đô Hoa Lư (src0046)."
+}

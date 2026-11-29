@@ -1,0 +1,57 @@
+{
+  "id": "art0015",
+  "entityId": "plc0002",
+  "title": "Thăng Long",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0016",
+  "context": "Thăng Long là trung tâm chính trị, kinh tế và văn hóa hàng đầu của Đại Việt trong suốt nhiều thế kỷ, bắt đầu từ quyết định dời đô mang tầm nhìn chiến lược của vua Lý Thái Tổ vào năm 1010.\n\nNằm ở vùng đồng bằng sông Hồng nơi hội tụ các tuyến giao thông thủy bộ thuận lợi, kinh thành Thăng Long không chỉ chứng kiến sự phát triển của vương triều Lý mà còn là tâm điểm trong các cuộc kháng chiến bảo vệ đất nước thời Trần.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Từ thành Đại La đến kinh đô Thăng Long năm 1010",
+      "body": "Trước năm 1010, kinh đô của Đại Cồ Việt đặt tại vùng núi đá Hoa Lư suốt hai triều Đinh và Tiền Lê. Khi lên ngôi, vua Lý Thái Tổ nhận thấy Hoa Lư chật hẹp, khó đáp ứng yêu cầu mở mang lâu dài của quốc gia.\n\nTrong Chiếu dời đô, nhà vua lựa chọn thành Đại La — vùng đất rộng rãi, bằng phẳng, cao ráo ở trung tâm đồng bằng sông Hồng — và đổi tên thành Thăng Long với khát vọng xây dựng cơ nghiệp bền vững muôn đời.",
+      "imageId": "img0019",
+      "imageAfterParagraph": 2
+    },
+    {
+      "id": "sec002",
+      "heading": "Kiến trúc hoàng thành và đời sống đô thị thời Lý",
+      "body": "Ngay sau khi định đô, triều Lý cho quy hoạch hoàng thành với các cung điện như điện Càn Nguyên, điện Tập Hiền cùng nhiều công trình văn hóa – tín ngưỡng như chùa Diên Hựu, tháp Báo Thiên và Văn Miếu.\n\nCác cuộc khai quật tại khu di tích Hoàng thành Thăng Long ngày nay đã phát lộ nhiều dấu tích nền móng kiến trúc và hiện vật trang trí tinh xảo như đầu chim phượng đất nung, cho thấy quy mô xây dựng công phu của kinh đô thời Lý.",
+      "imageId": "img0020",
+      "imageAfterParagraph": 2
+    },
+    {
+      "id": "sec003",
+      "heading": "Thăng Long trong các cuộc kháng chiến thời Trần",
+      "body": "Bước sang thời Trần (1225–1400), Thăng Long tiếp tục giữ vai trò kinh đô của Đại Việt. Trong các cuộc kháng chiến chống quân Mông – Nguyên năm 1258, 1285 và 1287–1288, triều đình nhà Trần nhiều lần thực hiện chiến lược chủ động rút khỏi kinh thành, làm trống lương thảo để cô lập đối phương.\n\nChính từ chiến thuật linh hoạt ấy, quân dân nhà Trần đã tổ chức phản công giành lại Thăng Long — tiêu biểu là trận Đông Bộ Đầu năm 1258 — bảo toàn sức mạnh quốc gia và giữ vững vị thế của kinh thành."
+    }
+  ],
+  "sourceIds": [
+    "src0004",
+    "src0011"
+  ],
+  "references": [
+    {
+      "citation": "Trường Lương (tổng hợp, 2018). Lý Thái Tổ - người con tinh thần của Phật giáo, vị vua khai mở Thăng Long. Trung tâm Bảo tồn di sản Thăng Long – Hà Nội.",
+      "url": "https://hoangthanhthanglong.vn/ly-thai-to-nguoi-con-tinh-than-cua-phat-giao-vi-vua-khai-mo-thang-long/",
+      "locator": "Tư liệu về cuộc dời đô từ Hoa Lư ra Thăng Long năm 1010."
+    },
+    {
+      "citation": "Minh Vượng (tổng hợp). Trần Thái Tông, vị vua đầu tiên trong Triều Trần (1225–1400). Bảo tàng Lịch sử quốc gia.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/14320/tran-thai-tong-vi-vua-djau-tien-trong-trieu-tran-1225-1400.html",
+      "locator": "Diễn biến tại Thăng Long và trận phản công Đông Bộ Đầu năm 1258."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Đại La",
+      "description": "Vùng thành cổ ở đồng bằng sông Hồng được Lý Thái Tổ đổi tên thành Thăng Long năm 1010."
+    },
+    {
+      "term": "Chiếu dời đô",
+      "description": "Văn bản do Lý Thái Tổ ban hành năm 1010 trình bày lý do chuyển kinh đô từ Hoa Lư ra Thăng Long."
+    }
+  ],
+  "editorialNotes": "Hồ sơ địa danh Thăng Long, đối chiếu src0004 và src0011; dùng ảnh Đoan Môn img0016, sơ đồ kinh thành img0019 và hiện vật đầu chim phượng img0020."
+}

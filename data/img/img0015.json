@@ -1,0 +1,24 @@
+{
+  "id": "img0015",
+  "title": "Vùng cửa sông Bạch Đằng hiện nay",
+  "status": "draft",
+  "sourceIds": [
+    "src0052"
+  ],
+  "path": "assets/img/img0015.webp",
+  "alt": "Toàn cảnh mặt nước và vùng bờ sông tại khu vực cửa sông Bạch Đằng hiện nay",
+  "width": 1280,
+  "height": 960,
+  "caption": "Khu vực cửa sông Bạch Đằng, một trong những địa bàn chiến sự năm 981. Ảnh chụp hiện đại.",
+  "credit": "Viethavvh",
+  "license": "Phạm vi công cộng",
+  "kind": "photograph",
+  "subjectIds": [
+    "evt0004"
+  ],
+  "articleIds": [
+    "art0004"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Ảnh chụp hiện đại vùng cửa sông, thu nhỏ chiều ngang 1280px và chuyển sang WebP."
+}

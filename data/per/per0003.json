@@ -6,6 +6,16 @@
     { "placeId": "plc0002", "context": "từ năm 1010" }
   ],
   "summary": "Thời kỳ triều Lý, mở đầu với việc Lý Công Uẩn lên ngôi năm 1009. Triều đình chuyển kinh đô từ Hoa Lư ra Thăng Long và ban hành Hình thư.",
+  "articleId": "art0029",
+  "coverImageId": "img0016",
+  "personIds": ["ppl0003", "ppl0015", "ppl0016", "ppl0004"],
+  "related": [
+    { "targetId": "ppl0003", "label": "Lý Công Uẩn (Lý Thái Tổ)" },
+    { "targetId": "evt0010", "label": "Dời đô ra Thăng Long (1010)" },
+    { "targetId": "plc0002", "label": "Kinh thành Thăng Long" },
+    { "targetId": "plc0006", "label": "Văn Miếu – Quốc Tử Giám" },
+    { "targetId": "evt0017", "label": "Phòng tuyến sông Như Nguyệt (1077)" }
+  ],
   "status": "draft",
   "sourceIds": [
     "src0004",

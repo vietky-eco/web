@@ -1,0 +1,57 @@
+{
+  "id": "art0028",
+  "entityId": "per0002",
+  "title": "Hồ sơ triều đại: Thời Tiền Lê (980–1009)",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0008",
+  "context": "Năm 980, nhà Tống chuẩn bị binh lực tiến xuống phía nam đúng lúc triều Đinh rơi vào khủng hoảng sau biến cố năm 979.\n\nTrong giờ phút vận nước ngàn cân treo sợi tóc, Thập đạo tướng quân Lê Hoàn được tôn lên ngôi hoàng đế (Lê Đại Hành), tiếp tục đóng đô tại Hoa Lư và gánh vác sứ mệnh bảo vệ nền tự chủ non trẻ.",
+  "contextImageId": "img0012",
+  "contextImageAfterParagraph": 2,
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Kháng chiến chống Tống năm 981",
+      "body": "Đầu năm 981, quân Tống tiến vào Đại Cồ Việt theo đường bộ và đường thủy. Lê Đại Hành chỉ huy lực lượng chống trả.\n\nHầu Nhân Bảo tử trận và quân Tống phải rút lui. Đại Cồ Việt giữ được nền độc lập.",
+      "imageId": "img0015",
+      "imageAfterParagraph": 2
+    },
+    {
+      "id": "sec002",
+      "heading": "Ổn định phương Nam và bang giao phương Bắc",
+      "body": "Sau cuộc kháng chiến chống Tống, năm 982 Lê Đại Hành tiến quân sang Champa. Triều Tiền Lê cũng nối lại bang giao với nhà Tống sau chiến tranh.",
+      "imageId": "img0042",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec003",
+      "heading": "Lễ tịch điền và chính sách khuyến nông",
+      "body": "Năm 987, vua Lê Đại Hành tổ chức lễ tịch điền tại núi Đọi (Đại Sơn), đích thân cầm cày xuống ruộng mở đầu phong tục khuyến nông đầu xuân của các triều đại Việt Nam, khích lệ mở mang canh tác, đào vét kênh ngòi và đắp đường giao thông thủy bộ.",
+      "imageId": "img0013",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec004",
+      "heading": "Khủng hoảng kế vị năm 1005 và bước chuyển năm 1009",
+      "body": "Năm 1005, Lê Đại Hành băng hà khiến các hoàng tử tranh chấp ngôi báu suốt nhiều tháng. Sau khi Lê Long Đĩnh qua đời năm 1009, triều thần suy tôn Điện tiền chỉ huy sứ Lý Công Uẩn lên ngôi, khép lại triều Tiền Lê kéo dài 29 năm.",
+      "imageId": "img0008",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0002",
+    "src0003",
+    "src0004"
+  ],
+  "glossary": [
+    {
+      "term": "Lễ tịch điền",
+      "description": "Nghi lễ nhà vua tự tay cày những đường cày đầu năm để khuyến khích nghề nông."
+    },
+    {
+      "term": "Điện tiền chỉ huy sứ",
+      "description": "Chức quan chỉ huy lực lượng cấm quân bảo vệ hoàng cung thời Tiền Lê."
+    }
+  ],
+  "editorialNotes": "Hồ sơ tổng hợp triều Tiền Lê (980–1009) đối chiếu theo src0002, src0003 và src0004."
+}

@@ -117,6 +117,7 @@ async function main() {
 
   // Kiểm tra tham chiếu JSON có cấu trúc, không dò ID trong nội dung văn bản.
   // sectionIds là anchor nội bộ Article, không phải Resource ID.
+  // categoryId là mã chuyên mục định nghĩa trong Entity schema.
   function walk(value, owner) {
     if (Array.isArray(value)) { value.forEach(item => walk(item, owner)); return; }
     if (!value || typeof value !== "object") return;
@@ -124,7 +125,7 @@ async function main() {
       if (field === "periodId" || field === "relatedIds") {
         throw new Error(owner + ": dùng periodIds và related[].targetId theo schema hiện tại; không dùng " + field + ".");
       }
-      if (field === "id" || field === "sectionIds") continue;
+      if (field === "id" || field === "sectionIds" || field === "categoryId") continue;
       if (field === "related" && (!Array.isArray(child) ||
           child.some(item => !item || typeof item.targetId !== "string" ||
             typeof item.label !== "string" || !item.label.trim()))) {

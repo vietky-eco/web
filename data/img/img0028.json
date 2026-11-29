@@ -1,0 +1,25 @@
+{
+  "id": "img0028",
+  "title": "Lược đồ diễn biến trận Bạch Đằng năm 1288",
+  "status": "draft",
+  "sourceIds": [
+    "src0064"
+  ],
+  "path": "assets/img/img0028.webp",
+  "alt": "Lược đồ chiến trường sông Bạch Đằng năm 1288 bằng tiếng Việt, chỉ hướng rút quân của quân Nguyên từ Vạn Kiếp qua sông Đá Bạch, núi Tràng Kênh, Trúc Động xuống tuyến cọc và cửa Nam Triệu cùng các mũi mai phục nhà Trần",
+  "width": 1440,
+  "height": 919,
+  "caption": "Lược đồ tuyến rút quân của quân Nguyên từ Vạn Kiếp qua sông Đá Bạch tới trận địa cọc và các mũi phục binh của quân dân nhà Trần trên sông Bạch Đằng năm 1288. Lược đồ tái dựng hiện đại.",
+  "credit": "Lưu Ly",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "kind": "illustration",
+  "subjectIds": [
+    "evt0009"
+  ],
+  "articleIds": [
+    "art0006"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Lược đồ tiếng Việt rõ nét giữ tỷ lệ 1440x919, chuyển WebP chất lượng cao không cắt mất chữ."
+}

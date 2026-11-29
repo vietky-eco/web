@@ -1,0 +1,61 @@
+{
+  "id": "art0009",
+  "entityId": "ppl0004",
+  "title": "Lý Thường Kiệt",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0034",
+  "context": "Lý Thường Kiệt là một trong những nhà quân sự và chính trị kiệt xuất nhất của triều Lý trong thế kỷ XI.\n\nGiữ chức Thái úy dưới các triều vua Lý Thánh Tông và Lý Nhân Tông, ông đóng vai trò quyết định trong việc giữ vững an ninh biên cương phía Bắc, chỉ huy chiến dịch tiến công chặn trước vào các căn cứ hậu cần của nhà Tống và tổ chức thắng lợi phòng tuyến sông Như Nguyệt năm 1077.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Chiến lược tiên phát chế nhân năm 1075–1076",
+      "body": "Vào thập niên 1070, triều đình nhà Tống do tể tướng Vương An Thạch chủ trương đẩy mạnh cải cách và chuẩn bị lực lượng ở vùng biên giới phía Nam, tích trữ lương thảo tại Ung Châu, Khâm Châu và Liêm Châu để chuẩn bị tiến đánh Đại Việt.\n\nNhận thấy nếu ngồi chờ quân Tống tràn sang sẽ rơi vào thế bị động, Thái úy Lý Thường Kiệt đề xuất chiến lược chủ động tiến công trước để phá hủy bàn đạp tiếp vận của đối phương.\n\nCuối năm 1075 đến đầu năm 1076, ông phối hợp cùng các tù trưởng vùng biên giới như Tông Đản tiến quân qua biên ải bằng cả đường thủy và đường bộ, triệt hạ các kho tàng quân lương ở Khâm, Liêm và vây hạ thành Ung Châu rồi chủ động rút quân về nước chuẩn bị phòng thủ."
+    },
+    {
+      "id": "sec002",
+      "heading": "Phòng tuyến sông Như Nguyệt năm 1077",
+      "body": "Cuối năm 1076, nhà Tống huy động đại quân do Quách Quỳ và Triệu Tiết chỉ huy tiến vào Đại Việt. Lý Thường Kiệt chủ động lập phòng tuyến kiên cố dọc bờ nam sông Như Nguyệt (sông Cầu ngày nay), đắp lũy đất cao và cắm nhiều lớp rào tre ngăn cản kỵ binh đối phương.\n\nQuân Tống nhiều lần tìm cách vượt sông nhưng đều bị đẩy lùi trước sức kháng cự có tổ chức của thủy binh và bộ binh Đại Việt, rơi vào thế tiến thoái lưỡng nan khi lương thực hao hụt và bệnh tật phát sinh.\n\nTrong thời gian giữ phòng tuyến, những vần thơ khích lệ tinh thần quân sĩ gắn với truyền thuyết bài Nam quốc sơn hà vang lên từ đền Trương Hát, củng cố quyết tâm bảo vệ chủ quyền trước khi quân Lý phản công, mở đường cho giải pháp giảng hòa để quân Tống rút về nước."
+    },
+    {
+      "id": "sec003",
+      "heading": "Quản trị địa phương và di sản qua văn bia thời Lý",
+      "body": "Ngoài tài cầm quân, Lý Thường Kiệt còn trực tiếp tham gia điều hành triều chính và cai quản các vùng trọng yếu như Thanh Hóa trong nhiều năm, chú trọng ổn định đời sống dân cư và trật tự vùng biên.\n\nNhững đóng góp của ông được người đương thời khắc ghi trực tiếp trên văn bia thời Lý còn lưu giữ tới nay, tiêu biểu là bia chùa Linh Xứng (Thanh Hóa) và bia chùa Hương Nghiêm.\n\nTư duy quân sự chủ động, kết hợp giữa đánh chặn từ xa, phòng ngự địa hình và ngoại giao khéo léo sau chiến thắng đã đưa Lý Thường Kiệt trở thành biểu tượng tiêu biểu cho nghệ thuật giữ nước thời Lý."
+    }
+  ],
+  "sourceIds": [
+    "src0009",
+    "src0022"
+  ],
+  "references": [
+    {
+      "citation": "Vĩnh Khang (2011). Sức mạnh thủy quân qua các vương triều Đại Việt (kỳ 2). Bảo tàng Lịch sử quốc gia, đăng lại từ baodatviet.vn.",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/8882/suc-manh-thuy-quan-qua-cac-vuong-trieu-djai-viet-ky-2.html",
+      "locator": "Đoạn về tài thủy chiến của Lý Thường Kiệt và phòng tuyến sông Như Nguyệt năm 1077."
+    },
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Tìm hiểu thêm về anh hùng dân tộc Lý Thường Kiệt qua hai tấm bia triều Lý trưng bày ở Bảo tàng Lịch sử quốc gia.",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66741/tim-hieu-them-ve-anh-hung-dan-toc-ly-thuong-kiet-qua-hai-tam-bia-trieu-ly-trung-bay-o-bao-tang-lich-su-quoc-gia.html",
+      "locator": "Tư liệu bia Linh Xứng và bia Hương Nghiêm về cuộc đời và sự nghiệp Lý Thường Kiệt."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Thái úy",
+      "description": "Chức quan võ đứng đầu hàng võ quan và giữ trọng trách quân sự trong triều đình phong kiến."
+    },
+    {
+      "term": "tiên phát chế nhân",
+      "description": "Chủ trương ra tay đánh chặn trước vào căn cứ xuất phát của đối phương để giành thế chủ động."
+    },
+    {
+      "term": "phòng tuyến Như Nguyệt",
+      "description": "Hệ thống chiến lũy do Lý Thường Kiệt thiết lập dọc bờ nam sông Như Nguyệt (sông Cầu) năm 1077."
+    },
+    {
+      "term": "bia Linh Xứng",
+      "description": "Tấm bia đá thời Lý dựng tại Thanh Hóa ghi chép về công trạng của Thái úy Lý Thường Kiệt."
+    }
+  ],
+  "editorialNotes": "Hồ sơ nhân vật Lý Thường Kiệt, đối chiếu src0009, src0022 và src0040. Dùng tranh minh họa nhân vật img0034 làm ảnh bìa; giữ nguyên mốc năm và nội dung đã đối chiếu."
+}

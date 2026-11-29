@@ -248,6 +248,90 @@
         "Standard"
       ],
       "description": "Mức biên tập trong danh mục; không phải trạng thái công bố hoặc mức độ đúng lịch sử."
+    },
+    "presentation": {
+      "type": "string",
+      "enum": [
+        "standard",
+        "immersive"
+      ],
+      "description": "Kiểu trình bày thị giác của bài viết; mặc định là standard."
+    },
+    "stageExplorer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "stages"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "intro": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "afterSection": {
+          "type": "string",
+          "pattern": "^(context|sec[0-9]{3})$"
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "timeLabel",
+              "title",
+              "description",
+              "imageId"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9-]+$"
+              },
+              "timeLabel": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "imageId": {
+                "type": "string",
+                "minLength": 7,
+                "maxLength": 7,
+                "pattern": "^(img)[0-9]{4}$"
+              },
+              "highlight": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "caption": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            }
+          }
+        }
+      }
     }
   },
   "allOf": [
