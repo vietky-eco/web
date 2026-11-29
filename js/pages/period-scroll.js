@@ -101,18 +101,46 @@ async function init() {
     const catalog = rawCatalog.filter(visible);
     placesById = new Map(catalog.filter(record => record.type === "place").map(place => [place.id, place]));
     const periodIds = catalog.filter(r => r.type === "period").map(r => r.id);
-    periods = (await Promise.all(periodIds.map(loadContent))).filter(visible).sort((a,b) => a.order-b.order);
+    const loadedPeriods = await Promise.all(periodIds.map(id => loadContent(id).catch(() => null)));
+    let missing = loadedPeriods.filter(period => !period || period.type !== "period" ||
+      typeof period.title !== "string" || !period.title.trim()).length;
+    periods = loadedPeriods.filter(period => period && period.type === "period" &&
+      typeof period.title === "string" && period.title.trim() && visible(period))
+      .sort((a, b) => (a.order ?? 999) - (b.order ?? 999));
+    const warning = $("#timeline-warning");
+    function showWarning() {
+      warning.hidden = false;
+      warning.querySelector("p").textContent = `Một số dữ liệu (${missing}) chưa tải được hoặc không hợp lệ; dòng thời gian có thể chưa đầy đủ.`;
+    }
     if (!periods.length) {
-      count.textContent = "Chưa có thời kỳ được công bố.";
+      count.textContent = missing ? "Không tải được thông tin thời kỳ." : "Chưa có thời kỳ được công bố.";
+      if (missing) showWarning();
       return;
     }
     const loadedEvents = await Promise.all(
-      catalog.filter(record => record.type === "event").map(record => loadContent(record.id))
+      catalog.filter(record => record.type === "event").map(record => loadContent(record.id).catch(() => null))
     );
+    const validEvents = [];
+    for (const event of loadedEvents) {
+      if (!event || event.type !== "event" || typeof event.title !== "string" || !event.title.trim()) {
+        missing++;
+        continue;
+      }
+      if (!visible(event)) continue;
+      // Không xác định được năm là một trạng thái dữ liệu, không phải lỗi tải.
+      if (event.time?.sortYear == null) continue;
+      if (!Number.isInteger(event.time.sortYear) || typeof event.time.label !== "string" ||
+          !event.time.label.trim() || !Array.isArray(event.periodIds) ||
+          (event.summary !== undefined && typeof event.summary !== "string") ||
+          (event.time.order !== undefined && (!Number.isInteger(event.time.order) || event.time.order < 0))) {
+        missing++;
+        continue;
+      }
+      validEvents.push(event);
+    }
+    if (missing) showWarning();
     // Giữ dữ liệu chưa xác định năm ngoài trục, không suy ra năm từ tiêu đề.
-    events = sortEvents(loadedEvents.filter(event =>
-      visible(event) && Number.isInteger(event.time?.sortYear)
-    ));
+    events = sortEvents(validEvents);
     const imageIds = [...new Set(events.map(event => event.coverImageId).filter(Boolean))];
     const loadedImages = await Promise.all(
       imageIds.map(async id => [id, await loadContent(id).catch(() => null)]),
@@ -147,6 +175,7 @@ rail.addEventListener("keydown", event => {
 });
 $(".previous").addEventListener("click", () => select(current-1));
 $(".next").addEventListener("click", () => select(current+1));
+$("#timeline-retry").addEventListener("click", () => location.reload());
 list.addEventListener("click", event => {
   const card = event.target.closest("details");
   if (card && !event.target.closest("summary, a")) card.querySelector("summary").click();
