@@ -1,0 +1,34 @@
+{
+  "id": "art0053",
+  "entityId": "evt0016",
+  "title": "Tiến công Ung – Khâm – Liêm (1075–1076)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Trước cuộc tiến công",
+      "body": "Năm 1075, trước tình hình căng thẳng với nhà Tống, triều Lý tổ chức lực lượng tiến sang các địa bàn Ung, Khâm và Liêm. Bài viết kỷ niệm cuộc kháng chiến do Bảo tàng Lịch sử quốc gia đăng tải mô tả hoạt động này trong bối cảnh chuẩn bị đối phó chiến tranh.\n\nĐây là giai đoạn trước phòng tuyến Như Nguyệt năm 1077. Hai sự kiện thuộc cùng cuộc chiến nhưng có thời gian và địa bàn khác nhau."
+    },
+    {
+      "id": "sec002",
+      "heading": "Hai hướng tiến quân",
+      "body": "Theo nguồn bảo tàng, một lực lượng qua đường bộ từ vùng biên giới; lực lượng do Lý Thường Kiệt chỉ huy đi đường biển tới Khâm Châu và Liêm Châu. Các hướng sau đó liên quan tới cuộc vây đánh Ung Châu.\n\nNguồn nêu các tướng lĩnh và lực lượng địa phương tham gia. Bài này không dùng số quân hoặc ngày quy đổi cụ thể khi chưa đối chiếu thêm."
+    },
+    {
+      "id": "sec003",
+      "heading": "Rút về và chuẩn bị phòng thủ",
+      "body": "Sau khi đánh Ung Châu, lực lượng Đại Việt rút về nước. Tư liệu bảo tàng tiếp tục kể về việc chuẩn bị phòng thủ trước cuộc tiến công của quân Tống.\n\nKhi tìm hiểu chiến tranh biên giới, cần chú ý cả tác động đối với người dân và giới hạn của từng nguồn. Một bản tóm tắt quân sự không thể phản ánh đầy đủ trải nghiệm của mọi cộng đồng liên quan."
+    }
+  ],
+  "sourceIds": [
+    "src0009"
+  ],
+  "editorialNotes": "Bản thảo theo nguồn dẫn; cần nhóm biên tập rà soát trước khi xuất bản.",
+  "references": [
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Kỷ niệm 937 năm cuộc kháng chiến chống quân Tống lần thứ hai thắng lợi.",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/16199/ky-niem-937-nam-cuoc-khang-chien-chong-quan-tong-lan-thu-hai-thang-loi-1077-2014.html",
+      "locator": "Phần về cuộc tiến công năm 1075–1076."
+    }
+  ]
+}

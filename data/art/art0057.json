@@ -1,0 +1,34 @@
+{
+  "id": "art0057",
+  "entityId": "evt0028",
+  "title": "Lễ tịch điền Đọi Sơn (987)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Ghi chép về năm 987",
+      "body": "Bài Lễ Tịch điền trong thư tịch cũ do Bảo tàng Lịch sử quốc gia đăng tải dẫn Đại Việt sử ký toàn thư về việc vua Lê Đại Hành cày ruộng tịch điền ở núi Đọi vào mùa xuân năm 987.\n\nĐây là một ghi chép về nghi lễ gắn với nhà vua và việc làm ruộng. Nguồn cần được đọc như văn bản sử được biên soạn và lưu truyền, không phải hình ảnh trực tiếp của sự kiện."
+    },
+    {
+      "id": "sec002",
+      "heading": "Ruộng tịch điền và nông nghiệp",
+      "body": "Nguồn bảo tàng đặt việc vua cày ruộng trong lịch sử nghi lễ tịch điền qua các triều đại. Hành động này thường được tìm hiểu cùng quan niệm khuyến nông và vai trò biểu tượng của nhà vua.\n\nNhững việc được mô tả ở triều Lý hoặc triều Nguyễn xảy ra trong bối cảnh khác, không thể tự động dùng để dựng lại mọi bước nghi lễ năm 987."
+    },
+    {
+      "id": "sec003",
+      "heading": "Từ sử cũ đến lễ hội hiện nay",
+      "body": "Nguồn về Long Đọi Sơn do Bảo tàng Lịch sử quốc gia đăng tải cho biết địa phương tổ chức lễ hội tái hiện nghi lễ từ năm 2008. Đây là một hoạt động tưởng nhớ trong thời hiện đại.\n\nPhân biệt lễ hội phục dựng với ghi chép về năm 987 giúp người đọc vừa hiểu cách ký ức được gìn giữ, vừa tránh nhầm trang phục hay trình tự ngày nay với bằng chứng trực tiếp từ thế kỷ X."
+    }
+  ],
+  "sourceIds": [
+    "src0018"
+  ],
+  "editorialNotes": "Bản thảo theo nguồn dẫn; cần nhóm biên tập rà soát trước khi xuất bản.",
+  "references": [
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Long Đọi Sơn – Di sản văn hóa tiêu biểu thời Lý.",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/6254/long-djoi-son-di-san-van-hoa-tieu-bieu-thoi-ly.html",
+      "locator": "Phần về ghi chép tịch điền và lễ hội phục dựng."
+    }
+  ]
+}

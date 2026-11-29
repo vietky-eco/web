@@ -466,6 +466,7 @@
       "sortYear": 980,
       "label": "980"
     },
+    "articleId": "art0051",
     "placeIds": [
       "plc0001"
     ]
@@ -522,7 +523,7 @@
       "sortYear": 1009,
       "label": "1009"
     },
-    "articleId": null,
+    "articleId": "art0052",
     "placeIds": [
       "plc0001"
     ]
@@ -714,7 +715,8 @@
     "time": {
       "sortYear": 1075,
       "label": "1075–1076"
-    }
+    },
+    "articleId": "art0053"
   },
   {
     "id": "evt0017",
@@ -910,7 +912,7 @@
       "sortYear": 1400,
       "label": "1400"
     },
-    "articleId": null,
+    "articleId": "art0054",
     "placeIds": [
       "plc0005"
     ]
@@ -929,7 +931,8 @@
     "time": {
       "sortYear": 987,
       "label": "987"
-    }
+    },
+    "articleId": "art0057"
   },
   {
     "id": "evt0029",
