@@ -21,6 +21,17 @@ test("trang danh mục địa danh hiển thị 7 địa danh, bộ lọc loại
   await expect(page.locator("#featured-place-title")).toHaveText("Hoa Lư");
   const cards = page.locator(".vk-place-card");
   await expect(cards).toHaveCount(7);
+  await expect(cards.first().locator(".vk-place-card-summary")).toHaveText(
+    await page.locator("#featured-place-summary").innerText(),
+  );
+  await expect(cards.first().locator(".vk-place-card-meta")).toHaveText(/sự kiện liên quan$/);
+  await expect(cards.first().locator(".vk-place-card-cta")).toHaveText("Khám phá →");
+  await expect(page.locator("#featured-place-cta")).toHaveText("Khám phá →");
+  await expect(page.locator('[data-kind="river"]')).toContainText("Địa danh quân sự");
+  await expect(page.locator('[data-kind="heritage"]')).toContainText("Di sản văn hóa");
+  const tayDo = cards.filter({ has: page.getByRole("heading", { name: "Thành Tây Đô", exact: true }) });
+  await expect(tayDo.locator(".vk-place-kind-badge")).toHaveText("Kinh đô");
+  await expect(tayDo.locator(".vk-place-card-periods")).toHaveText("Khởi dựng năm 1397");
 
   for (let i = 0; i < 7; i++) {
     await expect.poll(() => cards.nth(i).locator("img").evaluate(el => el.naturalWidth)).toBeGreaterThan(0);
