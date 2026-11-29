@@ -1,3 +1,4 @@
+import { showDirectoryRecovery, showFeaturedImage } from "../components/directory-recovery.js";
 import { loadCatalog } from "../core/catalog-loader.js";
 import { loadContent } from "../core/content-loader.js";
 import { detailPath, indexDetailPaths, loadSlugIndex } from "../core/detail-routes.js";
@@ -38,6 +39,7 @@ const PERSON_META = {
   ppl0030: { roles: ["monarch", "reformer"], roleBadge: "Nhà cải cách & Lập nhà Hồ" },
 };
 
+const spotlight = document.getElementById("people-spotlight");
 const spotlightImage = document.getElementById("spotlight-image");
 const spotlightRole = document.getElementById("spotlight-role");
 const spotlightName = document.getElementById("spotlight-name");
@@ -107,12 +109,12 @@ function getVisibleSlots() {
 
 function renderSpotlight(person) {
   if (!person) return;
+  spotlight.hidden = false;
   const primaryId = PRIMARY_PERIOD[person.id] ?? person.periodIds?.[0];
   const primaryPeriod = periodById.get(primaryId);
   const meta = PERSON_META[person.id] ?? { roleBadge: "Nhân vật lịch sử" };
 
-  spotlightImage.src = person.portrait?.path ? `/${person.portrait.path}` : "";
-  spotlightImage.alt = person.portrait?.alt || person.title;
+  showFeaturedImage(spotlightImage, person.portrait, person.title);
   spotlightRole.textContent = meta.roleBadge;
   spotlightName.textContent = person.title;
   spotlightEra.textContent = primaryPeriod?.title ?? "";
@@ -196,6 +198,7 @@ function buildDirectory() {
 function renderPlaques({ focusSelected = false } = {}) {
   const total = filteredPeople.length;
   if (!total) {
+    spotlight.hidden = true;
     carouselWrap.hidden = true;
     emptyState.hidden = false;
     progressFill.style.width = "0%";
@@ -354,13 +357,16 @@ async function initPeoplePage() {
       portrait: portraitById.get(person.avatarImageId ?? person.coverImageId) ?? null,
     }));
 
+    const missing = loadedPeople.filter(item => !item).length + loadedPeriods.filter(item => !item).length;
+    if (missing) showDirectoryRecovery(countLabel, `Một số tư liệu (${missing}) chưa tải được; danh sách có thể chưa đầy đủ.`);
     buildFilterButtons();
     buildDirectory();
     applyFilters({ preferId: "ppl0001" });
   } catch {
-    spotlightName.textContent = "Không thể tải danh sách nhân vật";
-    spotlightSummary.textContent = "Vui lòng tải lại trang để thử lại.";
-    countLabel.textContent = "Lỗi tải dữ liệu";
+    spotlight.hidden = true;
+    carouselWrap.hidden = true;
+    countLabel.textContent = "Không thể tải danh sách nhân vật.";
+    showDirectoryRecovery(countLabel, "Vui lòng thử tải lại danh sách.");
   }
 }
 
