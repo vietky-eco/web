@@ -1,0 +1,340 @@
+.vk-beliefs-main {
+  width: 100%;
+  flex: 1;
+  color: var(--vk-text);
+}
+
+.vk-beliefs-container,
+.vk-beliefs-hero-inner {
+  width: min(1260px, calc(100% - var(--vk-gutter) - var(--vk-gutter)));
+  margin-inline: auto;
+}
+
+.vk-beliefs-hero {
+  background: var(--vk-surface-muted);
+}
+
+.vk-beliefs-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+  min-height: 560px;
+  padding-block: 4rem;
+}
+
+.vk-beliefs-eyebrow,
+.vk-beliefs-kicker {
+  margin: 0;
+  color: var(--vk-action);
+  font-size: var(--vk-type-label);
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+}
+
+.vk-beliefs-copy h1 {
+  max-width: 13ch;
+  margin: 1.2rem 0 0.8rem;
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-semibold) clamp(2.75rem, 5vw, 3.8rem)/1.14 var(--vk-serif);
+  text-wrap: balance;
+}
+
+.vk-beliefs-lead {
+  max-width: 36ch;
+  margin: 0;
+  color: var(--vk-text-muted);
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.vk-beliefs-status {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  margin: 3rem 0 1rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--vk-radius-pill);
+  background: var(--vk-paper);
+  color: var(--vk-action);
+  font-size: var(--vk-type-label);
+  font-weight: var(--vk-weight-medium);
+  line-height: 1.5;
+}
+
+.vk-beliefs-cta {
+  display: flex;
+  width: fit-content;
+  min-width: 210px;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.25rem;
+  border-radius: var(--vk-radius-sm);
+  background: var(--vk-action);
+  color: var(--vk-on-action);
+  font-size: 15px;
+  font-weight: var(--vk-weight-medium);
+  text-decoration: none;
+  transition: background-color var(--vk-motion-fast) var(--vk-ease);
+}
+
+.vk-beliefs-cta:hover {
+  background: var(--vk-action-hover);
+}
+
+.vk-beliefs-cta:focus-visible,
+.vk-beliefs-related a:focus-visible,
+.vk-beliefs-articles .vk-topic-link:focus-visible {
+  outline: var(--vk-stroke-strong) solid var(--vk-focus);
+  outline-offset: 4px;
+}
+
+.vk-beliefs-focus {
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  border: var(--vk-stroke) solid var(--vk-border);
+  border-radius: 12px;
+  background: var(--vk-paper);
+}
+
+.vk-beliefs-focus-label {
+  margin: 0;
+  color: var(--vk-action);
+  font-size: var(--vk-type-label);
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: 0.04em;
+}
+
+.vk-beliefs-focus ul {
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vk-beliefs-focus li {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 76px;
+  border-top: var(--vk-stroke) solid var(--vk-border);
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) 21px/1.35 var(--vk-serif);
+}
+
+.vk-beliefs-focus li span:first-child {
+  color: var(--vk-action);
+  font: var(--vk-weight-medium) 15px/1.4 var(--vk-sans);
+}
+
+.vk-beliefs-intro {
+  padding-block: 4rem 3rem;
+  border-bottom: var(--vk-stroke) solid var(--vk-border);
+}
+
+.vk-beliefs-intro h2 {
+  max-width: 25ch;
+  margin: 0.65rem 0 0.9rem;
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) clamp(1.8rem, 3vw, 2.35rem)/1.25 var(--vk-serif);
+}
+
+.vk-beliefs-intro-copy {
+  max-width: 68ch;
+  margin: 0;
+  color: var(--vk-text-muted);
+  font-size: 17px;
+  line-height: var(--vk-leading-reading);
+}
+
+.vk-beliefs-articles {
+  display: grid;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+  gap: clamp(2rem, 7vw, 7rem);
+  padding-block: 3.5rem;
+  border-bottom: var(--vk-stroke) solid var(--vk-border);
+}
+
+.vk-beliefs-articles-heading h2 {
+  margin: 0.5rem 0 0.75rem;
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) 32px/1.2 var(--vk-serif);
+}
+
+.vk-beliefs-articles-heading > p:last-child {
+  max-width: 38ch;
+  margin: 0;
+  color: var(--vk-text-muted);
+  line-height: var(--vk-leading-reading);
+}
+
+.vk-beliefs-articles .vk-topic-links {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.vk-beliefs-articles .vk-topic-link {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 0;
+  border-top: var(--vk-stroke) solid var(--vk-border);
+  color: var(--vk-text);
+  text-decoration: none;
+}
+
+.vk-beliefs-articles .vk-topic-link strong,
+.vk-beliefs-articles .vk-topic-link small {
+  display: block;
+}
+
+.vk-beliefs-articles .vk-topic-link strong {
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) 21px/1.3 var(--vk-serif);
+}
+
+.vk-beliefs-articles .vk-topic-link small {
+  margin-top: 0.4rem;
+  color: var(--vk-text-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.vk-beliefs-articles .vk-topic-link:hover strong {
+  color: var(--vk-action);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.vk-beliefs-articles .vk-topic-link > span:last-child {
+  flex: 0 0 auto;
+  align-self: center;
+  color: var(--vk-action);
+  font-size: 1.4rem;
+}
+
+.vk-beliefs-related {
+  padding-block: 2.5rem 3rem;
+}
+
+.vk-beliefs-related h2 {
+  margin: 0 0 1.2rem;
+  color: var(--vk-action);
+  font: var(--vk-weight-semibold) var(--vk-type-label)/1.5 var(--vk-sans);
+  letter-spacing: 0.04em;
+}
+
+.vk-beliefs-related-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.vk-beliefs-related-links a {
+  display: flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: var(--vk-stroke) solid var(--vk-border);
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) 16px/1.4 var(--vk-serif);
+  text-decoration: none;
+}
+
+.vk-beliefs-related-links a:hover {
+  color: var(--vk-action);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.vk-beliefs-next {
+  padding-block: 2rem 2.5rem;
+  border-top: var(--vk-stroke) solid var(--vk-border);
+}
+
+.vk-beliefs-next h2 {
+  margin: 0;
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) clamp(1.5rem, 2.6vw, 2rem)/1.2 var(--vk-serif);
+}
+
+.vk-beliefs-next-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 clamp(1.5rem, 4vw, 3rem);
+  margin-top: 1.5rem;
+}
+
+.vk-beliefs-next-links .vk-topic-link strong {
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) 1.25rem/1.3 var(--vk-serif);
+}
+
+.vk-beliefs-next-links .vk-topic-link:focus-visible {
+  outline: var(--vk-stroke-strong) solid var(--vk-focus);
+  outline-offset: 4px;
+}
+@media (max-width: 700px) {
+  .vk-beliefs-container,
+  .vk-beliefs-hero-inner {
+    width: calc(100% - 48px);
+  }
+
+  .vk-beliefs-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    min-height: 0;
+    padding-block: 2rem;
+  }
+
+  .vk-beliefs-copy h1 {
+    margin-top: 0.8rem;
+    font-size: 42px;
+  }
+
+  .vk-beliefs-lead {
+    font-size: 16px;
+  }
+
+  .vk-beliefs-status {
+    margin-top: 1.5rem;
+  }
+
+  .vk-beliefs-focus {
+    padding: 1.25rem;
+  }
+
+  .vk-beliefs-focus li {
+    min-height: 62px;
+    font-size: 18px;
+  }
+
+  .vk-beliefs-intro {
+    padding-block: 2.5rem 2rem;
+  }
+
+  .vk-beliefs-articles {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-block: 2.5rem;
+  }
+
+  .vk-beliefs-articles-heading h2 {
+    font-size: 27px;
+  }
+
+  .vk-beliefs-related-links {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .vk-beliefs-related-links a {
+    min-height: 48px;
+  }
+}
+@media (max-width: 900px) {
+  .vk-beliefs-next-links {
+    grid-template-columns: 1fr;
+  }
+}
