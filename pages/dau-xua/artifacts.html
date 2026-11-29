@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Những chứng tích từ quá khứ" />
+  <meta name="description" content="Khám phá các hiện vật lịch sử tiêu biểu từ thế kỷ X đến XIV qua ảnh tư liệu bảo tàng và thông tin chất liệu, lưu giữ." />
   <meta name="theme-color" content="#E1CFB8" />
   <title>Hiện vật lịch sử | Việt Ký</title>
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Hiện vật lịch sử | Việt Ký" />
-  <meta property="og:description" content="Những chứng tích từ quá khứ" />
+  <meta property="og:description" content="Những chứng tích vật chất từ quá khứ Đại Cồ Việt – Đại Việt" />
   <meta property="og:url" content="https://vietky.tdmdev.top/dau-xua/hien-vat" />
   <meta property="og:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
   <meta property="og:locale" content="vi_VN" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Hiện vật lịch sử | Việt Ký" />
-  <meta name="twitter:description" content="Những chứng tích từ quá khứ" />
+  <meta name="twitter:description" content="Những chứng tích vật chất từ quá khứ Đại Cồ Việt – Đại Việt" />
   <meta name="twitter:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
 
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
@@ -32,31 +32,147 @@
   <link rel="stylesheet" href="/css/components/footer.css" />
   <link rel="stylesheet" href="/css/components/scroll-progress.css" />
   <link rel="stylesheet" href="/css/components/back-to-top.css" />
-  <link rel="stylesheet" href="/css/pages/information.css" />
+  <link rel="stylesheet" href="/css/pages/artifacts.css" />
 </head>
-<body id="top" class="vk-info-page">
+<body id="top" class="vk-artifacts-body">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="vk-info-main">
-    <p class="vk-info-eyebrow">DẤU XƯA</p>
-    <h1>Hiện vật lịch sử</h1>
-    <p>Những chứng tích từ quá khứ</p>
-    <h2>Cùng chuyên mục</h2>
-    <nav aria-label="Cùng chuyên mục">
-      <ul>
-        <li><a href="/dau-xua/dia-danh">Địa danh lịch sử</a></li>
-        <li><a href="/dau-xua/di-tich">Di tích &amp; Kiến trúc</a></li>
-        <li><a href="/dau-xua/ban-do">Bản đồ lịch sử</a></li>
-      </ul>
-    </nav>
-    <p class="vk-info-note">
-      Nội dung đang được biên soạn. Các bài viết sẽ được bổ sung tại đây.
-    </p>
+
+  <main id="main-content" class="vk-artifacts-page">
+    <div class="vk-artifacts-container">
+      <nav class="vk-artifacts-breadcrumb" aria-label="Đường dẫn trang">
+        <ol>
+          <li><a href="/">Trang chủ</a></li>
+          <li><span class="vk-artifacts-sep" aria-hidden="true">/</span></li>
+          <li><a href="/kham-pha#dau-xua">Dấu xưa</a></li>
+          <li><span class="vk-artifacts-sep" aria-hidden="true">/</span></li>
+          <li><span aria-current="page">Hiện vật lịch sử</span></li>
+        </ol>
+      </nav>
+
+      <header class="vk-artifacts-hero">
+        <div class="vk-artifacts-hero-copy">
+          <p class="vk-artifacts-eyebrow">DẤU XƯA · PHÒNG TRƯNG BÀY HIỆN VẬT</p>
+          <h1 class="vk-artifacts-title">Hiện vật lịch sử</h1>
+          <p class="vk-artifacts-lead">
+            Những chứng tích vật chất lưu giữ tại bảo tàng và di tích — từ gạch thành, tiền đồng, cột kinh Phật đến cọc gỗ Bạch Đằng.
+          </p>
+        </div>
+        <div class="vk-artifacts-search-wrap">
+          <label for="artifacts-filter-input" class="vk-artifacts-search-label">Tìm kiếm hiện vật</label>
+          <input
+            id="artifacts-filter-input"
+            class="vk-artifacts-search-input"
+            type="search"
+            placeholder="Tìm tên hiện vật, chất liệu…"
+            autocomplete="off"
+          />
+        </div>
+      </header>
+
+      <section id="artifact-featured-wrap" class="vk-artifact-featured-wrap" aria-label="Hiện vật tiêu điểm">
+        <article id="artifact-featured" class="vk-artifact-featured">
+          <div class="vk-artifact-featured-alcove">
+            <figure class="vk-artifact-featured-media">
+              <img id="featured-artifact-img" src="" alt="" decoding="async" />
+            </figure>
+            <p class="vk-artifact-alcove-caption">
+              <span id="featured-artifact-code">VK-HV-01</span>
+              <span aria-hidden="true">·</span>
+              <span id="featured-artifact-kind">Kiến trúc &amp; Gốm</span>
+            </p>
+          </div>
+
+          <div class="vk-artifact-featured-body">
+            <p class="vk-artifacts-eyebrow">HIỆN VẬT TIÊU ĐIỂM</p>
+            <h2 id="featured-artifact-title" class="vk-artifact-featured-title">Đang tải…</h2>
+            <p id="featured-artifact-summary" class="vk-artifact-featured-summary"></p>
+
+            <dl class="vk-artifact-specs">
+              <div class="vk-artifact-spec-row">
+                <dt>Thời kỳ</dt>
+                <dd id="featured-artifact-periods"></dd>
+              </div>
+              <div class="vk-artifact-spec-row">
+                <dt>Chất liệu</dt>
+                <dd id="featured-artifact-material"></dd>
+              </div>
+              <div class="vk-artifact-spec-row">
+                <dt>Lưu giữ</dt>
+                <dd id="featured-artifact-repository"></dd>
+              </div>
+            </dl>
+
+            <a id="featured-artifact-cta" class="vk-artifact-featured-cta" href="/dau-xua/hien-vat/gach-dai-viet-quoc-quan-thanh-chuyen">
+              Xem hồ sơ hiện vật <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <section class="vk-artifacts-filter-panel" aria-label="Lọc hiện vật theo loại hình và thời kỳ">
+        <div class="vk-artifacts-filter-row">
+          <span class="vk-artifacts-filter-label" id="filter-kind-label">Loại hiện vật</span>
+          <div id="artifacts-kind-filters" class="vk-artifacts-filters" role="group" aria-labelledby="filter-kind-label">
+            <button type="button" class="vk-artifacts-filter is-active" data-kind="all" aria-pressed="true">Tất cả</button>
+            <button type="button" class="vk-artifacts-filter" data-kind="architecture" aria-pressed="false">Kiến trúc &amp; Gốm</button>
+            <button type="button" class="vk-artifacts-filter" data-kind="inscription" aria-pressed="false">Tiền tệ &amp; Văn bản</button>
+            <button type="button" class="vk-artifacts-filter" data-kind="relic" aria-pressed="false">Tín ngưỡng &amp; Quân sự</button>
+          </div>
+        </div>
+        <div class="vk-artifacts-filter-row">
+          <span class="vk-artifacts-filter-label" id="filter-era-label">Thời kỳ</span>
+          <div id="artifacts-period-filters" class="vk-artifacts-filters" role="group" aria-labelledby="filter-era-label">
+            <button type="button" class="vk-artifacts-filter vk-artifacts-filter--era is-active" data-period="all" aria-pressed="true">Mọi thời kỳ</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="vk-artifacts-status-bar">
+        <p id="artifacts-count" class="vk-artifacts-count" role="status" aria-live="polite">
+          Đang tải danh sách hiện vật…
+        </p>
+      </div>
+
+      <section id="artifacts-grid" class="vk-artifacts-grid" aria-label="Bộ sưu tập hiện vật lịch sử"></section>
+
+      <section id="artifacts-empty" class="vk-artifacts-empty" hidden>
+        <h2>Không tìm thấy hiện vật phù hợp</h2>
+        <p>Thử đổi loại hiện vật, thời kỳ hoặc xóa từ khóa tìm kiếm.</p>
+        <button type="button" id="artifacts-reset-btn" class="vk-artifacts-reset-btn">
+          Xem tất cả hiện vật
+        </button>
+      </section>
+
+      <section class="vk-artifacts-crossnav" aria-labelledby="crossnav-title">
+        <div class="vk-artifacts-crossnav-head">
+          <p class="vk-artifacts-eyebrow">CÙNG CHUYÊN MỤC</p>
+          <h2 id="crossnav-title">Tiếp tục khám phá Dấu xưa</h2>
+        </div>
+        <nav class="vk-artifacts-crossnav-grid" aria-label="Cùng chuyên mục">
+          <a class="vk-artifacts-crossnav-card" href="/dau-xua/dia-danh">
+            <strong>Địa danh lịch sử</strong>
+            <span>Những vùng đất gắn liền với lịch sử</span>
+          </a>
+          <a class="vk-artifacts-crossnav-card" href="/dau-xua/di-tich">
+            <strong>Di tích &amp; Kiến trúc</strong>
+            <span>Những công trình lưu dấu thời gian</span>
+          </a>
+          <a class="vk-artifacts-crossnav-card" href="/dau-xua/ban-do">
+            <strong>Bản đồ lịch sử</strong>
+            <span>Lịch sử qua không gian địa lý</span>
+          </a>
+        </nav>
+      </section>
+    </div>
   </main>
+
   <div class="back-to-top-anchor"></div>
   <div id="site-footer"></div>
   <div id="site-scroll-progress"></div>
+
   <script src="/js/components/back-to-top.js" defer></script>
   <script type="module" src="/js/core/component-loader.js?v=2"></script>
+  <script type="module" src="/js/pages/artifacts.js"></script>
 </body>
 </html>

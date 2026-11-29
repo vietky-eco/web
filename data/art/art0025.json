@@ -1,0 +1,56 @@
+{
+  "id": "art0025",
+  "entityId": "cul0005",
+  "title": "Đầu chim phượng đất nung thời Lý",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0020",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Chất liệu đất nung và đường nét tạo hình",
+      "body": "Hiện vật được nặn từ đất sét mịn và nung chín, màu nâu hồng đặc trưng. Các chi tiết mỏ cong, mắt tròn, mào lá đề uốn lượn và chòm lông gợn sóng phía sau được chạm khắc nổi sắc nét.",
+      "imageId": "img0020",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec002",
+      "heading": "Chức năng trang trí mái kiến trúc",
+      "body": "Đầu chim phượng thuộc nhóm vật liệu trang trí góc mái và bờ nóc các công trình kiến trúc gỗ quy mô lớn trong khu vực hoàng cung Thăng Long thời Lý.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec003",
+      "heading": "Phát hiện tại Hoàng thành Thăng Long",
+      "body": "Hiện vật được khai quật trong tầng văn hóa thời Lý và hiện trưng bày tại Khu di sản Hoàng thành Thăng Long, Hà Nội.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0004",
+    "src0057"
+  ],
+  "references": [
+    {
+      "citation": "Damian Vo. Ly Dynasty Phoenix Head, Thang Long. Wikimedia Commons. CC BY-SA 4.0.",
+      "url": "https://commons.wikimedia.org/wiki/File:Ly_Dynasty_Phoenix_Head,_Thang_Long.jpg",
+      "locator": "Mục Summary và Licensing."
+    },
+    {
+      "citation": "Trường Lương (tổng hợp, 2018). Lý Thái Tổ - người con tinh thần của Phật giáo, vị vua khai mở Thăng Long. Hoàng thành Thăng Long, Trung tâm Bảo tồn di sản Thăng Long – Hà Nội.",
+      "url": "https://hoangthanhthanglong.vn/ly-thai-to-nguoi-con-tinh-than-cua-phat-giao-vi-vua-khai-mo-thang-long/",
+      "locator": "Các đoạn sau phần giới thiệu Lý Thái Tổ: Lê Long Đĩnh mất năm 1009, Lý Công Uẩn lên ngôi tại Hoa Lư; đoạn về quyết định dời đô ra Đại La năm 1010."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Đất nung kiến trúc",
+      "description": "Vật liệu gốm nung không men dùng để trang trí mái và kết cấu cung điện cổ."
+    },
+    {
+      "term": "Mào lá đề",
+      "description": "Họa tiết trang trí hình lá bồ đề cách điệu phổ biến trong mỹ thuật thời Lý."
+    }
+  ],
+  "editorialNotes": "Mô tả trực tiếp hiện vật theo ảnh bảo tàng src0057."
+}

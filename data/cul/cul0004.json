@@ -1,0 +1,32 @@
+{
+  "id": "cul0004",
+  "type": "culture",
+  "categoryId": "hien-vat",
+  "title": "Bản in chữ Hán Chiếu dời đô (Thiên đô chiếu)",
+  "status": "draft",
+  "summary": "Trang bản in chữ Hán ghi lại văn bản Thiên đô chiếu (năm 1010) được lưu truyền trong hệ thống thư tịch và mộc bản cổ.",
+  "periodIds": [
+    "per0003"
+  ],
+  "articleId": "art0024",
+  "coverImageId": "img0018",
+  "sourceIds": [
+    "src0004",
+    "src0055"
+  ],
+  "related": [
+    {
+      "targetId": "evt0010",
+      "label": "Dời đô ra Thăng Long (1010)"
+    },
+    {
+      "targetId": "ppl0003",
+      "label": "Lý Công Uẩn (Lý Thái Tổ)"
+    },
+    {
+      "targetId": "plc0002",
+      "label": "Thăng Long"
+    }
+  ],
+  "editorialNotes": "Chỉ giữ thông tin hiện vật bản in chữ Hán và mốc văn bản năm 1010 theo src0004, src0055."
+}

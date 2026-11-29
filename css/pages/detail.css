@@ -853,6 +853,11 @@
   vertical-align: 0.08em;
 }
 
+.vk-detail-page--artifact .vk-detail-context .vk-detail-section-heading h2::before,
+.vk-detail-page--artifact .vk-detail-prose section[id] .vk-detail-section-heading h2::before {
+  content: none;
+}
+
 @media (min-width: 768px) {
   .vk-immersive-spread {
     grid-template-columns: minmax(0, 1.25fr) minmax(240px, 0.9fr);
