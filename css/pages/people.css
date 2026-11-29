@@ -22,7 +22,7 @@
 }
 
 .vk-people-breadcrumb {
-  margin-bottom: var(--vk-space-4);
+  margin-bottom: var(--vk-space-6);
   font-size: var(--vk-type-caption);
   color: var(--vk-text-muted);
 }
@@ -66,10 +66,7 @@
 }
 
 .vk-people-title {
-  display: flex;
-  align-items: center;
-  gap: var(--vk-space-3);
-  margin: 0 0 var(--vk-space-2);
+  margin: 0 0 var(--vk-space-3);
   color: var(--vk-ink);
   font-family: var(--vk-serif);
   font-size: clamp(2rem, 3.8vw, 3rem);
@@ -78,19 +75,11 @@
   letter-spacing: -0.02em;
 }
 
-.vk-people-title::before {
-  content: "";
-  width: 3px;
-  height: 0.85em;
-  flex-shrink: 0;
-  background: var(--vk-son);
-}
-
 .vk-people-lead {
   margin: 0;
   color: var(--vk-text-muted);
   font-size: var(--vk-type-body);
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 .vk-people-search-wrap {
