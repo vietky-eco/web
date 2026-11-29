@@ -1104,3 +1104,18 @@
   }
 
 }
+
+.vk-chronicle-stage[data-period="per0004"] .vk-chronicle-frame img {
+  object-fit: contain;
+  filter: none;
+}
+
+.vk-chapter-step[data-period="per0004"] .vk-chapter-mobile-img img {
+  height: auto;
+}
+
+.vk-chapter-mobile-img figcaption {
+  padding: 0.6rem 0.75rem;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+}

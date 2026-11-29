@@ -45,10 +45,10 @@ const CHRONICLE_FRAMES = {
   },
   per0004: {
     years: "1225–1400",
-    caption: "Khu vực cửa sông Bạch Đằng hiện nay",
-    imageId: "img0015",
-    fallbackPath: "assets/img/img0015.webp",
-    fallbackAlt: "Khu vực cửa sông Bạch Đằng hiện nay",
+    caption: "Tranh tái hiện trận Bạch Đằng năm 1288",
+    imageId: "img0057",
+    fallbackPath: "assets/img/img0057.webp",
+    fallbackAlt: "Tranh tái hiện chiến thắng Bạch Đằng năm 1288",
   },
 };
 
@@ -159,6 +159,7 @@ function setupChronicle(imagesById) {
     const frame = CHRONICLE_FRAMES[periodId];
     if (!frame) return;
     activePeriod = periodId;
+    if (stageEl) stageEl.dataset.period = periodId;
 
     steps.forEach(step => step.classList.toggle("is-active", step.dataset.period === periodId));
 
