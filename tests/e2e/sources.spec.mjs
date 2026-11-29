@@ -5,25 +5,28 @@ const fixtures = [
   { id: "src9002", title: "Nguồn đang biên soạn", citation: "Tư liệu nội bộ.", publisher: "Việt Ký", status: "draft", url: "javascript:alert(1)" },
 ];
 
-test("chỉ hiện nguồn công khai, tìm không dấu và mở nguồn an toàn", async ({ page }) => {
+test("danh mục công khai hiện cả nguồn đang rà soát và hỗ trợ tìm không dấu", async ({ page }) => {
   await page.route("**/data/source-index.json", route => route.fulfill({ json: fixtures }));
   await page.goto("/nguon-tu-lieu");
-  await expect(page.locator("#source-list li")).toHaveCount(1);
+  await expect(page.locator("#source-list li")).toHaveCount(2);
   const link = page.getByRole("link", { name: "Tư liệu Thăng Long" });
   await expect(link).toHaveAttribute("href", "https://example.org/source");
   await expect(link).toHaveAttribute("rel", "noopener noreferrer");
   await page.getByLabel("Tìm nguồn tư liệu").fill("thang long");
   await expect(page.locator("#source-list li")).toHaveCount(1);
+  await page.getByLabel("Tìm nguồn tư liệu").fill("dang bien soan");
+  await expect(page.locator("#source-list li")).toHaveCount(1);
+  await expect(page.getByText("Đang chờ rà soát", { exact: true })).toBeVisible();
   await page.getByLabel("Tìm nguồn tư liệu").fill("không tồn tại");
   await expect(page.locator("#source-status")).toContainText("Không tìm thấy");
 });
 
-test("localhost xem bản thảo, chặn liên kết không an toàn và không tràn mobile", async ({ page }) => {
+test("chặn liên kết không an toàn và không tràn mobile", async ({ page }) => {
   await page.setViewportSize({ width: 360, height: 720 });
   await page.route("**/data/source-index.json", route => route.fulfill({ json: fixtures }));
-  await page.goto("/nguon-tu-lieu?preview=1");
+  await page.goto("/nguon-tu-lieu");
   await expect(page.locator("#source-list li")).toHaveCount(2);
-  await expect(page.getByText("Bản thảo · đang chờ rà soát")).toBeVisible();
+  await expect(page.getByText("Đang chờ rà soát", { exact: true })).toBeVisible();
   await expect(page.getByRole("link", { name: "Nguồn đang biên soạn" })).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
