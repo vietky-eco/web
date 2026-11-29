@@ -1,0 +1,27 @@
+{
+  "id": "art0096",
+  "entityId": "cul0021",
+  "title": "Thực hành Then của người Tày, Nùng, Thái",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Một thực hành nghi lễ",
+      "body": "UNESCO mô tả Then là thực hành quan trọng trong đời sống tinh thần của người Tày, Nùng và Thái ở Việt Nam. Nghi lễ thể hiện quan niệm về con người, thiên nhiên và thế giới; những lời cầu có thể liên quan tới bình an, sức khỏe, mùa màng hoặc năm mới."
+    },
+    {
+      "id": "sec002",
+      "heading": "Hành trình bằng lời hát",
+      "body": "Trong mô tả của UNESCO, thầy Then dẫn dắt hành trình nghi lễ bằng lời hát và tiếng đàn tính. Tùy mục đích và cộng đồng, nghi lễ có thể diễn ra trong nhà, ngoài trời hoặc tại không gian thờ của người thực hành. Trang phục và các vật dụng nghi lễ cũng là thành phần của thực hành."
+    },
+    {
+      "id": "sec003",
+      "heading": "Truyền dạy giữa các thế hệ",
+      "body": "Then được truyền bằng lời và thông qua thực hành nghi lễ; người nắm giữ tri thức có vai trò quan trọng trong việc dạy kỹ năng cho thế hệ sau. UNESCO ghi danh thực hành Then năm 2019. Không nên đồng nhất tất cả các cộng đồng hoặc tách phần âm nhạc khỏi ý nghĩa nghi lễ của nó."
+    }
+  ],
+  "sourceIds": [
+    "src0083"
+  ],
+  "editorialNotes": "Bản thảo chờ biên tập và kiểm chứng."
+}

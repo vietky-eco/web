@@ -1,0 +1,28 @@
+{
+  "id": "art0091",
+  "entityId": "cul0016",
+  "title": "Tết Trung thu: đêm trăng và sinh hoạt cộng đồng",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Một dịp trong năm",
+      "body": "Tết Trung thu gắn với rằm tháng tám âm lịch. Bài viết về Tết Việt do Bảo tàng Lịch sử quốc gia đăng tải nhắc đến đây như một dịp trông trăng trong chuỗi các ngày Tết. Tên gọi và sinh hoạt quanh dịp này cho thấy cách con người gắn lịch thời gian với đời sống văn hóa."
+    },
+    {
+      "id": "sec002",
+      "heading": "Từ ngắm trăng đến vui hội",
+      "body": "Tư liệu của bảo tàng ghi lại những cuộc rước đèn, múa lân, sinh hoạt quanh mâm cỗ và việc thưởng trăng trong các bối cảnh khác nhau. Những mô tả ấy thuộc các thời điểm và cộng đồng cụ thể; không phải hoạt động nào cũng xuất hiện trong mọi gia đình hay địa phương."
+    },
+    {
+      "id": "sec003",
+      "heading": "Đọc tư liệu và ký ức",
+      "body": "Các bài viết về Trung thu có thể kể lại truyền thuyết và đưa ra nhiều cách giải thích về nguồn gốc. Khi đọc, cần phân biệt câu chuyện dân gian với kết luận lịch sử có bằng chứng. Những thay đổi trong đồ chơi, không gian vui hội và cách gia đình gặp gỡ cũng là một phần của câu chuyện đương đại."
+    }
+  ],
+  "sourceIds": [
+    "src0078",
+    "src0069"
+  ],
+  "editorialNotes": "Bản thảo chờ biên tập và kiểm chứng; các nhận định giới hạn theo nguồn dẫn."
+}
