@@ -32,6 +32,36 @@ const DEMO_EVENT_URL = "/chuyen-su/su-kien/hoi-nghi-dien-hong-truoc-khang-chien-
 const DEMO_EVENT_ORIGINAL_TITLE = "Hội nghị Diên Hồng (trước kháng chiến 1285)";
 const ARTICLES_WITH_SAMPLES = new Set(["evt0001", "evt0009"]);
 
+test("Bảo vệ bình luận lỗi và cho phép sửa, xóa bình luận định dạng cũ", async ({ page }) => {
+  const key = "vietky:demo:discussion:evt0002";
+  await page.goto(DEEP_ARTICLES[1].url);
+  const broken = '{"not":"a comment list"}';
+  await page.evaluate(({ key, broken }) => localStorage.setItem(key, broken), { key, broken });
+  await page.reload();
+  await page.locator("#discussion-author").fill("Độc giả");
+  await page.locator("#discussion-body").fill("Nội dung chưa lưu");
+  await page.locator(".vk-discussion-submit").click();
+  await expect(page.locator(".vk-discussion-status.is-error")).toContainText("Không thể đọc");
+  await expect(page.locator("#discussion-body")).toHaveValue("Nội dung chưa lưu");
+  expect(await page.evaluate(key => localStorage.getItem(key), key)).toBe(broken);
+
+  await page.evaluate(key => localStorage.setItem(key, JSON.stringify([
+    { author: "Cũ", body: "Bình luận cũ" },
+    { author: "Khác", body: "Bình luận khác" },
+  ])), key);
+  await page.reload();
+  const comments = page.locator("#detail-discussion .vk-discussion-item:not(.is-sample)");
+  await comments.first().getByRole("button", { name: "Chỉnh sửa" }).click();
+  await comments.first().locator(".vk-discussion-edit-input").fill("Đã cập nhật");
+  await comments.first().getByRole("button", { name: "Lưu thay đổi" }).click();
+  await page.reload();
+  await expect(comments.first().locator(".vk-discussion-body")).toHaveText("Đã cập nhật");
+  await comments.first().getByRole("button", { name: "Xóa" }).click();
+  await page.reload();
+  await expect(comments).toHaveCount(1);
+  await expect(comments.first().locator(".vk-discussion-body")).toHaveText("Bình luận khác");
+});
+
 test("Thảo luận 5 bài chuyên sâu: mẫu tĩnh không nhân đôi, chặn input rỗng, textContent an toàn và chia sẻ ID", async ({ page }) => {
   const errors = [];
   page.on("pageerror", error => errors.push(error.message));

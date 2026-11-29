@@ -61,15 +61,22 @@ function readStoredComments(articleId) {
     const raw = window.localStorage.getItem(storageKey(articleId));
     if (!raw) return { ok: true, items: [] };
     const parsed = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return { ok: true, items: [] };
-    const valid = parsed.filter(
+    if (!Array.isArray(parsed) || !parsed.every(
       item =>
         item &&
         typeof item === "object" &&
         typeof item.author === "string" &&
         typeof item.body === "string",
-    );
-    return { ok: true, items: valid };
+    )) throw new Error("Invalid stored comments");
+    const usedIds = new Set(parsed.map(item => item.id).filter(Boolean));
+    const items = parsed.map((item, index) => {
+      if (item.id) return item;
+      let id = `cmt-legacy-${index}`;
+      while (usedIds.has(id)) id += "-legacy";
+      usedIds.add(id);
+      return { ...item, id };
+    });
+    return { ok: true, items };
   } catch {
     return {
       ok: false,
@@ -378,9 +385,7 @@ export function initArticleDiscussion(articleElement, entityId) {
       setStatus(readResult.error, true);
     }
 
-    const userItems = readResult.items.map((item, idx) =>
-      item.id ? item : { ...item, id: `cmt-legacy-${idx}` },
-    );
+    const userItems = readResult.items;
     const fragments = [];
     for (const item of userItems) {
       fragments.push(
@@ -443,6 +448,10 @@ export function initArticleDiscussion(articleElement, entityId) {
     }
 
     const existing = readStoredComments(entityId);
+    if (!existing.ok) {
+      setStatus(existing.error, true);
+      return;
+    }
     const nextItems = [
       {
         id: `cmt-${Date.now()}`,
