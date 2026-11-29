@@ -645,7 +645,7 @@
       "sortYear": 1077,
       "label": "1077"
     },
-    "articleId": null,
+    "articleId": "art0033",
     "placeIds": [
       "plc0008"
     ]
@@ -702,7 +702,8 @@
     "time": {
       "sortYear": 1282,
       "label": "1282"
-    }
+    },
+    "articleId": "art0055"
   },
   {
     "id": "evt0021",
@@ -714,7 +715,8 @@
     "periodIds": [
       "per0004"
     ],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0056"
   },
   {
     "id": "evt0022",
@@ -730,7 +732,8 @@
     "time": {
       "sortYear": 1285,
       "label": "1285"
-    }
+    },
+    "articleId": "art0058"
   },
   {
     "id": "evt0023",
@@ -746,7 +749,8 @@
     "time": {
       "sortYear": 1285,
       "label": "1285"
-    }
+    },
+    "articleId": "art0060"
   },
   {
     "id": "evt0024",
@@ -762,7 +766,8 @@
     "time": {
       "sortYear": 1288,
       "label": "1288"
-    }
+    },
+    "articleId": "art0064"
   },
   {
     "id": "evt0025",

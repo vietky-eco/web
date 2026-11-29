@@ -1,0 +1,34 @@
+{
+  "id": "art0056",
+  "entityId": "evt0021",
+  "title": "Hội nghị Diên Hồng (trước kháng chiến 1285)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Cuộc hỏi ý trước chiến tranh",
+      "body": "Trước cuộc kháng chiến chống Nguyên năm 1285, triều Trần triệu tập các bô lão tại điện Diên Hồng để hỏi về việc hòa hay đánh. Một bài viết về Thăng Long thời Trần do Bảo tàng Lịch sử quốc gia đăng tải nhắc đến điện Diên Hồng trong bối cảnh cuộc bàn hỏi này.\n\nSự kiện thường được kể như một biểu tượng của quyết tâm chống xâm lược. Để hiểu cuộc gặp, cần xem cả ghi chép sử liệu lẫn cách các thế hệ sau diễn giải nó."
+    },
+    {
+      "id": "sec002",
+      "heading": "Bô lão và câu trả lời",
+      "body": "Bài viết về các cuộc kháng chiến thời Trần dẫn sử cũ khi kể rằng nhà vua hỏi các bô lão trước sức ép của đối phương và nhận được câu trả lời chọn đánh. Tư liệu cũng trích nhận xét của sử gia Ngô Sĩ Liên về việc nhà vua hỏi ý người dân.\n\nĐó là những lớp văn bản cần được phân biệt: sự kiện được chép trong sử, lời bình của sử gia và cách bài viết hiện đại giới thiệu lại."
+    },
+    {
+      "id": "sec003",
+      "heading": "Một mốc thời gian cần thận trọng",
+      "body": "Sự kiện được đặt trong quá trình chuẩn bị trước cuộc chiến năm 1285. Tư liệu hiện có trong hồ sơ dự án còn yêu cầu đối chiếu cách ghi năm âm lịch và quy đổi lịch, vì vậy bài này không ấn định ngày dương lịch.\n\nDiên Hồng cũng không nên bị đồng nhất với hội nghị Bình Than năm 1282: hai cuộc gặp thường được nhắc cạnh nhau nhưng có thành phần tham dự và mục đích bàn hỏi khác nhau."
+    }
+  ],
+  "sourceIds": [
+    "src0012"
+  ],
+  "editorialNotes": "Bản thảo đối chiếu nguồn dẫn; cần biên tập và kiểm chứng thêm trước khi xuất bản.",
+  "references": [
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Thăng Long thời nhà Trần (1226–1400).",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65370/thang-long-ha-noi-nhung-chang-djuong-lich-su-thang-long-thoi-nha-tran-1226-1400.html",
+      "locator": "Phần giới thiệu điện Diên Hồng và cuộc hỏi ý các bô lão."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "art0060",
+  "entityId": "evt0023",
+  "title": "Chiến thắng Chương Dương (1285)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Bến Chương Dương trong đợt phản công",
+      "body": "Năm 1285, nhà Trần tổ chức phản công trong cuộc kháng chiến chống Nguyên. Bài viết về Trần Quang Khải do Bảo tàng Lịch sử quốc gia đăng tải nhắc đến trận đánh ở bến Chương Dương trong quá trình ấy.\n\nChương Dương nằm trong chuỗi địa điểm chiến đấu gắn với việc giành lại thế chủ động và tiến về Thăng Long."
+    },
+    {
+      "id": "sec002",
+      "heading": "Những lực lượng được ghi nhận",
+      "body": "Nguồn giới thiệu Trần Quang Khải cùng Trần Quốc Toản và những lực lượng khác tham gia hoạt động ở Chương Dương. Bài viết dẫn Đại Việt sử ký toàn thư khi nói về các trận đánh ở khu vực kinh thành và Chương Dương.\n\nNguồn hiện đại có những chỗ ghi ngày tháng không nhất quán. Vì vậy bài này chỉ sử dụng mốc năm 1285 và không quy đổi ngày cụ thể khi chưa đối chiếu thêm."
+    },
+    {
+      "id": "sec003",
+      "heading": "Ký ức về hai bến đánh",
+      "body": "Bài viết về Trần Quang Khải cũng nhắc bài thơ Tụng giá hoàn kinh sư, trong đó Chương Dương và Hàm Tử được đặt cạnh nhau. Đó là một tư liệu văn học để tìm hiểu cách chiến công được ghi nhớ.\n\nĐọc bài thơ cùng sử liệu giúp phân biệt hình ảnh cô đọng trong thơ với việc tái dựng diễn biến quân sự, vốn cần nhiều loại tư liệu hơn."
+    }
+  ],
+  "sourceIds": [
+    "src0014"
+  ],
+  "editorialNotes": "Bản thảo đối chiếu nguồn dẫn; cần biên tập và kiểm chứng thêm trước khi xuất bản."
+}

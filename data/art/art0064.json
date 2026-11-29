@@ -1,0 +1,39 @@
+{
+  "id": "art0064",
+  "entityId": "evt0024",
+  "title": "Trận Vân Đồn (1288)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Đường tiếp tế trên biển",
+      "body": "Trong cuộc kháng chiến 1287–1288, quân Nguyên tổ chức đường vận chuyển lương thực bằng thuyền. Nguồn do Bảo tàng Lịch sử quốc gia đăng tải nêu lực lượng do Trần Khánh Dư chỉ huy đánh đoàn thuyền lương của Trương Văn Hổ ở khu vực Vân Đồn.\n\nĐây là một sự kiện gắn với tuyến tiếp tế đường biển, khác với trận thủy chiến trên sông Bạch Đằng sau đó."
+    },
+    {
+      "id": "sec002",
+      "heading": "Tác động đến hậu cần",
+      "body": "Theo bài viết kỷ niệm chiến thắng năm 1288 của bảo tàng, lực lượng Trần Khánh Dư bố trí đón đánh đoàn thuyền chở lương ở Vân Đồn. Việc mất nguồn tiếp tế tạo thêm khó khăn cho quân Nguyên.\n\nCác bài viết có thể đưa ra những con số khác nhau về thuyền và lương thực. Bài này không chọn một con số khi chưa có đối chiếu sâu hơn giữa các nguồn."
+    },
+    {
+      "id": "sec003",
+      "heading": "Vân Đồn và Bạch Đằng",
+      "body": "Nguồn về trận Bạch Đằng nêu việc đoàn thuyền lương bị đánh là một phần bối cảnh trước khi quân Nguyên rút lui. Hai trận liên quan trong cùng cuộc kháng chiến nhưng diễn ra ở những địa điểm khác nhau và cần được phân biệt.\n\nĐọc tiếp về Bạch Đằng giúp thấy vấn đề hậu cần, quyết định rút quân và việc bố trí trận địa trên sông là những mảnh ghép khác nhau của chiến cuộc."
+    }
+  ],
+  "sourceIds": [
+    "src0015"
+  ],
+  "editorialNotes": "Bản thảo đối chiếu nguồn dẫn; cần biên tập và kiểm chứng thêm trước khi xuất bản.",
+  "references": [
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Danh tướng trận hải chiến Vân Đồn.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/16587/danh-tuong-tran-hai-chien-van-djon.html",
+      "locator": "Phần nói về Trần Khánh Dư và đoàn thuyền lương tại Vân Đồn."
+    },
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Kỷ niệm 726 năm chiến thắng quân Nguyên–Mông lần thứ ba.",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68115/ky-niem-726-nam-1288-2014-chien-thang-quan-nguyen-mong-lan-thu-3.html",
+      "locator": "Phần về đoàn thuyền lương và trận đánh tại Vân Đồn."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "art0055",
+  "entityId": "evt0020",
+  "title": "Hội nghị Bình Than (1282)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Trước nguy cơ chiến tranh",
+      "body": "Năm 1282, trước sức ép từ nhà Nguyên, triều Trần họp tại Bình Than để bàn phương án đối phó. Bài viết do Bảo tàng Lịch sử quốc gia đăng tải dẫn Đại Việt sử ký toàn thư, cho biết nhà vua họp các vương hầu và quan lại để bàn kế đánh giữ.\n\nCuộc họp diễn ra trước cuộc kháng chiến năm 1285. Nắm được khoảng cách thời gian ấy giúp thấy chuẩn bị phòng thủ là một quá trình, không chỉ là một quyết định trong ngày chiến trận."
+    },
+    {
+      "id": "sec002",
+      "heading": "Bàn kế sách và bố trí lực lượng",
+      "body": "Theo phần sử liệu được bài viết dẫn lại, cuộc họp bàn cả việc đánh lẫn giữ và việc phân quân trấn giữ những nơi hiểm yếu. Đây là những vấn đề về tổ chức lực lượng và lựa chọn vị trí trong bối cảnh nguy cơ xâm lược tăng lên.\n\nTư liệu tóm tắt không cho biết đầy đủ mọi cuộc trao đổi. Không nên suy ra nguyên văn từng ý kiến chỉ từ kết quả được sử sách ghi lại."
+    },
+    {
+      "id": "sec003",
+      "heading": "Phân biệt các cuộc họp",
+      "body": "Bình Than thường được nhắc cùng Diên Hồng khi nói về sự chuẩn bị thời Trần, nhưng hai cuộc gặp có thành phần và bối cảnh được ghi chép khác nhau. Bình Than gắn với cuộc họp vương hầu, quan lại; Diên Hồng gắn với việc hỏi ý các bô lão.\n\nKhi đọc những câu chuyện được lưu truyền quanh hội nghị, nên phân biệt văn bản sử cũ, phần diễn giải của người viết và các tình tiết được kể lại về sau."
+    }
+  ],
+  "sourceIds": [
+    "src0012"
+  ],
+  "editorialNotes": "Bản thảo đối chiếu nguồn dẫn; cần biên tập và kiểm chứng thêm trước khi xuất bản.",
+  "references": [
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Danh tướng trận hải chiến Vân Đồn.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/16587/danh-tuong-tran-hai-chien-van-djon.html",
+      "locator": "Phần đầu bài dẫn ghi chép về cuộc họp tại Bình Than năm 1282."
+    }
+  ]
+}
