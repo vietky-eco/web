@@ -1,0 +1,27 @@
+{
+  "id": "art0033",
+  "entityId": "evt0017",
+  "title": "Phòng tuyến Như Nguyệt (1077)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Một phòng tuyến trên sông",
+      "body": "Năm 1077, cuộc kháng chiến chống Tống diễn ra trong bối cảnh quân Tống tiến vào Đại Việt. Theo bài viết về thủy quân được Bảo tàng Lịch sử quốc gia đăng lại, Lý Thường Kiệt tổ chức phòng tuyến trên sông Như Nguyệt, tức sông Cầu, nhằm ngăn đối phương tiến sâu.\n\nDòng sông là một chướng ngại tự nhiên, nhưng tác dụng phòng thủ còn phụ thuộc vào việc bố trí lực lượng và phối hợp giữa các hướng. Phòng tuyến cần được nhìn trong mối liên hệ với toàn bộ cuộc kháng chiến, không phải như một địa điểm tách biệt."
+    },
+    {
+      "id": "sec002",
+      "heading": "Phối hợp các hướng thủy",
+      "body": "Nguồn này cũng nhắc đến lực lượng do Lý Kế Nguyên chỉ huy ở hướng cửa biển và các vị trí thủy quân ở khu vực Lục Đầu. Theo mô tả, những lực lượng ấy có nhiệm vụ ngăn đường tiếp ứng và hỗ trợ phòng thủ.\n\nMột bản tóm tắt không đủ để tái hiện chính xác mọi vị trí hay từng đợt giao tranh. Bài viết giới hạn ở vai trò phòng tuyến và các hướng được nguồn nêu, không sử dụng các con số lực lượng chưa được đối chiếu thêm."
+    },
+    {
+      "id": "sec003",
+      "heading": "Đọc sự kiện qua sử liệu",
+      "body": "Phòng tuyến Như Nguyệt gắn với tên tuổi Lý Thường Kiệt và cuộc kháng chiến thời Lý. Khi tìm hiểu sâu hơn, cần phân biệt diễn biến được sử liệu ghi chép với những cách kể về sau.\n\nBài Nam quốc sơn hà thường được nhắc cùng sự kiện, nhưng vấn đề tác giả và thời điểm sáng tác cần đối chiếu riêng; không thể mặc định chỉ từ việc bài thơ được gắn với phòng tuyến."
+    }
+  ],
+  "sourceIds": [
+    "src0009"
+  ],
+  "editorialNotes": "Bản thảo đối chiếu nguồn dẫn; cần biên tập và kiểm chứng thêm trước khi xuất bản."
+}

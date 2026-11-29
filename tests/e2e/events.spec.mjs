@@ -1,4 +1,8 @@
 import { expect, test } from "@playwright/test";
+import { readFileSync } from "node:fs";
+
+const catalog = JSON.parse(readFileSync(new URL("../../data/catalog.json", import.meta.url)));
+const detailedEventCount = catalog.filter(item => item.type === "event" && item.articleId).length;
 
 test("trang danh mục sự kiện hiển thị 5 tiêu điểm, 38 sự kiện theo niên đại và bộ lọc chuẩn", async ({ page }) => {
   const errors = [];
@@ -32,7 +36,7 @@ test("trang danh mục sự kiện hiển thị 5 tiêu điểm, 38 sự kiện 
   await expect(cards).toHaveCount(38);
 
   await page.locator("#events-feature-only").click();
-  await expect(cards).toHaveCount(5);
+  await expect(cards).toHaveCount(detailedEventCount);
   await page.locator("#events-feature-only").click();
   await expect(cards).toHaveCount(38);
 
