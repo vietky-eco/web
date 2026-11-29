@@ -12,8 +12,12 @@ for (const [path, title] of pages) {
   test(`${title}: trang giới thiệu và đường dẫn liên quan`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 800 });
     await page.goto(path);
+    await expect(page.locator("[data-topic-articles]").getByRole("link", { name: "Xem bản thảo trên máy này" })).toBeVisible();
+    await page.locator("[data-topic-articles]").getByRole("link", { name: "Xem bản thảo trên máy này" }).click();
     await expect(page.getByRole("heading", { name: title, level: 1 })).toBeVisible();
-    await expect(page.getByText("Các bài viết riêng cho chuyên mục đang được biên soạn.", { exact: false })).toBeVisible();
+    const articles = page.locator("[data-topic-articles]");
+    await expect(articles.getByRole("link").first()).toBeVisible();
+    await expect(articles.getByText("Bản thảo · đang chờ rà soát").first()).toBeVisible();
     await expect(page.getByRole("navigation", { name: "Cùng chuyên mục" }).getByRole("link")).toHaveCount(3);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await page.getByRole("link", { name: /Địa danh lịch sử Những địa điểm/ }).click();

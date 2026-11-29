@@ -1,0 +1,27 @@
+{
+  "id": "art0083",
+  "entityId": "cul0008",
+  "title": "Ngày giỗ và việc tưởng nhớ tổ tiên",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Một ngày gắn với ký ức gia đình",
+      "body": "Ngày giỗ thường gắn với ngày mất của người được tưởng nhớ. Tư liệu về tín ngưỡng ở Phú Thọ do Bảo tàng Lịch sử quốc gia đăng tải mô tả lễ cúng vào ngày giỗ như một cách con cháu bày tỏ lòng nhớ tới ông bà, cha mẹ và những người đã khuất."
+    },
+    {
+      "id": "sec002",
+      "heading": "Không chỉ có một ngày trong năm",
+      "body": "Cùng nguồn tư liệu cho biết việc cúng gia tiên còn có thể diễn ra vào ngày rằm, mồng một, dịp Tết hoặc khi gia đình có việc quan trọng. Những thời điểm ấy đặt quan hệ giữa các thế hệ vào đời sống thường ngày, chứ không chỉ trong một buổi lễ riêng biệt."
+    },
+    {
+      "id": "sec003",
+      "heading": "Sự khác biệt giữa các gia đình",
+      "body": "Cách tổ chức, đồ lễ và mức độ tham gia có thể khác nhau tùy gia đình, địa phương và điều kiện sống. Mô tả một tập quán cụ thể cần giữ bối cảnh của cộng đồng thực hành; không nên xem một nghi thức đơn lẻ là quy tắc chung cho tất cả người Việt."
+    }
+  ],
+  "sourceIds": [
+    "src0070"
+  ],
+  "editorialNotes": "Bản thảo chờ biên tập và kiểm chứng; các nhận định giới hạn theo nguồn dẫn."
+}

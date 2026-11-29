@@ -246,6 +246,12 @@ async function initDetail() {
       sectionImages: images,
       meta: periodMeta,
     });
+    if (entity.type === "culture" && ["phong-tuc", "tin-nguong", "nghe-thuat", "le-hoi", "di-tich"].includes(entity.categoryId) && entity.status !== "published") {
+      const notice = document.createElement("p");
+      notice.className = "vk-detail-draft-notice";
+      notice.textContent = "Bản thảo đang chờ rà soát. Nội dung và nguồn tham khảo có thể được cập nhật.";
+      articleElement.querySelector("#detail-summary").after(notice);
+    }
     document.body.classList.toggle("vk-detail-page--hoa-lu", entity.id === "plc0001");
     document.body.classList.toggle("vk-detail-page--person", entity.type === "person");
     initPersonDossierHighlights(articleElement, entity, related, article);

@@ -1396,3 +1396,12 @@
     width: 100%;
   }
 }
+
+.vk-detail-draft-notice {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  background: var(--vk-surface-muted);
+  color: var(--vk-text);
+  font-size: var(--vk-type-label);
+  line-height: var(--vk-leading-reading);
+}

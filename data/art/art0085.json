@@ -1,0 +1,27 @@
+{
+  "id": "art0085",
+  "entityId": "cul0010",
+  "title": "Thực hành tín ngưỡng thờ Mẫu Tam phủ",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Ba miền trong tín ngưỡng",
+      "body": "Hồ sơ UNESCO giới thiệu thực hành thờ Mẫu Tam phủ của người Việt gắn với các miền trời, nước, núi rừng. Trong hệ thống các vị được thờ có Mẫu Liễu Hạnh, cùng những nhân vật được cộng đồng ghi nhớ qua truyền thuyết và lịch sử."
+    },
+    {
+      "id": "sec002",
+      "heading": "Từ đền phủ đến nghi lễ",
+      "body": "Việc thờ cúng có thể diễn ra hằng ngày tại các không gian thờ tự hoặc trong những dịp lễ hội và nghi lễ. Âm nhạc, trang phục và múa có mặt trong một số thực hành; để hiểu chúng cần đặt trong bối cảnh tín ngưỡng và cộng đồng, không tách riêng thành yếu tố biểu diễn."
+    },
+    {
+      "id": "sec003",
+      "heading": "Người gìn giữ và truyền dạy",
+      "body": "UNESCO nêu vai trò của người trông coi đền, người thực hành nghi lễ, người trợ giúp và nhạc công trong việc truyền kiến thức cho người mới và thành viên gia đình. Thực hành này được ghi danh năm 2016; mỗi cộng đồng có thể có cách thực hành và diễn giải riêng."
+    }
+  ],
+  "sourceIds": [
+    "src0072"
+  ],
+  "editorialNotes": "Bản thảo chờ biên tập và kiểm chứng; các nhận định giới hạn theo nguồn dẫn."
+}

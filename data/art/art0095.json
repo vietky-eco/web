@@ -1,0 +1,27 @@
+{
+  "id": "art0095",
+  "entityId": "cul0020",
+  "title": "Nhã nhạc: âm nhạc trong nghi lễ cung đình",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Âm nhạc và nghi lễ",
+      "body": "Theo UNESCO, nhã nhạc là tên gọi chỉ nhiều hình thức âm nhạc và múa từng được sử dụng trong cung đình Việt Nam. Âm nhạc xuất hiện trong những dịp như lễ kỷ niệm, lễ đăng quang, tang lễ và tiếp đón chính thức. Mỗi nghi lễ đặt việc trình diễn trong một trình tự và bối cảnh cụ thể."
+    },
+    {
+      "id": "sec002",
+      "heading": "Dàn nhạc và người biểu diễn",
+      "body": "UNESCO mô tả sự phối hợp của người hát, người múa và nhạc công trong các dàn nhạc có trống, nhạc cụ gõ, nhạc cụ hơi và dây. Người biểu diễn cần theo sát các bước của nghi lễ. Vì vậy, tìm hiểu nhã nhạc cũng là tìm hiểu cách âm nhạc, động tác và không gian cung đình gắn kết với nhau."
+    },
+    {
+      "id": "sec003",
+      "heading": "Từ cung đình đến bảo tồn",
+      "body": "Nhã nhạc phát triển qua nhiều giai đoạn và được quy định chặt chẽ dưới triều Nguyễn, theo hồ sơ UNESCO. Những biến động thế kỷ XX làm thay đổi môi trường thực hành. UNESCO công bố nhã nhạc là kiệt tác năm 2003 và đưa vào Danh sách đại diện năm 2008; việc truyền dạy của nghệ nhân vẫn có vai trò quan trọng."
+    }
+  ],
+  "sourceIds": [
+    "src0082"
+  ],
+  "editorialNotes": "Bản thảo chờ biên tập và kiểm chứng."
+}

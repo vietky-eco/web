@@ -119,3 +119,4 @@
   .vk-topic-hero { padding-top: 3rem; }
   .vk-topic-section { padding-block: 3rem; }
 }
+.vk-topic-link .vk-topic-status { color: var(--vk-action); font-size: var(--vk-type-caption); font-weight: 600; }
