@@ -64,16 +64,44 @@ async function renderHome() {
   }
 }
 
+const searchStatus = document.getElementById("home-search-status");
+const headerHost = document.getElementById("site-header");
+let pendingQuery = null;
+let readinessTimer;
+
 function openSearch(query) {
   const form = document.getElementById("vk-search-form");
   const input = document.getElementById("vk-search-input");
-  if (!form || !input) {
-    message(featured, "Chức năng tìm kiếm chưa sẵn sàng. Vui lòng tải lại trang.");
+  if (headerHost?.dataset.searchReady === "ready" && form && input) {
+    clearTimeout(readinessTimer);
+    pendingQuery = null;
+    searchStatus.textContent = "";
+    input.value = query.trim();
+    form.requestSubmit();
     return;
   }
-  input.value = query.trim();
-  form.requestSubmit();
+  if (headerHost?.dataset.searchReady === "error" || !headerHost) {
+    searchStatus.textContent = "Không tải được tìm kiếm. Vui lòng tải lại trang để thử lại.";
+    return;
+  }
+  pendingQuery = query;
+  searchStatus.textContent = "Đang chuẩn bị tìm kiếm…";
+  clearTimeout(readinessTimer);
+  readinessTimer = setTimeout(() => {
+    pendingQuery = null;
+    searchStatus.textContent = "Tìm kiếm tải quá lâu. Vui lòng tải lại trang để thử lại.";
+  }, 15000);
 }
+
+document.addEventListener("vk:header-ready", event => {
+  if (pendingQuery === null) return;
+  if (event.detail?.ready) openSearch(pendingQuery);
+  else {
+    clearTimeout(readinessTimer);
+    pendingQuery = null;
+    searchStatus.textContent = "Không tải được tìm kiếm. Vui lòng tải lại trang để thử lại.";
+  }
+});
 
 document.getElementById("home-search").addEventListener("submit", event => {
   event.preventDefault();
