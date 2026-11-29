@@ -26,6 +26,8 @@ test("trang danh mục hiện vật hiển thị 12 hiện vật, bộ lọc nh�
   await expect(page.locator("#featured-artifact-title")).toHaveText("Gạch “Đại Việt quốc quân thành chuyên”");
   const cards = page.locator(".vk-artifact-card");
   await expect(cards).toHaveCount(12);
+  await expect(page.locator(".vk-artifact-alcove-caption")).toHaveText("Kiến trúc & Gốm");
+  await expect(page.locator("#artifacts-grid")).not.toContainText(/VK-HV/);
 
   for (let i = 0; i < 12; i++) {
     await expect.poll(() => cards.nth(i).locator("img").evaluate(el => el.naturalWidth)).toBeGreaterThan(0);
@@ -45,6 +47,11 @@ test("trang danh mục hiện vật hiển thị 12 hiện vật, bộ lọc nh�
   await page.locator("#artifacts-filter-input").fill("bach dang");
   await expect(cards).toHaveCount(1);
   await expect(page.locator("#featured-artifact-title")).toHaveText("Cọc gỗ trận Bạch Đằng (1288)");
+
+  await page.locator("#artifacts-filter-input").fill("VK-HV-04");
+  await expect(cards).toHaveCount(1);
+  await expect(page.locator("#featured-artifact-title")).toContainText("Chiếu dời đô");
+  await expect(page.locator("#artifacts-grid")).not.toContainText(/VK-HV/);
 
   await page.locator("#artifacts-filter-input").fill("khong ton tai xyz");
   await expect(page.locator("#artifacts-empty")).toBeVisible();

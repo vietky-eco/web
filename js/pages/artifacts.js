@@ -107,7 +107,6 @@ const DISPLAY_ORDER = [
 
 const featuredWrap = document.getElementById("artifact-featured-wrap");
 const featuredImg = document.getElementById("featured-artifact-img");
-const featuredCode = document.getElementById("featured-artifact-code");
 const featuredKind = document.getElementById("featured-artifact-kind");
 const featuredTitle = document.getElementById("featured-artifact-title");
 const featuredPeriods = document.getElementById("featured-artifact-periods");
@@ -170,7 +169,6 @@ function renderFeatured(artifact) {
   }
   featuredWrap.hidden = false;
   const meta = ARTIFACT_META[artifact.id] ?? {
-    code: "VK-HV",
     kindLabel: "Hiện vật lịch sử",
     material: "Tư liệu bảo tàng",
     repository: "Bảo tàng / Di tích",
@@ -180,7 +178,6 @@ function renderFeatured(artifact) {
     featuredImg.width = artifact.image.width;
     featuredImg.height = artifact.image.height;
   }
-  featuredCode.textContent = meta.code;
   featuredKind.textContent = meta.kindLabel;
   featuredTitle.textContent = artifact.title;
   featuredPeriods.textContent = formatPeriods(artifact.periodIds);
@@ -222,7 +219,6 @@ function buildFilterButtons() {
 
 function buildArtifactCard(artifact) {
   const meta = ARTIFACT_META[artifact.id] ?? {
-    code: "VK-HV",
     kindLabel: "Hiện vật",
     material: "Tư liệu",
     repository: "Tư liệu bảo tàng",
@@ -249,7 +245,7 @@ function buildArtifactCard(artifact) {
     createEl(
       "p",
       "vk-artifact-card-periods",
-      [meta.code, periodText, meta.kindLabel].filter(Boolean).join(" · "),
+      [periodText, meta.kindLabel].filter(Boolean).join(" · "),
     ),
   );
 
