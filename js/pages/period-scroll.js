@@ -1,5 +1,6 @@
 import { loadCatalog } from "../core/catalog-loader.js";
 import { loadContent } from "../core/content-loader.js";
+import { indexDetailPaths, loadSlugIndex } from "../core/detail-routes.js";
 import { sortEvents, renderTimeline } from "../features/timeline.js";
 
 const $ = selector => document.querySelector(selector);
@@ -10,10 +11,13 @@ const dots = $(".dots");
 const slots = 4;
 const canPreview = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname) ||
   /^vietky-[a-z0-9-]+\.vercel\.app$/.test(location.hostname);
-const preview = canPreview && new URLSearchParams(location.search).get("preview") === "1";
+const explicitPreview = new URLSearchParams(location.search).get("preview");
+const preview = canPreview && explicitPreview !== "0";
 const visible = record => preview || record.status === "published";
 let periods = [];
 let placesById = new Map();
+let imagesById = new Map();
+let pathsById = new Map();
 let events = [];
 let current = 0;
 let firstVisible = 0;
@@ -78,13 +82,7 @@ function select(index) {
   renderOverview(period);
   $(".timeline-page-events-empty").hidden = inPeriod.length > 0;
   if (inPeriod.length) {
-    renderTimeline(list, inPeriod);
-    list.querySelectorAll("details").forEach(card => {
-      card.name = "period-scroll-events";
-      const link = card.querySelector(".tl-card-link");
-      link.setAttribute("aria-label", link.textContent);
-      link.textContent = "Xem chi tiết";
-    });
+    renderTimeline(list, inPeriod, imagesById, pathsById);
   } else {
     list.replaceChildren();
     list.hidden = true;
@@ -94,9 +92,13 @@ function select(index) {
 }
 
 async function init() {
-  $("#timeline-preview-note").hidden = !preview;
   try {
-    const catalog = (await loadCatalog()).filter(visible);
+    const [rawCatalog, slugIndex] = await Promise.all([
+      loadCatalog(),
+      loadSlugIndex().catch(() => ({})),
+    ]);
+    pathsById = indexDetailPaths(slugIndex);
+    const catalog = rawCatalog.filter(visible);
     placesById = new Map(catalog.filter(record => record.type === "place").map(place => [place.id, place]));
     const periodIds = catalog.filter(r => r.type === "period").map(r => r.id);
     periods = (await Promise.all(periodIds.map(loadContent))).filter(visible).sort((a,b) => a.order-b.order);
@@ -111,6 +113,11 @@ async function init() {
     events = sortEvents(loadedEvents.filter(event =>
       visible(event) && Number.isInteger(event.time?.sortYear)
     ));
+    const imageIds = [...new Set(events.map(event => event.coverImageId).filter(Boolean))];
+    const loadedImages = await Promise.all(
+      imageIds.map(async id => [id, await loadContent(id).catch(() => null)]),
+    );
+    imagesById = new Map(loadedImages.filter(([, img]) => Boolean(img?.path)));
     if (periods.length > slots) {
       for (const period of periods) {
         const dot = document.createElement("span");

@@ -1,4 +1,5 @@
 import { loadContent } from "../core/content-loader.js";
+import { detailPath } from "../core/detail-routes.js";
 
 function isEventId(id) {
   return typeof id === "string" && id.length === 7 && /^evt[0-9]{4}$/.test(id);
@@ -74,7 +75,7 @@ function timelineState(container, state, message) {
 }
 
 /** Render các Event do bên gọi lựa chọn; không fetch hoặc tự công bố dữ liệu draft. */
-export function renderTimeline(container, events) {
+export function renderTimeline(container, events, imagesById = new Map(), pathsById = new Map()) {
   const document = timelineContainer(container);
   const sorted = sortEvents(events);
   if (!sorted.length) {
@@ -93,30 +94,50 @@ export function renderTimeline(container, events) {
       throw new TypeError('Summary của sự kiện "' + event.id + '" phải là chuỗi.');
     }
 
-    const item = timelineNode(document, "li", index % 2 === 0 ? "tl-item tl-item--left" : "tl-item");
+    const isLeft = index % 2 === 0;
+    const item = timelineNode(document, "li", isLeft ? "tl-item tl-item--left" : "tl-item");
     item.dataset.timelineItem = "";
     item.dataset.eventId = event.id;
     item.dataset.year = String(event.time.sortYear);
     const marker = timelineNode(document, "span", "tl-node");
     marker.setAttribute("aria-hidden", "true");
-    const card = timelineNode(document, "details", "tl-card");
-    const summary = document.createElement("summary");
-    const copy = timelineNode(document, "span", "tl-card-copy");
+
+    const card = timelineNode(document, "a", "tl-card");
+    card.href = detailPath(event.id, pathsById);
+    card.setAttribute("aria-label", `${event.time.label} — ${event.title}`);
+
+    const copy = timelineNode(document, "div", "tl-card-copy");
     copy.append(
-      timelineNode(document, "time", "", event.time.label),
-      timelineNode(document, "span", "tl-card-title", event.title)
+      timelineNode(document, "time", "tl-card-year", event.time.label),
+      timelineNode(document, "h3", "tl-card-title", event.title),
     );
     if (event.summary?.trim()) {
-      copy.append(timelineNode(document, "span", "tl-card-description", event.summary));
+      copy.append(timelineNode(document, "p", "tl-card-description", event.summary));
     }
-    summary.append(copy);
-    const body = timelineNode(document, "div", "tl-card-body");
-    const link = timelineNode(document, "a", "tl-card-link", "Xem chi tiết: " + event.title);
-    const target = new URL("../../chi-tiet", import.meta.url);
-    target.searchParams.set("id", event.id);
-    link.href = target.href;
-    body.append(link);
-    card.append(summary, body);
+
+    const mediaRecord = event.coverImageId ? imagesById.get(event.coverImageId) : null;
+    if (mediaRecord?.path) {
+      const figure = timelineNode(
+        document,
+        "figure",
+        mediaRecord.height > mediaRecord.width ? "tl-card-media tl-card-media--portrait" : "tl-card-media",
+      );
+      const img = document.createElement("img");
+      img.src = `/${mediaRecord.path}`;
+      img.alt = "";
+      if (mediaRecord.width && mediaRecord.height) {
+        img.width = mediaRecord.width;
+        img.height = mediaRecord.height;
+      }
+      img.loading = index < 6 ? "eager" : "lazy";
+      img.decoding = "async";
+      figure.append(img);
+      card.classList.add("tl-card--has-media");
+      card.append(copy, figure);
+    } else {
+      card.append(copy);
+    }
+
     item.append(marker, card);
     list.append(item);
   }

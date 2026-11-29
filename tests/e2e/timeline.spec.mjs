@@ -4,7 +4,7 @@ const timelinePath = "/chuyen-su/dong-thoi-gian";
 
 test("preview hiển thị sự kiện có năm và giữ sự kiện chưa rõ năm ngoài trục", async ({ page }) => {
   await page.goto(`${timelinePath}?preview=1`);
-  await expect(page.locator("#timeline-preview-note")).toBeVisible();
+  await expect(page.getByText("Bản xem trước", { exact: false })).toHaveCount(0);
   await expect(page.locator(".period-scroll")).toBeVisible();
   await expect(page.locator("#period-name")).toHaveText("Thời Trần");
   await expect(page.locator('[data-event-id="evt0009"]')).toBeVisible();
@@ -13,6 +13,9 @@ test("preview hiển thị sự kiện có năm và giữ sự kiện chưa rõ 
   expect((await undated.json()).time).toBeUndefined();
   const count = await page.locator("[data-timeline-item]").count();
   await expect(page.locator("#event-count")).toHaveText(`${count} sự kiện`);
+  await page.locator('[data-event-id="evt0009"] a').click();
+  await expect(page).toHaveURL("/chuyen-su/su-kien/tran-bach-dang-1288");
+  await expect(page.locator("#detail-title")).toHaveText("Trận Bạch Đằng (1288)");
 });
 
 test("active dùng đỏ son, đi theo thời kỳ được chọn và hỗ trợ bàn phím", async ({ page }) => {
@@ -44,11 +47,20 @@ test("mobile đổi thời kỳ được và không tràn ngang", async ({ page 
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
 
-test("trang thường giữ dữ liệu draft ngoài danh sách công bố", async ({ page }) => {
+test("trang thường hiển thị timeline mặc định trên localhost và tôn trọng chế độ public ?preview=0", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto(timelinePath);
+  await expect(page.locator(".period-scroll")).toBeVisible();
+  const firstCard = page.locator(".tl-card").first();
+  await expect(firstCard).toBeVisible();
+  const firstImg = page.locator(".tl-card-media img").first();
+  await expect(firstImg).toBeVisible();
+  await expect.poll(() => firstImg.evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
+  await expect(page.locator(".tl-card", { hasText: "Xem chi tiết" })).toHaveCount(0);
+
+  await page.goto(`${timelinePath}?preview=0`);
   await expect(page.locator("#event-count")).toHaveText("Chưa có thời kỳ được công bố.");
   await expect(page.locator(".period-scroll")).toBeHidden();
-  await expect(page.locator("#timeline-preview-note")).toBeHidden();
   await expect(page.locator("[data-timeline-item]")).toHaveCount(0);
 });
 
