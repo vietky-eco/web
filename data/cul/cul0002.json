@@ -1,0 +1,32 @@
+{
+  "id": "cul0002",
+  "type": "culture",
+  "categoryId": "hien-vat",
+  "title": "Tiền đồng Thái Bình Hưng Bảo",
+  "status": "draft",
+  "summary": "Đồng tiền đúc thời Đinh, gắn với niên hiệu Thái Bình (970) dưới triều Đinh Tiên Hoàng tại kinh đô Hoa Lư.",
+  "periodIds": [
+    "per0001"
+  ],
+  "articleId": "art0022",
+  "coverImageId": "img0005",
+  "sourceIds": [
+    "src0001",
+    "src0039"
+  ],
+  "related": [
+    {
+      "targetId": "ppl0001",
+      "label": "Đinh Bộ Lĩnh (Đinh Tiên Hoàng)"
+    },
+    {
+      "targetId": "evt0001",
+      "label": "Thống nhất đất nước, lập Đại Cồ Việt (968)"
+    },
+    {
+      "targetId": "plc0001",
+      "label": "Kinh đô Hoa Lư"
+    }
+  ],
+  "editorialNotes": "Thông tin niên hiệu Thái Bình (970) dựa trên src0001; ảnh hiện vật từ src0039."
+}

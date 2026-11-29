@@ -1,0 +1,33 @@
+{
+  "id": "cul0001",
+  "type": "culture",
+  "categoryId": "hien-vat",
+  "title": "Gạch “Đại Việt quốc quân thành chuyên”",
+  "status": "draft",
+  "summary": "Hiện vật gạch đất nung thời Đinh – Tiền Lê thế kỷ X phát hiện tại Hoa Lư, trên thân gạch có in nổi hàng chữ Hán “Đại Việt quốc quân thành chuyên”.",
+  "periodIds": [
+    "per0001",
+    "per0002"
+  ],
+  "articleId": "art0021",
+  "coverImageId": "img0002",
+  "sourceIds": [
+    "src0035",
+    "src0036"
+  ],
+  "related": [
+    {
+      "targetId": "plc0001",
+      "label": "Kinh đô Hoa Lư"
+    },
+    {
+      "targetId": "evt0001",
+      "label": "Thống nhất đất nước, lập Đại Cồ Việt (968)"
+    },
+    {
+      "targetId": "evt0003",
+      "label": "Lê Hoàn lên ngôi (980)"
+    }
+  ],
+  "editorialNotes": "Dữ liệu bám sát hồ sơ hiện vật Bảo tàng Lịch sử quốc gia (src0036) và ảnh tư liệu Wikimedia Commons (src0035)."
+}

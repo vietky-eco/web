@@ -1,5 +1,90 @@
 [
   {
+    "id": "cul0001",
+    "type": "culture",
+    "title": "Gạch “Đại Việt quốc quân thành chuyên”",
+    "summary": "Hiện vật gạch đất nung thời Đinh – Tiền Lê thế kỷ X phát hiện tại Hoa Lư, trên thân gạch có in nổi hàng chữ Hán “Đại Việt quốc quân thành chuyên”.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [
+      "per0001",
+      "per0002"
+    ],
+    "status": "draft",
+    "articleId": "art0021",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0002",
+    "type": "culture",
+    "title": "Tiền đồng Thái Bình Hưng Bảo",
+    "summary": "Đồng tiền đúc thời Đinh, gắn với niên hiệu Thái Bình (970) dưới triều Đinh Tiên Hoàng tại kinh đô Hoa Lư.",
+    "year": null,
+    "periodId": "per0001",
+    "periodIds": [
+      "per0001"
+    ],
+    "status": "draft",
+    "articleId": "art0022",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0003",
+    "type": "culture",
+    "title": "Cột kinh Phật thời Đinh tại Hoa Lư",
+    "summary": "Hệ thống cột đá khắc kinh Phật dựng vào thời Đinh tại khu vực Cố đô Hoa Lư, phản ánh đời sống tín ngưỡng và điêu khắc đá thế kỷ X.",
+    "year": null,
+    "periodId": "per0001",
+    "periodIds": [
+      "per0001"
+    ],
+    "status": "draft",
+    "articleId": "art0023",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0004",
+    "type": "culture",
+    "title": "Bản in chữ Hán Chiếu dời đô (Thiên đô chiếu)",
+    "summary": "Trang bản in chữ Hán ghi lại văn bản Thiên đô chiếu (năm 1010) được lưu truyền trong hệ thống thư tịch và mộc bản cổ.",
+    "year": null,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "articleId": "art0024",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0005",
+    "type": "culture",
+    "title": "Đầu chim phượng đất nung thời Lý",
+    "summary": "Hiện vật trang trí kiến trúc bằng đất nung thời Lý khai quật tại khu vực Hoàng thành Thăng Long, thể hiện nghệ thuật tạo hình cung đình.",
+    "year": null,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "articleId": "art0025",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0006",
+    "type": "culture",
+    "title": "Cọc gỗ trận Bạch Đằng (1288)",
+    "summary": "Hiện vật cọc gỗ lớn vót nhọn một đầu phát hiện từ bãi cọc hạ lưu sông Bạch Đằng, hiện trưng bày tại Bảo tàng Lịch sử Quốc gia.",
+    "year": null,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "articleId": "art0026",
+    "categoryId": "hien-vat"
+  },
+  {
     "id": "evt0001",
     "type": "event",
     "title": "Thống nhất đất nước, lập Đại Cồ Việt (968)",

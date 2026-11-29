@@ -183,7 +183,7 @@ test("navbar suggestions and full search stay on the current page until opening 
   await trigger.click();
 
   const popup = page.locator(".sr-dialog[open]");
-  await expect(popup.locator(".sr-result")).toHaveCount(3);
+  await expect(popup.locator(".sr-result")).toHaveCount(4);
   await expect(page).toHaveURL(previewAbout);
   const [toolbar, sidebar, results, panel] = await Promise.all([
     popup.locator(".sr-dialog-toolbar").boundingBox(),
@@ -343,7 +343,7 @@ test("desktop sidebar toggles multiple content types and keeps them when collaps
   const toggle = popup.locator("#sr-filter-trigger");
   const results = popup.locator(".sr-results-scroll");
   const count = popup.locator(".sr-quick-count");
-  await expect(count).toHaveText("3 kết quả");
+  await expect(count).toHaveText("4 kết quả");
   const types = await openFilter(popup, "type");
   await expect(popup.locator(".sr-results-heading #sr-filter-trigger")).toBeVisible();
   await expect(popup.locator(".sr-sort-field .sr-select-label")).toBeHidden();
@@ -376,11 +376,11 @@ test("desktop sidebar toggles multiple content types and keeps them when collaps
   await event.click();
   await expect(count).toHaveText("1 kết quả");
   await all.click();
-  await expect(count).toHaveText("3 kết quả");
+  await expect(count).toHaveText("4 kết quả");
   await expect(all).toHaveAttribute("aria-pressed", "true");
   await place.click();
   await sidebar.getByRole("button", { name: "Xóa bộ lọc", exact: true }).click();
-  await expect(count).toHaveText("3 kết quả");
+  await expect(count).toHaveText("4 kết quả");
   await expect(place).toHaveAttribute("aria-pressed", "false");
 });
 
@@ -421,8 +421,8 @@ for (const width of [390, 1440]) {
     await expect(count).toHaveText(fullCount + " kết quả");
     await query.pressSequentially("bach dang");
     await expect(query).toHaveValue("bach dang");
-    await expect(popup.locator(".sr-quick-count")).toHaveText("3 kết quả");
-    await expect(popup.locator(".sr-result")).toHaveCount(3);
+    await expect(popup.locator(".sr-quick-count")).toHaveText("4 kết quả");
+    await expect(popup.locator(".sr-result")).toHaveCount(4);
     await query.press("ArrowDown");
     await expect(popup.locator(".sr-result-link").first()).toBeFocused();
     await page.keyboard.press("ArrowUp");
@@ -479,7 +479,7 @@ test("multi-select, period bounds, and snapping update results", async ({ page }
   await expect(popup.locator(".sr-result-title").first()).toHaveText("Trận Bạch Đằng (1288)");
   await expect(popup.getByRole("searchbox", { name: "Tìm địa phương" })).toHaveCount(0);
   await popup.getByRole("button", { name: "Xóa hết bộ lọc", exact: true }).click();
-  await expect(popup.locator(".sr-quick-count")).toHaveText("3 kết quả");
+  await expect(popup.locator(".sr-quick-count")).toHaveText("4 kết quả");
   await expect(sort).toHaveValue("year-desc");
 
   const query = popup.getByRole("searchbox", { name: "Từ khóa tìm kiếm", exact: true });
@@ -560,7 +560,7 @@ test("catalog failure can be retried without closing the popup", async ({ page }
 
   fail = false;
   await popup.getByRole("button", { name: "Thử lại", exact: true }).click();
-  await expect(popup.locator(".sr-quick-count")).toHaveText("3 kết quả");
+  await expect(popup.locator(".sr-quick-count")).toHaveText("4 kết quả");
   await expect(
     popup.getByRole("link", { name: /Trận Bạch Đằng \(1288\)/ }),
   ).toHaveAttribute("href", /\/chi-tiet\?id=evt0009$/);

@@ -187,6 +187,10 @@ async function initDetail() {
     });
     document.body.classList.toggle("vk-detail-page--hoa-lu", entity.id === "plc0001");
     document.body.classList.toggle(
+      "vk-detail-page--artifact",
+      entity.type === "culture" && entity.categoryId === "hien-vat",
+    );
+    document.body.classList.toggle(
       "vk-detail-page--sidebar",
       ["plc0001", "evt0001", "evt0002", "ppl0001", "evt0004", "evt0010"].includes(entity.id) ||
       article?.presentation === "immersive",
