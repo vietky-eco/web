@@ -40,6 +40,13 @@ test("Homepage hiển thị la bàn, bốn thời kỳ, hiện vật và nhân v
   const chronicleImage = page.locator("#home-chronicle-img");
   await expect(chronicleImage).toHaveAttribute("src", "/assets/img/img0016.webp");
   await expect.poll(() => chronicleImage.evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
+  const tranChapter = page.locator('.vk-chapter-step[data-period="per0004"]');
+  await tranChapter.scrollIntoViewIfNeeded();
+  await tranChapter.hover();
+  await expect(chronicleImage).toHaveAttribute("src", "/assets/img/img0057.webp");
+  await expect(chronicleImage).toHaveCSS("object-fit", "contain");
+  await expect.poll(() => chronicleImage.evaluate(img => img.naturalWidth)).toBe(968);
+  await expect(page.locator("#home-chronicle-caption")).toContainText("Bạch Đằng năm 1288");
 
   const benchItems = page.getByRole("tablist", { name: "Chọn hiện vật" }).getByRole("tab");
   const artifactPanel = page.getByRole("tabpanel");
@@ -84,6 +91,12 @@ test("Homepage hiển thị gọn, không tràn ngang trên mobile 360px", async
   await expect(page.locator("#home-compass")).toBeVisible();
   await expect.poll(() => page.locator("#home-compass-img").evaluate(el => el.naturalWidth)).toBeGreaterThan(0);
   await expect(page.locator(".vk-figure-card")).toHaveCount(5);
+
+  const tranFigure = page.locator('.vk-chapter-step[data-period="per0004"] figure');
+  await tranFigure.scrollIntoViewIfNeeded();
+  await expect(tranFigure.locator("img")).toHaveAttribute("src", "/assets/img/img0057.webp");
+  await expect.poll(() => tranFigure.locator("img").evaluate(img => img.naturalWidth)).toBe(968);
+  await expect(tranFigure.locator("figcaption")).toContainText("Bạch Đằng năm 1288");
 
   const overflowMobile = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
   expect(overflowMobile).toBe(false);
