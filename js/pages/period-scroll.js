@@ -14,6 +14,7 @@ const canPreview = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostnam
 const params = new URLSearchParams(location.search);
 const preview = canPreview && params.get("preview") !== "0";
 const visible = record => preview || record.status === "published";
+const previewCoverIds = new Map([["evt0009", "img0057"]]);
 let periods = [];
 let placesById = new Map();
 let imagesById = new Map();
@@ -141,11 +142,23 @@ async function init() {
     if (missing) showWarning();
     // Giữ dữ liệu chưa xác định năm ngoài trục, không suy ra năm từ tiêu đề.
     events = sortEvents(validEvents);
-    const imageIds = [...new Set(events.map(event => event.coverImageId).filter(Boolean))];
+    const imageIds = new Set(events.map(event => event.coverImageId).filter(Boolean));
+    if (preview) {
+      for (const event of events) {
+        const imageId = previewCoverIds.get(event.id);
+        if (imageId) imageIds.add(imageId);
+      }
+    }
     const loadedImages = await Promise.all(
-      imageIds.map(async id => [id, await loadContent(id).catch(() => null)]),
+      [...imageIds].map(async id => [id, await loadContent(id).catch(() => null)]),
     );
     imagesById = new Map(loadedImages.filter(([, img]) => Boolean(img?.path) && visible(img)));
+    if (preview) {
+      events = events.map(event => {
+        const coverImageId = previewCoverIds.get(event.id);
+        return imagesById.has(coverImageId) ? { ...event, coverImageId } : event;
+      });
+    }
     if (periods.length > slots) {
       for (const period of periods) {
         const dot = document.createElement("span");
