@@ -204,7 +204,7 @@
   {
     "id": "evt0007",
     "type": "event",
-    "title": "Kháng chiến chống Mông Cổ (1258)",
+    "title": "Kháng chiến chống quân Mông Cổ (1258)",
     "summary": "Năm 1258, quân Mông Cổ tiến vào Đại Việt. Sau khi rút lui bảo toàn lực lượng, quân Trần dưới sự chỉ huy của Trần Thái Tông phản công ở Đông Bộ Đầu, buộc đối phương rút khỏi Thăng Long.",
     "year": 1258,
     "periodId": "per0004",
@@ -225,8 +225,8 @@
   {
     "id": "evt0008",
     "type": "event",
-    "title": "Kháng chiến chống Nguyên (1285)",
-    "summary": "Đại Việt chống cuộc xâm lược của nhà Nguyên. Đề cương gồm chuẩn bị lực lượng, rút lui chiến lược và các đợt phản công năm 1285.",
+    "title": "Kháng chiến chống quân Nguyên (1285)",
+    "summary": "Đại Việt chống cuộc xâm lược của quân Nguyên. Đề cương gồm chuẩn bị lực lượng, rút lui chiến lược và các đợt phản công năm 1285.",
     "year": 1285,
     "periodId": "per0004",
     "periodIds": [

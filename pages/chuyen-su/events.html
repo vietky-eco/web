@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Những biến cố và dấu mốc quan trọng" />
+  <meta name="description" content="Khám phá 38 sự kiện và dấu mốc lịch sử tiêu biểu qua bốn triều đại Đinh, Tiền Lê, Lý và Trần." />
   <meta name="theme-color" content="#E1CFB8" />
   <title>Sự kiện lịch sử | Việt Ký</title>
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Sự kiện lịch sử | Việt Ký" />
-  <meta property="og:description" content="Những biến cố và dấu mốc quan trọng" />
+  <meta property="og:description" content="Những biến cố và dấu mốc quan trọng từ năm 968 đến 1400" />
   <meta property="og:url" content="https://vietky.tdmdev.top/chuyen-su/su-kien" />
   <meta property="og:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
   <meta property="og:locale" content="vi_VN" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Sự kiện lịch sử | Việt Ký" />
-  <meta name="twitter:description" content="Những biến cố và dấu mốc quan trọng" />
+  <meta name="twitter:description" content="Những biến cố và dấu mốc quan trọng từ năm 968 đến 1400" />
   <meta name="twitter:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
 
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
@@ -32,31 +32,131 @@
   <link rel="stylesheet" href="/css/components/footer.css" />
   <link rel="stylesheet" href="/css/components/scroll-progress.css" />
   <link rel="stylesheet" href="/css/components/back-to-top.css" />
-  <link rel="stylesheet" href="/css/pages/information.css" />
+  <link rel="stylesheet" href="/css/pages/events.css" />
 </head>
-<body id="top" class="vk-info-page">
+<body id="top" class="vk-events-body">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="vk-info-main">
-    <p class="vk-info-eyebrow">CHUYỆN SỬ</p>
-    <h1>Sự kiện lịch sử</h1>
-    <p>Những biến cố và dấu mốc quan trọng</p>
-    <h2>Cùng chuyên mục</h2>
-    <nav aria-label="Cùng chuyên mục">
-      <ul>
-        <li><a href="/chuyen-su/dong-thoi-gian">Dòng thời gian</a></li>
-        <li><a href="/chuyen-su/cac-thoi-ky">Các thời kỳ</a></li>
-        <li><a href="/chuyen-su/nhan-vat">Nhân vật lịch sử</a></li>
-      </ul>
-    </nav>
-    <p class="vk-info-note">
-      Nội dung đang được biên soạn. Các bài viết sẽ được bổ sung tại đây.
-    </p>
+
+  <main id="main-content" class="vk-events-page">
+    <div class="vk-events-container">
+      <nav class="vk-events-breadcrumb" aria-label="Đường dẫn trang">
+        <ol>
+          <li><a href="/">Trang chủ</a></li>
+          <li><span class="vk-events-sep" aria-hidden="true">/</span></li>
+          <li><a href="/kham-pha#chuyen-su">Chuyện sử</a></li>
+          <li><span class="vk-events-sep" aria-hidden="true">/</span></li>
+          <li><span aria-current="page">Sự kiện lịch sử</span></li>
+        </ol>
+      </nav>
+
+      <header class="vk-events-hero">
+        <div class="vk-events-hero-copy">
+          <p class="vk-events-eyebrow">CHUYỆN SỬ · 968–1400</p>
+          <h1 class="vk-events-title">Sự kiện lịch sử</h1>
+          <p class="vk-events-lead">
+            Những biến cố quân sự, chính trị, thể chế và văn hóa tiêu biểu qua bốn triều đại Đinh, Tiền Lê, Lý và Trần.
+          </p>
+        </div>
+        <div class="vk-events-search-wrap">
+          <label for="events-filter-input" class="vk-events-search-label">Tìm kiếm sự kiện</label>
+          <input
+            id="events-filter-input"
+            class="vk-events-search-input"
+            type="search"
+            placeholder="Tìm tên sự kiện, năm, nhân vật…"
+            autocomplete="off"
+          />
+        </div>
+      </header>
+
+      <section id="event-featured-wrap" class="vk-event-featured-wrap" aria-label="Sự kiện trọng điểm">
+        <article id="event-featured" class="vk-event-featured">
+          <figure class="vk-event-featured-media">
+            <img id="featured-event-img" src="" alt="" decoding="async" />
+            <span id="featured-event-year" class="vk-event-year-badge">968</span>
+          </figure>
+          <div class="vk-event-featured-body">
+            <p class="vk-events-eyebrow">SỰ KIỆN TRỌNG ĐIỂM</p>
+            <h2 id="featured-event-title" class="vk-event-featured-title">Đang tải…</h2>
+            <p id="featured-event-meta" class="vk-event-featured-meta"></p>
+            <p id="featured-event-summary" class="vk-event-featured-summary"></p>
+            <ul id="featured-event-tags" class="vk-event-tags" aria-label="Liên kết tư liệu"></ul>
+            <a id="featured-event-cta" class="vk-event-featured-cta" href="/chuyen-su/su-kien/thong-nhat-dat-nuoc-lap-dai-co-viet-968">
+              Đọc bài chuyên sâu <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <div id="featured-event-switcher" class="vk-event-switcher" role="tablist" aria-label="Chọn sự kiện trọng điểm"></div>
+      </section>
+
+      <section class="vk-events-filter-panel" aria-label="Lọc sự kiện theo chủ đề và thời kỳ">
+        <div class="vk-events-filter-row">
+          <span class="vk-events-filter-label" id="filter-topic-label">Chủ đề</span>
+          <div id="events-topic-filters" class="vk-events-filters" role="group" aria-labelledby="filter-topic-label">
+            <button type="button" class="vk-events-filter is-active" data-topic="all" aria-pressed="true">Tất cả</button>
+            <button type="button" class="vk-events-filter" data-topic="polity" aria-pressed="false">Lập triều &amp; Chính trị</button>
+            <button type="button" class="vk-events-filter" data-topic="military" aria-pressed="false">Kháng chiến &amp; Quân sự</button>
+            <button type="button" class="vk-events-filter" data-topic="culture" aria-pressed="false">Thể chế &amp; Văn hóa</button>
+          </div>
+        </div>
+        <div class="vk-events-filter-row">
+          <span class="vk-events-filter-label" id="filter-era-label">Thời kỳ</span>
+          <div id="events-period-filters" class="vk-events-filters" role="group" aria-labelledby="filter-era-label">
+            <button type="button" class="vk-events-filter vk-events-filter--era is-active" data-period="all" aria-pressed="true">Mọi thời kỳ</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="vk-events-status-bar">
+        <p id="events-count" class="vk-events-count" role="status" aria-live="polite">
+          Đang tải danh sách sự kiện…
+        </p>
+        <button type="button" id="events-feature-only" class="vk-events-toggle" aria-pressed="false">
+          Chỉ hiện bài chuyên sâu (5)
+        </button>
+      </div>
+
+      <section id="events-list" class="vk-events-chronicle" aria-label="Biên niên sự kiện lịch sử"></section>
+
+      <section id="events-empty" class="vk-events-empty" hidden>
+        <h2>Không tìm thấy sự kiện phù hợp</h2>
+        <p>Thử đổi chủ đề, thời kỳ hoặc xóa từ khóa tìm kiếm.</p>
+        <button type="button" id="events-reset-btn" class="vk-events-reset-btn">
+          Xem tất cả sự kiện
+        </button>
+      </section>
+
+      <section class="vk-events-crossnav" aria-labelledby="crossnav-title">
+        <div class="vk-events-crossnav-head">
+          <p class="vk-events-eyebrow">CÙNG CHUYÊN MỤC</p>
+          <h2 id="crossnav-title">Tiếp tục khám phá Chuyện sử</h2>
+        </div>
+        <nav class="vk-events-crossnav-grid" aria-label="Cùng chuyên mục">
+          <a class="vk-events-crossnav-card" href="/chuyen-su/dong-thoi-gian">
+            <strong>Dòng thời gian</strong>
+            <span>Trục biên niên lịch sử theo từng triều đại</span>
+          </a>
+          <a class="vk-events-crossnav-card" href="/chuyen-su/cac-thoi-ky">
+            <strong>Các thời kỳ</strong>
+            <span>Bối cảnh và dấu ấn qua bốn triều đại</span>
+          </a>
+          <a class="vk-events-crossnav-card" href="/chuyen-su/nhan-vat">
+            <strong>Nhân vật lịch sử</strong>
+            <span>Chân dung và hành trạng các nhân vật tiêu biểu</span>
+          </a>
+        </nav>
+      </section>
+    </div>
   </main>
+
   <div class="back-to-top-anchor"></div>
   <div id="site-footer"></div>
   <div id="site-scroll-progress"></div>
+
   <script src="/js/components/back-to-top.js" defer></script>
   <script type="module" src="/js/core/component-loader.js?v=2"></script>
+  <script type="module" src="/js/pages/events.js"></script>
 </body>
 </html>
