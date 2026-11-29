@@ -3,14 +3,21 @@ import { loadCatalog } from "../core/catalog-loader.js";
 import { loadContent } from "../core/content-loader.js";
 import { detailPath, indexDetailPaths, loadSlugIndex } from "../core/detail-routes.js";
 
+const PLACE_KIND_LABELS = {
+  all: "Tất cả",
+  capital: "Kinh đô",
+  river: "Địa danh quân sự",
+  heritage: "Di sản văn hóa",
+};
+
 const PLACE_META = {
-  plc0001: { kind: "capital", kindLabel: "Kinh đô", imageId: "img0001" },
-  plc0002: { kind: "capital", kindLabel: "Kinh đô", imageId: "img0016" },
-  plc0003: { kind: "river", kindLabel: "Chiến địa sông nước", imageId: "img0015" },
-  plc0005: { kind: "capital", kindLabel: "Kinh đô", imageId: "img0038" },
-  plc0006: { kind: "heritage", kindLabel: "Di tích văn hiến", imageId: "img0039" },
-  plc0008: { kind: "river", kindLabel: "Chiến địa sông nước", imageId: "img0040" },
-  plc0018: { kind: "river", kindLabel: "Chiến địa sông nước", imageId: "img0041" },
+  plc0001: { kind: "capital", imageId: "img0001" },
+  plc0002: { kind: "capital", imageId: "img0016" },
+  plc0003: { kind: "river", imageId: "img0015" },
+  plc0005: { kind: "capital", imageId: "img0038", periodLabel: "Khởi dựng năm 1397" },
+  plc0006: { kind: "heritage", imageId: "img0039" },
+  plc0008: { kind: "river", imageId: "img0040" },
+  plc0018: { kind: "river", imageId: "img0041" },
 };
 
 const DISPLAY_ORDER = ["plc0001", "plc0002", "plc0003", "plc0008", "plc0006", "plc0018", "plc0005"];
@@ -77,11 +84,11 @@ function renderFeatured(place) {
     return;
   }
   featuredWrap.hidden = false;
-  const meta = PLACE_META[place.id] ?? { kindLabel: "Địa danh lịch sử" };
+  const meta = PLACE_META[place.id];
   showFeaturedImage(featuredImg, place.image, place.title);
-  featuredKind.textContent = meta.kindLabel;
+  featuredKind.textContent = PLACE_KIND_LABELS[meta?.kind] ?? "Địa danh lịch sử";
   featuredTitle.textContent = place.title;
-  featuredPeriods.textContent = formatPeriods(place.periodIds);
+  featuredPeriods.textContent = meta?.periodLabel ?? formatPeriods(place.periodIds);
   featuredSummary.textContent = place.summary || "";
   featuredCta.href = detailPath(place.id, pathsById);
 
@@ -101,12 +108,7 @@ function buildFilterButtons() {
   };
   for (const btn of kindFiltersEl.querySelectorAll(".vk-places-filter")) {
     const kind = btn.dataset.kind;
-    const baseLabel = {
-      all: "Tất cả",
-      capital: "Kinh đô",
-      river: "Chiến địa sông nước",
-      heritage: "Di tích văn hiến",
-    }[kind];
+    const baseLabel = PLACE_KIND_LABELS[kind];
     btn.textContent = `${baseLabel} (${kindCounts[kind] ?? 0})`;
   }
 
@@ -123,7 +125,7 @@ function buildFilterButtons() {
 }
 
 function buildPlaceCard(place) {
-  const meta = PLACE_META[place.id] ?? { kindLabel: "Địa danh" };
+  const meta = PLACE_META[place.id];
   const card = createEl("article", "vk-place-card");
 
   const media = createEl("figure", "vk-place-card-media");
@@ -139,10 +141,10 @@ function buildPlaceCard(place) {
     img.decoding = "async";
     media.append(img);
   }
-  media.append(createEl("span", "vk-place-kind-badge", meta.kindLabel));
+  media.append(createEl("span", "vk-place-kind-badge", PLACE_KIND_LABELS[meta?.kind] ?? "Địa danh"));
 
   const body = createEl("div", "vk-place-card-body");
-  body.append(createEl("p", "vk-place-card-periods", formatPeriods(place.periodIds)));
+  body.append(createEl("p", "vk-place-card-periods", meta?.periodLabel ?? formatPeriods(place.periodIds)));
 
   const heading = createEl("h3", "vk-place-card-title");
   const link = createEl("a", "vk-place-card-link", place.title);
@@ -154,8 +156,8 @@ function buildPlaceCard(place) {
   const footer = createEl("div", "vk-place-card-footer");
   const eventCount = place.eventIds?.length ?? 0;
   footer.append(
-    createEl("span", "vk-place-card-meta", eventCount ? `${eventCount} sự kiện gắn liền` : "Địa danh lịch sử"),
-    createEl("span", "vk-place-card-cta", "Xem địa danh →"),
+    createEl("span", "vk-place-card-meta", eventCount ? `${eventCount} sự kiện liên quan` : "Địa danh lịch sử"),
+    createEl("span", "vk-place-card-cta", "Khám phá →"),
   );
 
   body.append(heading, summary, footer);

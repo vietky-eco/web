@@ -994,7 +994,7 @@
     "id": "plc0001",
     "type": "place",
     "title": "Hoa Lư",
-    "summary": "Hoa Lư là kinh đô của Đại Cồ Việt dưới thời Đinh và Tiền Lê. Năm 1010, vua Lý Thái Tổ dời đô từ Hoa Lư ra Thăng Long.",
+    "summary": "Kinh đô đầu tiên của Đại Cồ Việt, gắn liền với sự nghiệp thống nhất đất nước của Đinh Bộ Lĩnh và công cuộc xây dựng, bảo vệ nền độc lập dưới thời Đinh – Tiền Lê.",
     "year": null,
     "periodId": null,
     "periodIds": [
@@ -1009,7 +1009,7 @@
     "id": "plc0002",
     "type": "place",
     "title": "Thăng Long",
-    "summary": "Thăng Long là nơi vua Lý Thái Tổ chuyển kinh đô đến năm 1010. Địa danh này cũng gắn với diễn biến cuộc kháng chiến chống Mông Cổ năm 1258 dưới thời Trần.",
+    "summary": "Được Lý Thái Tổ chọn làm kinh đô năm 1010, Thăng Long trở thành trung tâm chính trị, kinh tế và văn hóa của Đại Việt dưới thời Lý – Trần.",
     "year": null,
     "periodId": null,
     "periodIds": [
@@ -1023,7 +1023,7 @@
     "id": "plc0003",
     "type": "place",
     "title": "Sông Bạch Đằng",
-    "summary": "Sông Bạch Đằng gắn với các cuộc kháng chiến chống Tống năm 981 và chống Nguyên năm 1288. Trận đánh năm 1288 do Trần Hưng Đạo chỉ huy.",
+    "summary": "Dòng sông ghi dấu những chiến thắng chống ngoại xâm trong lịch sử dân tộc, tiêu biểu là cuộc kháng chiến chống Tống năm 981 và chiến thắng quân Nguyên năm 1288.",
     "year": null,
     "periodId": null,
     "periodIds": [
@@ -1037,7 +1037,7 @@
     "id": "plc0005",
     "type": "place",
     "title": "Thành Tây Đô",
-    "summary": "Thành Tây Đô ở Thanh Hóa được xây dựng năm 1397 và được chọn làm kinh đô khi Hồ Quý Ly lập nhà Hồ năm 1400.",
+    "summary": "Khởi dựng năm 1397 dưới thời Trần, công trình thành đá này trở thành kinh đô của nhà Hồ năm 1400, đánh dấu bước chuyển giao giữa hai vương triều.",
     "year": null,
     "periodId": "per0004",
     "periodIds": [
@@ -1050,7 +1050,7 @@
     "id": "plc0006",
     "type": "place",
     "title": "Văn Miếu",
-    "summary": "Văn Miếu được khởi dựng năm 1070 dưới triều Lý Thánh Tông để thờ Khổng Tử và các bậc tiên hiền, tiên nho. Di tích nằm phía nam kinh thành Thăng Long.",
+    "summary": "Được xây dựng dưới thời Lý Thánh Tông vào năm 1070, Văn Miếu là nơi thờ Khổng Tử và các bậc tiên hiền, ghi dấu sự phát triển của nền giáo dục Đại Việt.",
     "year": null,
     "periodId": null,
     "periodIds": [
@@ -1064,7 +1064,7 @@
     "id": "plc0008",
     "type": "place",
     "title": "Sông Như Nguyệt",
-    "summary": "Sông Như Nguyệt, gắn với sông Cầu, là nơi Lý Thường Kiệt tổ chức phòng tuyến chống quân Tống năm 1077.",
+    "summary": "Gắn liền với cuộc kháng chiến chống Tống dưới thời Lý, nơi Lý Thường Kiệt xây dựng phòng tuyến và tổ chức chống trả quân xâm lược năm 1077.",
     "year": null,
     "periodId": "per0003",
     "periodIds": [
@@ -1077,7 +1077,7 @@
     "id": "plc0018",
     "type": "place",
     "title": "Đông Bộ Đầu",
-    "summary": "Đông Bộ Đầu là địa điểm quân Trần phản công quân Mông Cổ năm 1258, trong quá trình giành lại Thăng Long.",
+    "summary": "Địa danh ghi dấu cuộc phản công của quân Trần năm 1258, góp phần đánh bại cuộc xâm lược lần thứ nhất của quân Mông Cổ và giành lại kinh thành Thăng Long.",
     "year": null,
     "periodId": "per0004",
     "periodIds": [
