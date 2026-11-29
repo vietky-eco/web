@@ -120,3 +120,25 @@
   .vk-topic-section { padding-block: 3rem; }
 }
 .vk-topic-link .vk-topic-status { color: var(--vk-action); font-size: var(--vk-type-caption); font-weight: 600; }
+
+.vk-sources-main { width: min(100%, 1024px); }
+.vk-sources-breadcrumb { display: flex; gap: .75rem; color: var(--vk-text-muted); font-size: var(--vk-type-caption); }
+.vk-sources-breadcrumb a { color: inherit; }
+.vk-sources-intro { padding: clamp(3rem, 6vw, 5rem) 0; border-bottom: 1px solid var(--vk-border-strong); }
+.vk-sources-intro h1 { font-size: clamp(2.8rem, 5vw, 4.4rem); }
+.vk-sources-intro p { max-width: 55ch; margin: 1rem 0 0; color: var(--vk-text-muted); font-size: 1.05rem; }
+.vk-sources-section { padding: 2.5rem 0 3.5rem; }
+.vk-sources-main .vk-sources-heading h2, .vk-sources-main .vk-sources-guide h2 { margin-top: 0; }
+.vk-sources-heading p { margin: 0 0 1.5rem; color: var(--vk-text-muted); }
+.vk-sources-search { display: block; margin-bottom: .5rem; font-weight: 600; font-size: var(--vk-type-label); }
+.vk-sources-input { width: min(100%, 38rem); min-height: 48px; padding: .75rem 1rem; border: 1px solid var(--vk-border-strong); border-radius: var(--vk-radius-sm); background: var(--vk-panel-surface); color: var(--vk-text); font: inherit; }
+.vk-sources-input:focus-visible { outline: 2px solid var(--vk-focus); outline-offset: 3px; }
+.vk-sources-status { margin: 1.25rem 0 .5rem; color: var(--vk-text-muted); }
+.vk-sources-main .vk-sources-list { margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.vk-sources-list li { padding: 1.25rem 0; border-top: 1px solid var(--vk-border); }
+.vk-sources-list li + li { margin-top: 0; }
+.vk-sources-list h3 { margin: 0; font: 600 1.35rem/1.35 var(--vk-serif); }
+.vk-sources-list p { max-width: 70ch; margin: .4rem 0 0; color: var(--vk-text-muted); font-size: var(--vk-type-label); overflow-wrap: anywhere; }
+.vk-sources-draft { display: inline-block; margin-top: .7rem; color: var(--vk-action); font-size: var(--vk-type-caption); font-weight: 600; }
+.vk-sources-guide { padding-top: 2.5rem; border-top: 1px solid var(--vk-border-strong); }
+.vk-sources-guide p { max-width: 68ch; }
