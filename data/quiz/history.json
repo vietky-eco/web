@@ -1,0 +1,12 @@
+{
+  "id": "history-968-1288",
+  "title": "Những dấu mốc lịch sử",
+  "status": "draft",
+  "questions": [
+    { "id": "q01", "question": "Năm 968, Đinh Bộ Lĩnh đặt quốc hiệu là gì?", "options": ["Đại Cồ Việt", "Đại Việt", "Đại Nam", "Văn Lang"], "correctIndex": 0, "explanation": "Năm 968, Đinh Bộ Lĩnh lên ngôi và đặt quốc hiệu Đại Cồ Việt.", "entityId": "evt0001", "sourceIds": ["src0001"] },
+    { "id": "q02", "question": "Kinh đô của Đại Cồ Việt thời Đinh được đặt ở đâu?", "options": ["Phú Xuân", "Hoa Lư", "Cổ Loa", "Lam Kinh"], "correctIndex": 1, "explanation": "Đinh Bộ Lĩnh chọn Hoa Lư làm kinh đô.", "entityId": "evt0001", "sourceIds": ["src0001"] },
+    { "id": "q03", "question": "Ai quyết định dời đô từ Hoa Lư ra Thăng Long?", "options": ["Lê Hoàn", "Trần Thái Tông", "Lý Thái Tổ", "Đinh Tiên Hoàng"], "correctIndex": 2, "explanation": "Năm 1010, Lý Thái Tổ dời đô từ Hoa Lư ra Thăng Long.", "entityId": "evt0010", "sourceIds": ["src0004"] },
+    { "id": "q04", "question": "Việc dời đô ra Thăng Long diễn ra vào năm nào?", "options": ["968", "981", "1010", "1288"], "correctIndex": 2, "explanation": "Lý Thái Tổ dời đô ra Thăng Long năm 1010.", "entityId": "evt0010", "sourceIds": ["src0004"] },
+    { "id": "q05", "question": "Trong trận Bạch Đằng năm 1288, quân Trần đã sử dụng yếu tố nào?", "options": ["Trận địa cọc và thủy triều", "Pháo binh hiện đại", "Hạm đội tàu ngầm", "Phòng tuyến trên sa mạc"], "correctIndex": 0, "explanation": "Quân Trần kết hợp trận địa cọc, thủy triều và quân mai phục trên sông Bạch Đằng.", "entityId": "evt0009", "sourceIds": ["src0015"] }
+  ]
+}

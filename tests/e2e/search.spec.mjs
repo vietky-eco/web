@@ -5,6 +5,20 @@ const previewAbout = "/gioi-thieu?preview=1";
 const navbarInput = "#vk-search-input";
 const navbarButton = "#vk-search-form > button[type=submit]";
 
+async function readCatalog(page) {
+  return page.evaluate(async () => {
+    const response = await fetch("/data/catalog.json");
+    if (!response.ok) throw new Error("Catalog request failed: " + response.status);
+    return response.json();
+  });
+}
+
+function parseResultCount(text) {
+  const match = String(text).match(/^(\d+) kết quả$/);
+  expect(match, "Unexpected result count text: " + text).not.toBeNull();
+  return Number(match[1]);
+}
+
 async function openSearch(page, query) {
   const input = page.locator(navbarInput);
   await input.fill(query);
@@ -100,6 +114,24 @@ test("period menu supports keyboard selection and Escape", async ({ page }) => {
   await expect(list).toBeHidden();
   await expect(popup).toBeVisible();
   await expect(trigger).toBeFocused();
+});
+
+test("Search mở đúng Detail và xử lý từ khóa không dấu, vô nghĩa", async ({ page }) => {
+  const errors = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  await page.goto(previewHome);
+  const popup = await openSearch(page, "dinh bo linh");
+  const result = popup.locator('a[href$="/chuyen-su/nhan-vat/dinh-bo-linh"]');
+  await expect(result).toBeVisible();
+  await result.click();
+  await expect(page).toHaveURL("/chuyen-su/nhan-vat/dinh-bo-linh");
+  await expect(page.locator("#detail-title")).toHaveText("Đinh Bộ Lĩnh (Đinh Tiên Hoàng)");
+
+  await page.goto(previewHome);
+  const empty = await openSearch(page, "zzzz-khong-co-su-kien");
+  await expect(empty.locator(".sr-result")).toHaveCount(0);
+  await expect(empty.locator(".sr-quick-count")).toHaveText("0 kết quả");
+  expect(errors).toEqual([]);
 });
 
 test("public search lists only published records", async ({ page }) => {
@@ -199,13 +231,15 @@ test("popup updates results during Vietnamese IME composition", async ({ page })
   await page.goto(previewHome);
   const popup = await openSearch(page, "");
   const query = popup.getByRole("searchbox", { name: "Từ khóa tìm kiếm" });
-  await expect(popup.locator(".sr-quick-count")).toHaveText("32 kết quả");
+  const count = popup.locator(".sr-quick-count");
+  await expect(count).toHaveText(/^\d+ kết quả$/);
+  const fullCountText = await count.textContent();
   await query.focus();
   const session = await page.context().newCDPSession(page);
   await session.send("Input.imeSetComposition", { text: "Đinh", selectionStart: 4, selectionEnd: 4 });
   await expect(query).toHaveValue("Đinh");
   await expect(popup.locator(".sr-result-title").first()).toContainText("Đinh");
-  await expect(popup.locator(".sr-quick-count")).not.toHaveText("32 kết quả");
+  await expect(count).not.toHaveText(fullCountText);
   await expect(query).toBeFocused();
 });
 
@@ -228,7 +262,7 @@ test("navbar suggestions and full search stay on the current page until opening 
   await trigger.click();
 
   const popup = page.locator(".sr-dialog[open]");
-  await expect(popup.locator(".sr-result")).toHaveCount(3);
+  await expect(popup.locator(".sr-result")).toHaveCount(4);
   await expect(page).toHaveURL(previewAbout);
   const [toolbar, sidebar, results, panel] = await Promise.all([
     popup.locator(".sr-dialog-toolbar").boundingBox(),
@@ -248,22 +282,27 @@ test("navbar suggestions and full search stay on the current page until opening 
 
 test("opening search without a query shows the full catalog and supports filters", async ({ page }) => {
   await page.goto(previewHome);
+  const catalog = await readCatalog(page);
+  const fullCount = catalog.length;
+  const placeCount = catalog.filter(({ type }) => type === "place").length;
+  expect(fullCount).toBeGreaterThan(10);
+
   await page.locator(navbarButton).click();
   const popup = page.locator(".sr-dialog[open]");
   const count = popup.locator(".sr-quick-count");
   await expect(popup.getByRole("searchbox")).toHaveValue("");
-  await expect(count).toHaveText("32 kết quả");
-  await expect(popup.locator(".sr-result")).toHaveCount(10);
+  await expect(count).toHaveText(fullCount + " kết quả");
+  await expect(popup.locator(".sr-result")).toHaveCount(Math.min(10, fullCount));
   await popup.getByRole("button", { name: "Trang cuối", exact: true }).click();
-  await expect(popup.locator(".sr-result")).toHaveCount(2);
+  await expect(popup.locator(".sr-result")).toHaveCount(fullCount % 10 || Math.min(10, fullCount));
 
   const type = await openFilter(popup, "type");
   await type.getByRole("button", { name: "Địa danh", exact: true }).click();
-  await expect(count).toHaveText("7 kết quả");
+  await expect(count).toHaveText(placeCount + " kết quả");
   await page.reload();
-  await expect(count).toHaveText("7 kết quả");
+  await expect(count).toHaveText(placeCount + " kết quả");
   await popup.getByRole("button", { name: "Xóa hết bộ lọc", exact: true }).click();
-  await expect(count).toHaveText("32 kết quả");
+  await expect(count).toHaveText(fullCount + " kết quả");
 });
 
 test("reload restores the search popup, pagination, and filters", async ({ page }) => {
@@ -384,7 +423,7 @@ test("desktop sidebar toggles multiple content types and keeps them when collaps
   const toggle = popup.locator("#sr-filter-trigger");
   const results = popup.locator(".sr-results-scroll");
   const count = popup.locator(".sr-quick-count");
-  await expect(count).toHaveText("3 kết quả");
+  await expect(count).toHaveText("4 kết quả");
   const types = await openFilter(popup, "type");
   await expect(popup.locator(".sr-results-heading #sr-filter-trigger")).toBeVisible();
   await expect(popup.locator(".sr-sort-field .sr-select-label")).toBeHidden();
@@ -417,11 +456,11 @@ test("desktop sidebar toggles multiple content types and keeps them when collaps
   await event.click();
   await expect(count).toHaveText("1 kết quả");
   await all.click();
-  await expect(count).toHaveText("3 kết quả");
+  await expect(count).toHaveText("4 kết quả");
   await expect(all).toHaveAttribute("aria-pressed", "true");
   await place.click();
   await sidebar.getByRole("button", { name: "Đặt lại loại nội dung" }).click();
-  await expect(count).toHaveText("3 kết quả");
+  await expect(count).toHaveText("4 kết quả");
   await expect(place).toHaveAttribute("aria-pressed", "false");
 });
 
@@ -429,30 +468,41 @@ for (const width of [390, 1440]) {
   test(`all results are reachable through modal pagination at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 844 });
     await page.goto(previewHome);
+    const fullCount = (await readCatalog(page)).length;
     const input = page.locator(navbarInput);
     await expect(input).toBeVisible();
     await input.fill("Lý");
     await page.getByRole("button", { name: "Xem thêm", exact: true }).click();
 
     const popup = page.locator(".sr-dialog[open]");
+    const count = popup.locator(".sr-quick-count");
+    await expect(count).toHaveText(/^\d+ kết quả$/);
+    const queryCount = parseResultCount(await count.textContent());
+    expect(queryCount).toBeGreaterThan(10);
     await expect(popup.locator(".sr-result")).toHaveCount(10);
     const pagination = popup.getByRole("navigation", { name: "Phân trang kết quả" });
     await expect(pagination.getByRole("button", { name: "Trang 1", exact: true })).toHaveAttribute("aria-current", "page");
-    await popup.getByRole("button", { name: "Trang sau" }).click();
-    await expect(popup.locator(".sr-result")).toHaveCount(9);
-    await expect(popup.locator(".sr-quick-count")).toHaveText("19 kết quả");
-    await expect(popup.getByRole("button", { name: "Trang sau" })).toBeDisabled();
-    await expect(popup.getByRole("button", { name: "Trang trước" })).toBeFocused();
+    const nextPage = pagination.getByRole("button", { name: "Trang sau" });
+    const previousPage = pagination.getByRole("button", { name: "Trang trước" });
+    const totalPages = Math.ceil(queryCount / 10);
+    for (let pageIndex = 1; pageIndex < totalPages; pageIndex++) {
+      await nextPage.click();
+      await expect(popup.locator(".sr-result")).toHaveCount(Math.min(10, queryCount - pageIndex * 10));
+      if (pageIndex < totalPages - 1) await expect(nextPage).toBeEnabled();
+    }
+    await expect(count).toHaveText(queryCount + " kết quả");
+    await expect(nextPage).toBeDisabled();
+    await expect(previousPage).toBeFocused();
     expect(await popup.evaluate((dialog) => dialog.scrollWidth <= dialog.clientWidth)).toBe(true);
     await expect(page).toHaveURL(previewHome);
 
     const query = popup.getByRole("searchbox", { name: "Từ khóa tìm kiếm", exact: true });
     await popup.getByRole("button", { name: "Xóa từ khóa" }).click();
-    await expect(popup.locator(".sr-quick-count")).toHaveText("32 kết quả");
+    await expect(count).toHaveText(fullCount + " kết quả");
     await query.pressSequentially("bach dang");
     await expect(query).toHaveValue("bach dang");
-    await expect(popup.locator(".sr-quick-count")).toHaveText("3 kết quả");
-    await expect(popup.locator(".sr-result")).toHaveCount(3);
+    await expect(popup.locator(".sr-quick-count")).toHaveText("4 kết quả");
+    await expect(popup.locator(".sr-result")).toHaveCount(4);
     await query.press("ArrowDown");
     await expect(popup.locator(".sr-result-link").first()).toBeFocused();
     await page.keyboard.press("ArrowUp");
@@ -510,17 +560,21 @@ test("multi-select, period bounds, and snapping update results", async ({ page }
   await expect(popup.locator(".sr-result-title").first()).toHaveText("Trận Bạch Đằng (1288)");
   await expect(popup.getByRole("searchbox", { name: "Tìm địa phương" })).toHaveCount(0);
   await popup.getByRole("button", { name: "Xóa hết bộ lọc", exact: true }).click();
-  await expect(popup.locator(".sr-quick-count")).toHaveText("3 kết quả");
+  await expect(popup.locator(".sr-quick-count")).toHaveText("4 kết quả");
   await expect(sort).toHaveText("Năm giảm dần");
 
   const query = popup.getByRole("searchbox", { name: "Từ khóa tìm kiếm", exact: true });
+  const count = popup.locator(".sr-quick-count");
+  const beforeCompositionCount = await count.textContent();
   await query.evaluate((input) => {
     input.value = "Trần";
     input.dispatchEvent(new InputEvent("input", { bubbles: true, isComposing: true }));
   });
-  await expect(popup.locator(".sr-quick-count")).toHaveText("10 kết quả");
+  await expect(count).not.toHaveText(beforeCompositionCount);
+  const composingCount = await count.textContent();
+  expect(parseResultCount(composingCount)).toBeGreaterThan(0);
   await query.dispatchEvent("compositionend");
-  await expect(popup.locator(".sr-quick-count")).toHaveText("10 kết quả");
+  await expect(count).toHaveText(composingCount);
   await expect(page).toHaveURL(previewHome);
 });
 
@@ -587,7 +641,7 @@ test("catalog failure can be retried without closing the popup", async ({ page }
 
   fail = false;
   await popup.getByRole("button", { name: "Thử lại", exact: true }).click();
-  await expect(popup.locator(".sr-quick-count")).toHaveText("3 kết quả");
+  await expect(popup.locator(".sr-quick-count")).toHaveText("4 kết quả");
   await expect(
     popup.getByRole("link", { name: /Trận Bạch Đằng \(1288\)/ }),
   ).toHaveAttribute("href", /\/chi-tiet\?id=evt0009$/);

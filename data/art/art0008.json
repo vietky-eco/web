@@ -1,0 +1,70 @@
+{
+  "id": "art0008",
+  "entityId": "ppl0003",
+  "title": "Lý Công Uẩn (Lý Thái Tổ)",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0031",
+  "context": "Lý Công Uẩn là vị vua sáng lập vương triều Lý, người mở ra một kỷ nguyên phát triển ổn định lâu dài cho quốc gia độc lập từ đầu thế kỷ XI.\n\nXuất thân từ vùng Cổ Pháp (Bắc Ninh ngày nay) và trưởng thành trong môi trường Phật giáo dưới sự dìu dắt của thiền sư Vạn Hạnh, ông phục vụ trong triều đình Tiền Lê tới chức Điện tiền chỉ huy sứ trước khi được triều thần suy tôn lên ngôi vào cuối năm 1009.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Từ Điện tiền chỉ huy sứ đến người mở đầu triều Lý",
+      "body": "Cuối thời Tiền Lê, vua Lê Long Đĩnh qua đời năm 1009 khi các con còn nhỏ, khiến triều đình Hoa Lư đứng trước nguy cơ khủng hoảng kế vị.\n\nLý Công Uẩn khi đó giữ chức Điện tiền chỉ huy sứ, trực tiếp nắm lực lượng cấm quân bảo vệ kinh thành và được giới tăng lữ cùng nhiều đại thần như Đào Cam Mộc ủng hộ.\n\nĐược triều thần đồng lòng suy tôn, ông lên ngôi hoàng đế vào cuối năm 1009, đặt niên hiệu Thuận Thiên, mở đầu triều đại nhà Lý kéo dài hơn hai thế kỷ.",
+      "imageId": "img0016",
+      "imageAfterParagraph": 3
+    },
+    {
+      "id": "sec002",
+      "heading": "Chiếu dời đô và tầm nhìn về kinh thành Thăng Long",
+      "body": "Ngay năm 1010, Lý Thái Tổ nhận thấy vùng núi đá Hoa Lư vốn hợp với thế phòng thủ buổi đầu lập quốc nhưng chật hẹp, khó mở rộng cho một quốc gia đang đi vào giai đoạn xây dựng lâu dài.\n\nTrong Chiếu dời đô (Thiên đô chiếu), nhà vua phân tích lợi thế của thành Đại La: nằm ở vị trí trung tâm, đất đai rộng rãi, bằng phẳng, cao ráo và có mạng lưới sông ngòi thuận tiện giao thương bốn phương.\n\nMùa thu năm 1010, triều đình rời Hoa Lư ra Đại La. Theo ghi chép trong sử sách, khi thuyền ngự cập bến có hình ảnh rồng vàng bay lên, nên nhà vua đặt tên kinh đô mới là Thăng Long.",
+      "imageId": "img0018",
+      "imageAfterParagraph": 2
+    },
+    {
+      "id": "sec003",
+      "heading": "Xây dựng nền nếp quốc gia tại kinh đô mới",
+      "body": "Sau khi định đô ở Thăng Long, Lý Thái Tổ cho xây dựng hệ thống cung điện như điện Càn Nguyên, điện Tập Hiền, sắp đặt khu dân cư, chợ búa và củng cố bộ máy hành chính từ trung ương đến địa phương.\n\nÔng thực thi chính sách khoan hòa với dân chúng, coi trọng nông nghiệp, miễn giảm tô thuế trong một số năm đầu triều đại và khuyến khích Phật giáo đồng hành cùng việc trị nước.\n\nQuyết định dời đô và cách tổ chức vương triều của Lý Công Uẩn đã đặt nền tảng để Thăng Long trở thành trung tâm chính trị, kinh tế và văn hóa bền vững suốt nhiều thế kỷ."
+    }
+  ],
+  "sourceIds": [
+    "src0004",
+    "src0005"
+  ],
+  "references": [
+    {
+      "citation": "Trường Lương (tổng hợp, 2018). Lý Thái Tổ - người con tinh thần của Phật giáo, vị vua khai mở Thăng Long. Trung tâm Bảo tồn di sản Thăng Long – Hà Nội.",
+      "url": "https://hoangthanhthanglong.vn/ly-thai-to-nguoi-con-tinh-than-cua-phat-giao-vi-vua-khai-mo-thang-long/",
+      "locator": "Tư liệu về bối cảnh Lý Công Uẩn lên ngôi năm 1009 và cuộc dời đô ra Thăng Long năm 1010."
+    },
+    {
+      "citation": "Trần Thị Vinh (2010). Thể chế chính trị ở Việt Nam thế kỷ XI–XIII dưới thời Lý. Bảo tàng Lịch sử quốc gia.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/7063/the-che-chinh-tri-o-viet-nam-the-ky-xi-xiii-duoi-thoi-ly.html",
+      "locator": "Phần mở đầu về triều Lý từ năm 1009 và tổ chức bộ máy nhà nước."
+    },
+    {
+      "citation": "Cổng Thông tin điện tử Chính phủ. Chiếu dời đô năm 1010.",
+      "url": "https://thanglong.chinhphu.vn/english/the-royal-edict-on-the-transfer-of-the-capital-of-thang-long-in-the-year-1010-110109.htm",
+      "locator": "Văn bản và bối cảnh ban hành Thiên đô chiếu năm 1010."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Điện tiền chỉ huy sứ",
+      "description": "Chức quan chỉ huy lực lượng cấm quân bảo vệ hoàng cung."
+    },
+    {
+      "term": "Chiếu dời đô",
+      "description": "Văn bản do Lý Thái Tổ ban hành năm 1010 giải thích lý do chuyển kinh đô từ Hoa Lư ra Đại La."
+    },
+    {
+      "term": "Đại La",
+      "description": "Tên vùng thành cổ ở đồng bằng sông Hồng trước khi được đổi tên thành Thăng Long."
+    },
+    {
+      "term": "điện Càn Nguyên",
+      "description": "Chính điện đầu tiên được dựng tại trung tâm hoàng cung Thăng Long năm 1010."
+    }
+  ],
+  "editorialNotes": "Hồ sơ nhân vật Lý Công Uẩn (Lý Thái Tổ), đối chiếu src0004, src0005 và tư liệu Chiếu dời đô. Dùng tranh minh họa nhân vật img0031 làm ảnh bìa, kèm ảnh Đoan Môn img0016 và bản in Chiếu dời đô img0018."
+}

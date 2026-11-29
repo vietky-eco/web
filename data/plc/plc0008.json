@@ -5,10 +5,25 @@
   "periodIds": [
     "per0003"
   ],
-  "articleId": null,
+  "articleId": "art0019",
+  "coverImageId": "img0040",
   "status": "draft",
   "sourceIds": [
     "src0009"
+  ],
+  "related": [
+    {
+      "targetId": "evt0017",
+      "label": "Phòng tuyến Như Nguyệt (1077)"
+    },
+    {
+      "targetId": "ppl0004",
+      "label": "Lý Thường Kiệt"
+    },
+    {
+      "targetId": "plc0002",
+      "label": "Thăng Long"
+    }
   ],
   "editorialNotes": "Đối chiếu ngày 2026-11-06: BTLSQG đăng lại baodatviet.vn, Sức mạnh thủy quân qua các vương triều Đại Việt (kỳ 2); đoạn Về tài thủy chiến, năm 1077: https://baotanglichsu.vn/vi/Articles/3096/8882/suc-manh-thuy-quan-qua-cac-vuong-trieu-djai-viet-ky-2.html\nBản nháp chờ nhóm review nội dung; sourceIds đã gắn với bản ghi nguồn. Việc truy xuất được nguồn không phải phê duyệt công bố.\nKhông suy diễn tọa độ, ranh giới hiện đại hoặc đồng nhất toàn bộ kiến trúc hiện còn với niên đại khởi dựng.\nRà soát nguồn ngày 2026-11-06: src0009, đoạn phòng tuyến sông Như Nguyệt (sông Cầu) năm 1077.",
   "title": "Sông Như Nguyệt",

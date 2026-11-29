@@ -37,26 +37,44 @@
 <body id="top" class="vk-info-page">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="vk-info-main">
-    <p class="vk-info-eyebrow">VĂN HÓA</p>
-    <h1>Tín ngưỡng &amp; Tôn giáo</h1>
-    <p>Đời sống tín ngưỡng qua các thời kỳ</p>
-    <h2>Cùng chuyên mục</h2>
-    <nav aria-label="Cùng chuyên mục">
-      <ul>
-        <li><a href="/van-hoa/phong-tuc">Phong tục &amp; Tập quán</a></li>
-        <li><a href="/van-hoa/nghe-thuat">Nghệ thuật truyền thống</a></li>
-        <li><a href="/van-hoa/le-hoi">Lễ hội &amp; Đời sống</a></li>
+  <main id="main-content" class="vk-topic-main">
+    <nav class="vk-topic-breadcrumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="/kham-pha">Khám phá</a><span aria-hidden="true">/</span><span>Văn hóa</span></nav>
+    <header class="vk-topic-hero">
+      <div><h1>Tín ngưỡng &amp; Tôn giáo</h1><p class="vk-topic-lead">Tìm hiểu đời sống tinh thần qua những lớp thời gian.</p></div>
+      <p class="vk-topic-intro">Tín ngưỡng và tôn giáo là một phần của đời sống văn hóa. Những không gian thờ tự, nghi lễ và hiện vật giúp người đọc tiếp cận chủ đề này từ nhiều góc nhìn.</p>
+    </header>
+    <section class="vk-topic-section" aria-labelledby="articles-title" data-topic-category="tin-nguong">
+      <div class="vk-topic-section-heading"><h2 id="articles-title">Bài viết</h2><p>Những câu chuyện và tư liệu để bắt đầu tìm hiểu.</p></div>
+      <div class="vk-topic-links" data-topic-articles aria-live="polite"><p>Đang tải bài viết…</p></div>
+      <noscript><p>Bật JavaScript để xem danh sách bài viết.</p></noscript>
+    </section>
+    <section class="vk-topic-section" aria-labelledby="angles-title">
+      <div class="vk-topic-section-heading"><h2 id="angles-title">Những góc nhìn</h2><p>Gợi mở để tìm hiểu sâu hơn về chủ đề.</p></div>
+      <ul class="vk-topic-angles">
+          <li><h3>Không gian thờ tự</h3><p>Tìm hiểu những địa điểm gắn với sinh hoạt tín ngưỡng và tôn giáo.</p></li>
+          <li><h3>Nghi lễ &amp; cộng đồng</h3><p>Khám phá vai trò của nghi lễ trong đời sống chung.</p></li>
+          <li><h3>Dấu vết qua hiện vật</h3><p>Quan sát những tư liệu vật chất và câu chuyện được lưu giữ cùng chúng.</p></li>
       </ul>
-    </nav>
-    <p class="vk-info-note">
-      Nội dung đang được biên soạn. Các bài viết sẽ được bổ sung tại đây.
-    </p>
+    </section>
+    <section class="vk-topic-section vk-topic-discovery" aria-labelledby="discover-title">
+      <div class="vk-topic-section-heading"><h2 id="discover-title">Tiếp tục khám phá</h2><p>Mở rộng câu chuyện qua những địa điểm, hiện vật và thời kỳ liên quan.</p></div>
+      <div class="vk-topic-links">
+          <a class="vk-topic-link" href="/dau-xua/dia-danh"><span><strong>Địa danh lịch sử</strong><small>Những địa điểm gắn với câu chuyện lịch sử.</small></span><span aria-hidden="true">→</span></a>
+          <a class="vk-topic-link" href="/dau-xua/hien-vat"><span><strong>Hiện vật lịch sử</strong><small>Khám phá lịch sử qua những dấu vết vật chất.</small></span><span aria-hidden="true">→</span></a>
+          <a class="vk-topic-link" href="/chuyen-su/cac-thoi-ky"><span><strong>Các thời kỳ</strong><small>Đặt câu chuyện vào dòng chảy thời gian.</small></span><span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+    <nav class="vk-topic-siblings" aria-label="Cùng chuyên mục"><h2>Cùng chuyên mục</h2><div>
+          <a href="/van-hoa/phong-tuc">Phong tục &amp; Tập quán</a>
+          <a href="/van-hoa/nghe-thuat">Nghệ thuật truyền thống</a>
+          <a href="/van-hoa/le-hoi">Lễ hội &amp; Đời sống</a>
+    </div></nav>
   </main>
   <div class="back-to-top-anchor"></div>
   <div id="site-footer"></div>
   <div id="site-scroll-progress"></div>
   <script src="/js/components/back-to-top.js" defer></script>
   <script type="module" src="/js/core/component-loader.js?v=2"></script>
+  <script type="module" src="/js/pages/topic.js"></script>
 </body>
 </html>

@@ -1,0 +1,32 @@
+{
+  "id": "cul0005",
+  "type": "culture",
+  "categoryId": "hien-vat",
+  "title": "Đầu chim phượng đất nung thời Lý",
+  "status": "draft",
+  "summary": "Hiện vật trang trí kiến trúc bằng đất nung thời Lý khai quật tại khu vực Hoàng thành Thăng Long, thể hiện nghệ thuật tạo hình cung đình.",
+  "periodIds": [
+    "per0003"
+  ],
+  "articleId": "art0025",
+  "coverImageId": "img0020",
+  "sourceIds": [
+    "src0004",
+    "src0057"
+  ],
+  "related": [
+    {
+      "targetId": "plc0002",
+      "label": "Thăng Long"
+    },
+    {
+      "targetId": "evt0010",
+      "label": "Dời đô ra Thăng Long (1010)"
+    },
+    {
+      "targetId": "ppl0003",
+      "label": "Lý Công Uẩn (Lý Thái Tổ)"
+    }
+  ],
+  "editorialNotes": "Ảnh hiện vật tại Hoàng thành Thăng Long (src0057) kết hợp bối cảnh định đô Thăng Long (src0004)."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "img0017",
+  "title": "Tượng đài Lý Thái Tổ tại Hà Nội",
+  "status": "draft",
+  "sourceIds": [
+    "src0054"
+  ],
+  "path": "assets/img/img0017.webp",
+  "alt": "Tượng đài vua Lý Thái Tổ bằng đồng đặt tại vườn hoa gần hồ Hoàn Kiếm, Hà Nội",
+  "width": 720,
+  "height": 960,
+  "caption": "Tượng đài vua Lý Thái Tổ tại Hà Nội. Ảnh chụp hiện đại.",
+  "credit": "thalling55",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "kind": "photograph",
+  "subjectIds": [
+    "evt0010"
+  ],
+  "articleIds": [
+    "art0005"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Ảnh tượng đài hiện đại, thu nhỏ chiều cao 960px và chuyển sang WebP."
+}

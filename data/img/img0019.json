@@ -1,0 +1,25 @@
+{
+  "id": "img0019",
+  "title": "Sơ đồ kinh thành Thăng Long thời Lý",
+  "status": "draft",
+  "sourceIds": [
+    "src0056"
+  ],
+  "path": "assets/img/img0019.webp",
+  "alt": "Sơ đồ minh họa cấu trúc các vòng thành và sông ngòi quanh kinh thành Thăng Long thời Lý",
+  "width": 1280,
+  "height": 613,
+  "caption": "Sơ đồ minh họa cấu trúc kinh thành Thăng Long thời Lý.",
+  "credit": "Giakhanh2108",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "kind": "illustration",
+  "subjectIds": [
+    "evt0010"
+  ],
+  "articleIds": [
+    "art0005"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Sơ đồ minh họa, thu nhỏ chiều ngang 1280px giữ nguyên chú thích, chuyển sang WebP."
+}

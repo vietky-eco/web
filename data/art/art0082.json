@@ -1,0 +1,28 @@
+{
+  "id": "art0082",
+  "entityId": "cul0007",
+  "title": "Tết Nguyên đán: thời khắc mở đầu năm mới",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Một mốc trong lịch năm",
+      "body": "Tết Nguyên đán đánh dấu sự chuyển giao giữa năm cũ và năm mới theo âm lịch. Trong đời sống người Việt, đây là dịp nhiều gia đình chuẩn bị nhà cửa, gặp gỡ người thân và dành thời gian cho những nghi lễ tưởng nhớ tổ tiên. Thời gian chuẩn bị và cách đón Tết không giống nhau ở mọi gia đình."
+    },
+    {
+      "id": "sec002",
+      "heading": "Tất niên, giao thừa và ngày đầu năm",
+      "body": "Tư liệu của Bảo tàng Lịch sử quốc gia mô tả tất niên là dịp khép lại công việc của năm cũ; giao thừa đánh dấu ranh giới sang năm mới. Những việc như cúng gia tiên, chúc Tết và mừng tuổi thể hiện mong ước tốt lành, đồng thời tạo dịp thăm hỏi, nối lại quan hệ giữa người thân và bạn bè."
+    },
+    {
+      "id": "sec003",
+      "heading": "Một phong tục, nhiều cách thực hành",
+      "body": "Ngày Tết không phải một khuôn mẫu bất biến. Cách chuẩn bị món ăn, trang trí và thăm hỏi thay đổi theo vùng miền, hoàn cảnh và thời gian. Đọc tư liệu về Tết xưa vì thế cần chú ý người ghi chép đang nói đến cộng đồng và giai đoạn nào, thay vì xem mọi chi tiết là thông lệ chung hiện nay."
+    }
+  ],
+  "sourceIds": [
+    "src0068",
+    "src0069"
+  ],
+  "editorialNotes": "Bản thảo chờ biên tập và kiểm chứng; các nhận định giới hạn theo nguồn dẫn."
+}

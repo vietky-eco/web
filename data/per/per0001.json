@@ -1,9 +1,19 @@
 {
   "id": "per0001",
   "type": "period",
+  "capitals": [{ "placeId": "plc0001" }],
   "title": "Thời Đinh (968–980)",
   "status": "draft",
   "summary": "Vương triều Đinh được thành lập sau khi Đinh Bộ Lĩnh thống nhất đất nước năm 968; kinh đô đặt ở Hoa Lư.",
+  "articleId": "art0027",
+  "coverImageId": "img0006",
+  "personIds": ["ppl0001"],
+  "related": [
+    { "targetId": "ppl0001", "label": "Đinh Bộ Lĩnh (Đinh Tiên Hoàng)" },
+    { "targetId": "evt0001", "label": "Thống nhất đất nước, lập Đại Cồ Việt (968)" },
+    { "targetId": "plc0001", "label": "Cố đô Hoa Lư" },
+    { "targetId": "evt0002", "label": "Biến cố triều chính năm 979" }
+  ],
   "sourceIds": [
     "src0001",
     "src0002"

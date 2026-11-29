@@ -1,0 +1,32 @@
+{
+  "id": "cul0006",
+  "type": "culture",
+  "categoryId": "hien-vat",
+  "title": "Cọc gỗ trận Bạch Đằng (1288)",
+  "status": "draft",
+  "summary": "Hiện vật cọc gỗ lớn vót nhọn một đầu phát hiện từ bãi cọc hạ lưu sông Bạch Đằng, hiện trưng bày tại Bảo tàng Lịch sử Quốc gia.",
+  "periodIds": [
+    "per0004"
+  ],
+  "articleId": "art0026",
+  "coverImageId": "img0024",
+  "sourceIds": [
+    "src0015",
+    "src0061"
+  ],
+  "related": [
+    {
+      "targetId": "evt0009",
+      "label": "Trận Bạch Đằng (1288)"
+    },
+    {
+      "targetId": "ppl0006",
+      "label": "Trần Quốc Tuấn (Trần Hưng Đạo)"
+    },
+    {
+      "targetId": "plc0003",
+      "label": "Sông Bạch Đằng"
+    }
+  ],
+  "editorialNotes": "Mô tả trọng tâm hiện vật cọc gỗ bảo tàng theo src0061 và mốc năm 1288 theo src0015."
+}

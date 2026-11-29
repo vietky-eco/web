@@ -1,0 +1,54 @@
+{
+  "id": "art0017",
+  "entityId": "plc0005",
+  "title": "Thành Tây Đô",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0038",
+  "context": "Thành Tây Đô (còn gọi là Thành nhà Hồ hay thành An Tôn), tọa lạc tại vùng Vĩnh Lộc, tỉnh Thanh Hóa, là công trình kinh thành bằng đá khối độc đáo bậc nhất được xây dựng vào cuối thế kỷ XIV.\n\nĐược Hồ Quý Ly cho khởi công năm 1397 trong bối cảnh triều Trần suy yếu và trở thành kinh đô của nhà Hồ từ năm 1400, di tích này phản ánh cả tầm nhìn phòng thủ lẫn trình độ kỹ thuật xây dựng đá lớn của người Việt xưa.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Bối cảnh xây dựng năm 1397",
+      "body": "Cuối thế kỷ XIV, kinh thành Thăng Long nhiều lần chịu tổn thất trước những biến động chính trị và các cuộc tiến công từ phía Nam. Để tạo dựng một căn cứ chiến lược vững chắc hơn, năm 1397 Hồ Quý Ly quyết định cho xây dựng kinh thành mới tại động An Tôn (Thanh Hóa).\n\nCông trình được đặt tên là Tây Đô nhằm phân biệt với Thăng Long (Đông Đô), chuẩn bị cho bước chuyển quyền lực sau này."
+    },
+    {
+      "id": "sec002",
+      "heading": "Kiến trúc đá khối và quy mô phòng thủ",
+      "body": "Điểm đặc sắc nhất của Thành Tây Đô là hệ thống tường thành và bốn cổng vòm (Đông, Tây, Nam, Bắc) được ghép từ những khối đá vôi xanh nặng hàng chục tấn, đẽo gọt vuông vức và xếp khít nhau mà không cần chất kết dính.\n\nXung quanh thành có hào nước rộng, bên trong từng bố trí hệ thống cung điện, điện Hoàng Nguyên, thái miếu và đường lát đá thẳng tắp theo trục Bắc – Nam."
+    },
+    {
+      "id": "sec003",
+      "heading": "Kinh đô nhà Hồ năm 1400 và di sản thế giới",
+      "body": "Năm 1400, khi Hồ Quý Ly lên ngôi, lập triều đại nhà Hồ và đặt quốc hiệu Đại Ngu, Thành Tây Đô chính thức giữ vai trò kinh đô của đất nước trong giai đoạn 1400–1407.\n\nDù thời gian tồn tại của vương triều Hồ không dài, những bức tường đá và cổng thành Tây Đô vẫn trường tồn qua hơn sáu thế kỷ và được UNESCO ghi danh là Di sản Văn hóa Thế giới."
+    }
+  ],
+  "sourceIds": [
+    "src0016",
+    "src0017",
+    "src0032"
+  ],
+  "references": [
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Trang trưng bày Triều Hồ (1400–1407).",
+      "url": "https://baotanglichsu.vn/vi/Articles/4082/trieu-ho-1400-1407",
+      "locator": "Ghi nhận việc xây thành Tây Đô năm 1397 và kinh đô nhà Hồ năm 1400."
+    },
+    {
+      "citation": "UNESCO World Heritage Centre. Citadel of the Ho Dynasty.",
+      "url": "https://whc.unesco.org/en/list/1358/",
+      "locator": "Hồ sơ di sản về kỹ thuật ghép đá khối và giá trị kiến trúc Thành Tây Đô."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Tây Đô",
+      "description": "Tên kinh thành mới do Hồ Quý Ly xây dựng tại Thanh Hóa năm 1397, phân biệt với Đông Đô (Thăng Long)."
+    },
+    {
+      "term": "Đại Ngu",
+      "description": "Quốc hiệu của nước ta dưới triều nhà Hồ từ năm 1400 đến năm 1407."
+    }
+  ],
+  "editorialNotes": "Hồ sơ địa danh Thành Tây Đô, đối chiếu src0016, src0017, src0032; dùng tranh minh họa biên tập img0038 làm ảnh bìa."
+}

@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Tìm hiểu lịch sử và văn hóa Việt Nam qua những câu chuyện và bối cảnh." />
+  <meta name="description" content="Khám phá kho tàng lịch sử và văn hóa Đại Việt qua bốn triều đại Đinh, Tiền Lê, Lý, Trần tại Việt Ký." />
   <meta name="theme-color" content="#E1CFB8" />
   <title>Khám phá | Việt Ký</title>
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Khám phá | Việt Ký" />
-  <meta property="og:description" content="Tìm hiểu lịch sử và văn hóa Việt Nam qua những câu chuyện và bối cảnh." />
+  <meta property="og:description" content="Khám phá kho tàng lịch sử và văn hóa Đại Việt qua bốn triều đại Đinh, Tiền Lê, Lý, Trần tại Việt Ký." />
   <meta property="og:url" content="https://vietky.tdmdev.top/kham-pha" />
   <meta property="og:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
   <meta property="og:locale" content="vi_VN" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Khám phá | Việt Ký" />
-  <meta name="twitter:description" content="Tìm hiểu lịch sử và văn hóa Việt Nam qua những câu chuyện và bối cảnh." />
+  <meta name="twitter:description" content="Khám phá kho tàng lịch sử và văn hóa Đại Việt qua bốn triều đại Đinh, Tiền Lê, Lý, Trần tại Việt Ký." />
   <meta name="twitter:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
 
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
@@ -32,50 +32,42 @@
   <link rel="stylesheet" href="/css/components/footer.css" />
   <link rel="stylesheet" href="/css/components/scroll-progress.css" />
   <link rel="stylesheet" href="/css/components/back-to-top.css" />
-  <link rel="stylesheet" href="/css/pages/information.css" />
+  <link rel="stylesheet" href="/css/pages/explore.css" />
 </head>
-<body id="top" class="vk-info-page">
+<body id="top">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="vk-info-main">
-    <p class="vk-info-eyebrow">KHÁM PHÁ VIỆT KÝ</p>
-    <h1>Khám phá</h1>
-    <p>Tìm hiểu lịch sử và văn hóa Việt Nam qua những câu chuyện và bối cảnh.</p>
-    <h2 id="dau-xua">Dấu xưa</h2>
-    <nav aria-label="Danh mục Dấu xưa">
-      <ul>
-        <li><a href="/dau-xua/dia-danh">Địa danh lịch sử</a></li>
-        <li><a href="/dau-xua/di-tich">Di tích &amp; Kiến trúc</a></li>
-        <li><a href="/dau-xua/hien-vat">Hiện vật lịch sử</a></li>
-        <li><a href="/dau-xua/ban-do">Bản đồ lịch sử</a></li>
-      </ul>
-    </nav>
-    <h2 id="van-hoa">Văn hóa</h2>
-    <nav aria-label="Danh mục Văn hóa">
-      <ul>
-        <li><a href="/van-hoa/phong-tuc">Phong tục &amp; Tập quán</a></li>
-        <li><a href="/van-hoa/tin-nguong">Tín ngưỡng &amp; Tôn giáo</a></li>
-        <li><a href="/van-hoa/nghe-thuat">Nghệ thuật truyền thống</a></li>
-        <li><a href="/van-hoa/le-hoi">Lễ hội &amp; Đời sống</a></li>
-      </ul>
-    </nav>
-    <h2 id="chuyen-su">Chuyện sử</h2>
-    <nav aria-label="Danh mục Chuyện sử">
-      <ul>
-        <li><a href="/chuyen-su/dong-thoi-gian">Dòng thời gian</a></li>
-        <li><a href="/chuyen-su/cac-thoi-ky">Các thời kỳ</a></li>
-        <li><a href="/chuyen-su/su-kien">Sự kiện lịch sử</a></li>
-        <li><a href="/chuyen-su/nhan-vat">Nhân vật lịch sử</a></li>
-      </ul>
-    </nav>
-    <p class="vk-info-note">
-      Nội dung đang được biên soạn. Chọn chuyên mục để xem các danh mục hiện có.
-    </p>
+  <main id="main-content" class="explore-main">
+    <header class="explore-intro">
+      <p class="explore-label">VIỆT KÝ / KHÁM PHÁ</p>
+      <h1>Mỗi câu chuyện<br /><em>một lối bắt đầu.</em></h1>
+      <p>Đi theo dòng thời gian, hoặc chọn một chủ đề để tìm hiểu lịch sử và văn hóa Việt Nam.</p>
+      <nav class="explore-jump" aria-label="Cách khám phá"><a href="#thoi-ky">Theo thời kỳ <span aria-hidden="true">↗</span></a><a href="#chu-de">Theo chủ đề <span aria-hidden="true">↗</span></a><a href="/chuyen-su/dong-thoi-gian">Dòng thời gian <span aria-hidden="true">↗</span></a></nav>
+    </header>
+    <section class="explore-section" id="thoi-ky" aria-labelledby="period-title">
+      <div class="explore-heading"><div><p class="explore-label">THEO DÒNG LỊCH SỬ</p><h2 id="period-title">Những thời kỳ</h2></div><p>Đặt câu chuyện vào bối cảnh của từng thời đại.</p></div>
+      <div id="explore-periods" class="explore-groups" aria-live="polite"><p>Đang tải nội dung…</p></div>
+    </section>
+    <section class="explore-section explore-topics" id="chu-de" aria-labelledby="topic-title">
+      <div class="explore-heading"><div><p class="explore-label">THEO CHỦ ĐỀ</p><h2 id="topic-title">Điều bạn muốn tìm hiểu</h2></div><p>Gặp những con người, sự kiện và địa danh qua dữ liệu của Việt Ký.</p></div>
+      <div id="explore-topics" class="explore-groups" aria-live="polite"><p>Đang tải nội dung…</p></div>
+    </section>
+    <noscript><p class="explore-noscript">Bật JavaScript để xem các nhóm nội dung. Bạn vẫn có thể khám phá qua các liên kết bên dưới.</p></noscript>
+    <section class="explore-directory" aria-labelledby="directory-title"><div class="explore-directory-inner"><h2 id="directory-title">Tìm theo chuyên mục</h2>
+      <div class="explore-directory-grid">
+        <nav id="dau-xua" aria-label="Dấu xưa"><h3>Dấu xưa</h3><a href="/dau-xua/dia-danh">Địa danh lịch sử</a><a href="/dau-xua/di-tich">Di tích &amp; Kiến trúc</a><a href="/dau-xua/hien-vat">Hiện vật lịch sử</a><a href="/dau-xua/ban-do">Bản đồ lịch sử</a></nav>
+        <nav id="van-hoa" aria-label="Văn hóa"><h3>Văn hóa</h3><a href="/van-hoa/phong-tuc">Phong tục &amp; Tập quán</a><a href="/van-hoa/tin-nguong">Tín ngưỡng &amp; Tôn giáo</a><a href="/van-hoa/nghe-thuat">Nghệ thuật truyền thống</a><a href="/van-hoa/le-hoi">Lễ hội &amp; Đời sống</a></nav>
+        <nav id="chuyen-su" aria-label="Chuyện sử"><h3>Chuyện sử</h3><a href="/chuyen-su/dong-thoi-gian">Dòng thời gian</a><a href="/chuyen-su/cac-thoi-ky">Các thời kỳ</a><a href="/chuyen-su/su-kien">Sự kiện lịch sử</a><a href="/chuyen-su/nhan-vat">Nhân vật lịch sử</a></nav>
+      </div>
+    </div></section>
   </main>
+
   <div class="back-to-top-anchor"></div>
   <div id="site-footer"></div>
   <div id="site-scroll-progress"></div>
+
   <script src="/js/components/back-to-top.js" defer></script>
   <script type="module" src="/js/core/component-loader.js?v=2"></script>
+  <script type="module" src="/js/pages/explore.js?v=2"></script>
 </body>
 </html>

@@ -1,9 +1,286 @@
 [
   {
+    "id": "cul0001",
+    "type": "culture",
+    "title": "Gạch “Đại Việt quốc quân thành chuyên”",
+    "summary": "Hiện vật gạch đất nung thời Đinh – Tiền Lê thế kỷ X phát hiện tại Hoa Lư, trên thân gạch có in nổi hàng chữ Hán “Đại Việt quốc quân thành chuyên”.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [
+      "per0001",
+      "per0002"
+    ],
+    "status": "draft",
+    "articleId": "art0021",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0002",
+    "type": "culture",
+    "title": "Tiền đồng Thái Bình Hưng Bảo",
+    "summary": "Đồng tiền đúc thời Đinh, gắn với niên hiệu Thái Bình (970) dưới triều Đinh Tiên Hoàng tại kinh đô Hoa Lư.",
+    "year": null,
+    "periodId": "per0001",
+    "periodIds": [
+      "per0001"
+    ],
+    "status": "draft",
+    "articleId": "art0022",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0003",
+    "type": "culture",
+    "title": "Cột kinh Phật thời Đinh tại Hoa Lư",
+    "summary": "Hệ thống cột đá khắc kinh Phật dựng vào thời Đinh tại khu vực Cố đô Hoa Lư, phản ánh đời sống tín ngưỡng và điêu khắc đá thế kỷ X.",
+    "year": null,
+    "periodId": "per0001",
+    "periodIds": [
+      "per0001"
+    ],
+    "status": "draft",
+    "articleId": "art0023",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0004",
+    "type": "culture",
+    "title": "Bản in chữ Hán Chiếu dời đô (Thiên đô chiếu)",
+    "summary": "Trang bản in chữ Hán ghi lại văn bản Thiên đô chiếu (năm 1010) được lưu truyền trong hệ thống thư tịch và mộc bản cổ.",
+    "year": null,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "articleId": "art0024",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0005",
+    "type": "culture",
+    "title": "Đầu chim phượng đất nung thời Lý",
+    "summary": "Hiện vật trang trí kiến trúc bằng đất nung thời Lý khai quật tại khu vực Hoàng thành Thăng Long, thể hiện nghệ thuật tạo hình cung đình.",
+    "year": null,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "articleId": "art0025",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0006",
+    "type": "culture",
+    "title": "Cọc gỗ trận Bạch Đằng (1288)",
+    "summary": "Hiện vật cọc gỗ lớn vót nhọn một đầu phát hiện từ bãi cọc hạ lưu sông Bạch Đằng, hiện trưng bày tại Bảo tàng Lịch sử Quốc gia.",
+    "year": null,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "articleId": "art0026",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0007",
+    "type": "culture",
+    "title": "Tết Nguyên đán: thời khắc mở đầu năm mới",
+    "summary": "Từ tất niên đến những ngày đầu năm, Tết gắn với sinh hoạt gia đình và nhiều tập quán địa phương.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0082",
+    "categoryId": "phong-tuc"
+  },
+  {
+    "id": "cul0008",
+    "type": "culture",
+    "title": "Ngày giỗ và việc tưởng nhớ tổ tiên",
+    "summary": "Ngày giỗ là dịp nhiều gia đình tưởng nhớ người đã khuất và gặp gỡ họ hàng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0083",
+    "categoryId": "phong-tuc"
+  },
+  {
+    "id": "cul0009",
+    "type": "culture",
+    "title": "Tín ngưỡng thờ cúng Hùng Vương ở Phú Thọ",
+    "summary": "Thực hành tưởng nhớ Hùng Vương kết nối các không gian thờ tự và sinh hoạt cộng đồng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0084",
+    "categoryId": "tin-nguong"
+  },
+  {
+    "id": "cul0010",
+    "type": "culture",
+    "title": "Thực hành tín ngưỡng thờ Mẫu Tam phủ",
+    "summary": "Một truyền thống tín ngưỡng gắn với không gian thờ tự, nghi lễ và cộng đồng thực hành.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0085",
+    "categoryId": "tin-nguong"
+  },
+  {
+    "id": "cul0011",
+    "type": "culture",
+    "title": "Dân ca Quan họ Bắc Ninh",
+    "summary": "Những câu hát đối đáp tạo nên mối gắn bó giữa các cộng đồng vùng Quan họ.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0086",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0012",
+    "type": "culture",
+    "title": "Hát Xoan Phú Thọ",
+    "summary": "Hát, múa và nhịp phách cùng tạo nên một thực hành diễn xướng gắn với cộng đồng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0087",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0013",
+    "type": "culture",
+    "title": "Đờn ca tài tử Nam Bộ",
+    "summary": "Một nghệ thuật âm nhạc gắn với sinh hoạt, sự ngẫu hứng và truyền dạy giữa các thế hệ.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0088",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0014",
+    "type": "culture",
+    "title": "Ca trù: tiếng hát và không gian diễn xướng",
+    "summary": "Ca trù có nhiều hình thức gắn với thờ tự, giải trí và những cuộc hát thi.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0089",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0015",
+    "type": "culture",
+    "title": "Hội Gióng ở đền Phù Đổng và đền Sóc",
+    "summary": "Hai không gian lễ hội gắn với câu chuyện Thánh Gióng và cộng đồng thực hành.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0090",
+    "categoryId": "le-hoi"
+  },
+  {
+    "id": "cul0016",
+    "type": "culture",
+    "title": "Tết Trung thu: đêm trăng và sinh hoạt cộng đồng",
+    "summary": "Tết Trung thu gắn với ngắm trăng, đồ chơi và những cuộc vui của nhiều thế hệ.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0091",
+    "categoryId": "le-hoi"
+  },
+  {
+    "id": "cul0017",
+    "type": "culture",
+    "title": "Thành nhà Hồ: tường đá giữa cảnh quan",
+    "summary": "Di sản thành đá ở Thanh Hóa gắn với quy hoạch đô thành cuối thế kỷ XIV.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0092",
+    "categoryId": "di-tich"
+  },
+  {
+    "id": "cul0018",
+    "type": "culture",
+    "title": "Hoàng thành Thăng Long: những lớp thời gian",
+    "summary": "Các công trình và dấu tích khảo cổ giúp đọc lịch sử lâu dài của khu trung tâm Hoàng thành.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0093",
+    "categoryId": "di-tich"
+  },
+  {
+    "id": "cul0019",
+    "type": "culture",
+    "title": "Thánh địa Mỹ Sơn: đền tháp và dấu tích Champa",
+    "summary": "Quần thể đền tháp ở Quảng Nam cho thấy dấu tích kiến trúc và đời sống tôn giáo Champa.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0094",
+    "categoryId": "di-tich"
+  },
+  {
+    "id": "cul0020",
+    "type": "culture",
+    "title": "Nhã nhạc: âm nhạc trong nghi lễ cung đình",
+    "summary": "Nhã nhạc gắn với nghi lễ cung đình và hành trình gìn giữ âm nhạc qua thời gian.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0095",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0021",
+    "type": "culture",
+    "title": "Thực hành Then của người Tày, Nùng, Thái",
+    "summary": "Then kết hợp nghi lễ, lời hát và đàn tính trong đời sống tinh thần của cộng đồng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0096",
+    "categoryId": "tin-nguong"
+  },
+  {
+    "id": "cul0022",
+    "type": "culture",
+    "title": "Phố cổ Hội An: dấu vết một thương cảng",
+    "summary": "Kiến trúc và mạng lưới đường phố Hội An lưu giữ dấu vết giao lưu của một thương cảng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0097",
+    "categoryId": "di-tich"
+  },
+  {
     "id": "evt0001",
     "type": "event",
     "title": "Thống nhất đất nước, lập Đại Cồ Việt (968)",
-    "summary": "Năm 968, Đinh Bộ Lĩnh kết thúc tình trạng cát cứ, lên ngôi hoàng đế, đặt quốc hiệu Đại Cồ Việt và chọn Hoa Lư làm kinh đô.",
+    "summary": "Năm 968, Đinh Bộ Lĩnh lên ngôi hoàng đế, đặt quốc hiệu Đại Cồ Việt và chọn Hoa Lư làm kinh đô. Trước đó không lâu, đất nước vẫn còn bị chia cắt bởi những thế lực cát cứ, mỗi nơi do một thủ lĩnh nắm giữ. Từ một lực lượng được gây dựng ở Hoa Lư, Đinh Bộ Lĩnh đã làm thế nào để thống nhất đất nước và mở đầu một triều đại mới?",
     "year": 968,
     "periodId": "per0001",
     "periodIds": [
@@ -14,7 +291,7 @@
       "sortYear": 968,
       "label": "968"
     },
-    "articleId": null,
+    "articleId": "art0001",
     "placeIds": [
       "plc0001"
     ]
@@ -23,7 +300,7 @@
     "id": "evt0002",
     "type": "event",
     "title": "Biến cố cung đình nhà Đinh (979)",
-    "summary": "Năm 979, Đinh Tiên Hoàng và Đinh Liễn bị sát hại. Đinh Toàn còn nhỏ lên nối ngôi; Lê Hoàn giữ vai trò nhiếp chính trong bối cảnh triều đình biến động.",
+    "summary": "Chỉ hơn một thập kỷ sau khi Đại Cồ Việt ra đời, triều đình Hoa Lư phải đối mặt với một biến cố lớn. Đinh Tiên Hoàng và con trưởng Đinh Liễn bị sát hại, ngôi báu được truyền cho một hoàng tử mới sáu tuổi. Điều gì đã xảy ra trong những năm cuối của triều Đinh, khiến quyền lực chuyển sang tay Lê Hoàn?",
     "year": 979,
     "periodId": "per0001",
     "periodIds": [
@@ -34,7 +311,27 @@
       "sortYear": 979,
       "label": "979"
     },
-    "articleId": null,
+    "articleId": "art0002",
+    "placeIds": [
+      "plc0001"
+    ]
+  },
+  {
+    "id": "evt0003",
+    "type": "event",
+    "title": "Lê Hoàn lên ngôi (980)",
+    "summary": "Trong bối cảnh khủng hoảng kế vị và nguy cơ chiến tranh, Lê Hoàn lên ngôi, mở đầu triều Tiền Lê.",
+    "year": 980,
+    "periodId": null,
+    "periodIds": [
+      "per0001",
+      "per0002"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 980,
+      "label": "980"
+    },
     "placeIds": [
       "plc0001"
     ]
@@ -43,7 +340,7 @@
     "id": "evt0004",
     "type": "event",
     "title": "Kháng chiến chống Tống (981)",
-    "summary": "Năm 981, Lê Hoàn lãnh đạo quân Đại Cồ Việt chống cuộc tiến công của nhà Tống và giành thắng lợi, bảo vệ nền độc lập.",
+    "summary": "Vừa lên ngôi hoàng đế, Lê Hoàn đã phải đối mặt với một thử thách lớn: quân Tống chuẩn bị tiến đánh Đại Cồ Việt. Trong hoàn cảnh triều đình còn nhiều biến động, vị vua mới đã làm thế nào để bảo vệ nền độc lập mà các thế hệ trước vừa gây dựng?",
     "year": 981,
     "periodId": "per0002",
     "periodIds": [
@@ -54,10 +351,26 @@
       "sortYear": 981,
       "label": "981"
     },
-    "articleId": null,
+    "articleId": "art0004",
     "placeIds": [
       "plc0003"
     ]
+  },
+  {
+    "id": "evt0005",
+    "type": "event",
+    "title": "Cuộc tiến quân sang Champa (982)",
+    "summary": "Lê Hoàn tổ chức cuộc tiến quân sang Champa. Cần đặt sự kiện trong quan hệ ngoại giao và xung đột giữa hai quốc gia.",
+    "year": 982,
+    "periodId": "per0002",
+    "periodIds": [
+      "per0002"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 982,
+      "label": "982"
+    }
   },
   {
     "id": "evt0006",
@@ -83,7 +396,7 @@
   {
     "id": "evt0007",
     "type": "event",
-    "title": "Kháng chiến chống Mông Cổ (1258)",
+    "title": "Kháng chiến chống quân Mông Cổ (1258)",
     "summary": "Năm 1258, quân Mông Cổ tiến vào Đại Việt. Sau khi rút lui bảo toàn lực lượng, quân Trần dưới sự chỉ huy của Trần Thái Tông phản công ở Đông Bộ Đầu, buộc đối phương rút khỏi Thăng Long.",
     "year": 1258,
     "periodId": "per0004",
@@ -102,10 +415,29 @@
     ]
   },
   {
+    "id": "evt0008",
+    "type": "event",
+    "title": "Kháng chiến chống quân Nguyên (1285)",
+    "summary": "Đại Việt chống cuộc xâm lược của quân Nguyên. Đề cương gồm chuẩn bị lực lượng, rút lui chiến lược và các đợt phản công năm 1285.",
+    "year": 1285,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1285,
+      "label": "1285"
+    },
+    "placeIds": [
+      "plc0002"
+    ]
+  },
+  {
     "id": "evt0009",
     "type": "event",
     "title": "Trận Bạch Đằng (1288)",
-    "summary": "Năm 1288, quân Trần do Trần Hưng Đạo chỉ huy đánh bại đạo quân thủy Nguyên rút qua sông Bạch Đằng, sử dụng trận địa cọc kết hợp với thủy triều và quân mai phục.",
+    "summary": "Sau nhiều tháng tiến quân vào Đại Việt, quân Nguyên buộc phải tìm đường rút lui. Tuy nhiên, tại vùng cửa sông Bạch Đằng, quân dân nhà Trần đã chuẩn bị một trận đánh có ý nghĩa quyết định. Bằng cách tận dụng địa hình, thủy triều và sự phối hợp giữa các lực lượng, Trần Hưng Đạo đã góp phần kết thúc cuộc xâm lược Đại Việt lần thứ ba của nhà Nguyên.",
     "year": 1288,
     "periodId": "per0004",
     "periodIds": [
@@ -116,7 +448,7 @@
       "sortYear": 1288,
       "label": "1288"
     },
-    "articleId": null,
+    "articleId": "art0006",
     "placeIds": [
       "plc0003"
     ]
@@ -125,7 +457,7 @@
     "id": "evt0010",
     "type": "event",
     "title": "Dời đô ra Thăng Long (1010)",
-    "summary": "Năm 1010, vua Lý Thái Tổ dời đô từ Hoa Lư ra Thăng Long, mở đầu thời kỳ kinh đô đặt tại đây dưới triều Lý.",
+    "summary": "Trong hơn bốn mươi năm, Hoa Lư là nơi các triều đại đầu tiên xây dựng và bảo vệ nhà nước Đại Cồ Việt. Thế nhưng, chỉ một năm sau khi lên ngôi, Lý Thái Tổ quyết định rời kinh đô cũ để đến thành Đại La. Vì sao nhà vua lựa chọn vùng đất này làm nơi xây dựng cơ nghiệp lâu dài?",
     "year": 1010,
     "periodId": "per0003",
     "periodIds": [
@@ -136,7 +468,7 @@
       "sortYear": 1010,
       "label": "1010"
     },
-    "articleId": null,
+    "articleId": "art0005",
     "placeIds": [
       "plc0001",
       "plc0002"
@@ -197,6 +529,57 @@
     ]
   },
   {
+    "id": "evt0014",
+    "type": "event",
+    "title": "Khoa thi Nho học đầu tiên (1075)",
+    "summary": "Triều Lý Nhân Tông tổ chức khoa thi Nho học năm 1075. Đề cương tập trung vào tuyển chọn nhân tài và bước đầu của khoa cử.",
+    "year": 1075,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1075,
+      "label": "1075"
+    },
+    "placeIds": [
+      "plc0002"
+    ]
+  },
+  {
+    "id": "evt0015",
+    "type": "event",
+    "title": "Lập Quốc Tử Giám (1076)",
+    "summary": "Quốc Tử Giám được lập dưới thời Lý Nhân Tông, đánh dấu sự phát triển của thiết chế giáo dục triều đình.",
+    "year": 1076,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1076,
+      "label": "1076"
+    }
+  },
+  {
+    "id": "evt0016",
+    "type": "event",
+    "title": "Tiến công Ung – Khâm – Liêm (1075–1076)",
+    "summary": "Quân Đại Việt mở cuộc tiến công vào các căn cứ của nhà Tống ở Ung, Khâm, Liêm trong chiến tranh 1075–1077.",
+    "year": 1075,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1075,
+      "label": "1075–1076"
+    }
+  },
+  {
     "id": "evt0017",
     "type": "event",
     "title": "Phòng tuyến Như Nguyệt (1077)",
@@ -214,6 +597,156 @@
     "articleId": null,
     "placeIds": [
       "plc0008"
+    ]
+  },
+  {
+    "id": "evt0018",
+    "type": "event",
+    "title": "Lập trang Vân Đồn (1149)",
+    "summary": "Dưới thời Lý Anh Tông, triều đình lập trang Vân Đồn để tập trung hoạt động buôn bán của thuyền buôn nước ngoài.",
+    "year": 1149,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1149,
+      "label": "1149"
+    }
+  },
+  {
+    "id": "evt0019",
+    "type": "event",
+    "title": "Chuyển giao Lý – Trần (1225)",
+    "summary": "Lý Chiêu Hoàng nhường ngôi cho Trần Cảnh, mở đầu vương triều Trần. Đề cương làm rõ bối cảnh và vai trò các nhân vật.",
+    "year": 1225,
+    "periodId": null,
+    "periodIds": [
+      "per0003",
+      "per0004"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1225,
+      "label": "1225"
+    },
+    "placeIds": [
+      "plc0002"
+    ]
+  },
+  {
+    "id": "evt0020",
+    "type": "event",
+    "title": "Hội nghị Bình Than (1282)",
+    "summary": "Triều Trần tổ chức hội nghị Bình Than bàn kế sách chống Nguyên và chuẩn bị lực lượng kháng chiến.",
+    "year": 1282,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1282,
+      "label": "1282"
+    }
+  },
+  {
+    "id": "evt0021",
+    "type": "event",
+    "title": "Hội nghị Diên Hồng (trước kháng chiến 1285)",
+    "summary": "Triều Trần triệu tập các bô lão tại điện Diên Hồng để bàn việc chống Nguyên. Nội dung cần phân biệt ghi chép sử liệu và ký ức về sau.",
+    "year": null,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "evt0022",
+    "type": "event",
+    "title": "Chiến thắng Hàm Tử (1285)",
+    "summary": "Quân Trần giành thắng lợi ở Hàm Tử trong đợt phản công chống Nguyên năm 1285, gắn với vai trò Trần Nhật Duật.",
+    "year": 1285,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1285,
+      "label": "1285"
+    }
+  },
+  {
+    "id": "evt0023",
+    "type": "event",
+    "title": "Chiến thắng Chương Dương (1285)",
+    "summary": "Quân Trần giành thắng lợi ở Chương Dương trong cuộc phản công năm 1285, gắn với vai trò Trần Quang Khải.",
+    "year": 1285,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1285,
+      "label": "1285"
+    }
+  },
+  {
+    "id": "evt0024",
+    "type": "event",
+    "title": "Trận Vân Đồn (1288)",
+    "summary": "Lực lượng do Trần Khánh Dư chỉ huy đánh đoàn thuyền lương của quân Nguyên, tác động đến hậu cần cuộc xâm lược.",
+    "year": 1288,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1288,
+      "label": "1288"
+    }
+  },
+  {
+    "id": "evt0025",
+    "type": "event",
+    "title": "Phát hành tiền giấy (1396)",
+    "summary": "Triều đình cuối thời Trần phát hành tiền giấy Thông bảo hội sao trong chương trình cải cách gắn với Hồ Quý Ly.",
+    "year": 1396,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1396,
+      "label": "1396"
+    },
+    "placeIds": [
+      "plc0002"
+    ]
+  },
+  {
+    "id": "evt0026",
+    "type": "event",
+    "title": "Xây thành Tây Đô (1397)",
+    "summary": "Thành Tây Đô được xây dựng năm 1397, gắn với việc chuyển trung tâm quyền lực về Thanh Hóa cuối thời Trần.",
+    "year": 1397,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1397,
+      "label": "1397"
+    },
+    "placeIds": [
+      "plc0005"
     ]
   },
   {
@@ -237,6 +770,183 @@
     ]
   },
   {
+    "id": "evt0028",
+    "type": "event",
+    "title": "Lễ tịch điền Đọi Sơn (987)",
+    "summary": "Theo ghi chép chính sử, Lê Đại Hành cày ruộng tịch điền ở núi Đọi năm 987, thể hiện sự quan tâm của triều đình đến nông nghiệp.",
+    "year": 987,
+    "periodId": "per0002",
+    "periodIds": [
+      "per0002"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 987,
+      "label": "987"
+    }
+  },
+  {
+    "id": "evt0029",
+    "type": "event",
+    "title": "Cuộc tiến quân sang Champa (1069)",
+    "summary": "Chiến dịch thời Lý gắn với Lý Thánh Tông và Lý Thường Kiệt; đặt trong quan hệ Đại Việt – Champa, đối chiếu các biến động lãnh thổ.",
+    "year": 1069,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1069,
+      "label": "1069"
+    }
+  },
+  {
+    "id": "evt0031",
+    "type": "event",
+    "title": "Dựng chùa Diên Hựu (1049)",
+    "summary": "Triều Lý xây chùa Diên Hựu; biên soạn theo ghi chép và đối chiếu lịch sử công trình với các lần trùng tu về sau.",
+    "year": 1049,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1049,
+      "label": "1049"
+    }
+  },
+  {
+    "id": "evt0032",
+    "type": "event",
+    "title": "Dựng tháp Báo Thiên (1057)",
+    "summary": "Tháp Báo Thiên được xây dựng dưới thời Lý Thánh Tông. Các thông số về số tầng, chiều cao và vật liệu cần đối chiếu riêng.",
+    "year": 1057,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1057,
+      "label": "1057"
+    }
+  },
+  {
+    "id": "evt0033",
+    "type": "event",
+    "title": "Hôn nhân Huyền Trân – Chế Mân (1306)",
+    "summary": "Huyền Trân kết hôn với Chế Mân trong bối cảnh bang giao Đại Việt – Champa, gắn với việc chuyển giao hai châu Ô và Lý.",
+    "year": 1306,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1306,
+      "label": "1306"
+    }
+  },
+  {
+    "id": "evt0034",
+    "type": "event",
+    "title": "Quân Champa tiến vào Thăng Long (1371)",
+    "summary": "Quân Champa dưới thời Chế Bồng Nga tiến vào Thăng Long, phản ánh cuộc khủng hoảng quân sự và chính trị cuối triều Trần.",
+    "year": 1371,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1371,
+      "label": "1371"
+    },
+    "placeIds": [
+      "plc0002"
+    ]
+  },
+  {
+    "id": "evt0035",
+    "type": "event",
+    "title": "Ban hành phép hạn điền (1397)",
+    "summary": "Chính sách hạn điền được thực hiện trong các cải cách cuối thời Trần gắn với Hồ Quý Ly. Đánh giá tác động cần phân biệt chủ trương và kết quả.",
+    "year": 1397,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1397,
+      "label": "1397"
+    }
+  },
+  {
+    "id": "evt0036",
+    "type": "event",
+    "title": "Hịch tướng sĩ trong chuẩn bị kháng chiến chống Nguyên",
+    "summary": "Tác phẩm được sử dụng để bàn về trách nhiệm của tướng sĩ và ý thức bảo vệ quốc gia trong bối cảnh chống Nguyên.",
+    "year": null,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft"
+  },
+  {
+    "id": "evt0037",
+    "type": "event",
+    "title": "Khủng hoảng kế vị Tiền Lê (1005)",
+    "summary": "Sau khi Lê Đại Hành qua đời, các hoàng tử tranh ngôi; Lê Long Việt và Lê Long Đĩnh gắn với chuỗi chuyển giao quyền lực này.",
+    "year": 1005,
+    "periodId": "per0002",
+    "periodIds": [
+      "per0002"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1005,
+      "label": "1005"
+    },
+    "placeIds": [
+      "plc0001"
+    ]
+  },
+  {
+    "id": "evt0038",
+    "type": "event",
+    "title": "Lý Huệ Tông nhường ngôi cho Lý Chiêu Hoàng (1224)",
+    "summary": "Lý Chiêu Hoàng lên ngôi trong bối cảnh suy yếu cuối triều Lý, trước cuộc chuyển giao sang nhà Trần.",
+    "year": 1224,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "time": {
+      "sortYear": 1224,
+      "label": "1224"
+    },
+    "placeIds": [
+      "plc0002"
+    ]
+  },
+  {
+    "id": "evt0039",
+    "type": "event",
+    "title": "Trần Nhân Tông tu hành và sự hình thành Trúc Lâm",
+    "summary": "Trần Nhân Tông gắn với đời sống tu hành tại Yên Tử và sự phát triển truyền thống Trúc Lâm cuối thế kỷ XIII – đầu XIV.",
+    "year": null,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft"
+  },
+  {
     "id": "per0001",
     "type": "period",
     "title": "Thời Đinh (968–980)",
@@ -244,7 +954,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0027"
   },
   {
     "id": "per0002",
@@ -254,7 +965,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0028"
   },
   {
     "id": "per0003",
@@ -264,7 +976,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0029"
   },
   {
     "id": "per0004",
@@ -274,7 +987,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0030"
   },
   {
     "id": "plc0001",
@@ -289,7 +1003,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0081"
   },
   {
     "id": "plc0002",
@@ -303,7 +1017,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0015"
   },
   {
     "id": "plc0003",
@@ -317,7 +1031,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0016"
   },
   {
     "id": "plc0005",
@@ -330,7 +1044,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0017"
   },
   {
     "id": "plc0006",
@@ -344,7 +1058,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0018"
   },
   {
     "id": "plc0008",
@@ -357,7 +1071,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0019"
   },
   {
     "id": "plc0018",
@@ -370,7 +1084,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0020"
   },
   {
     "id": "ppl0001",
@@ -383,7 +1097,7 @@
       "per0001"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0003"
   },
   {
     "id": "ppl0002",
@@ -397,7 +1111,7 @@
       "per0002"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0007"
   },
   {
     "id": "ppl0003",
@@ -411,7 +1125,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0008"
   },
   {
     "id": "ppl0004",
@@ -424,7 +1138,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0009"
   },
   {
     "id": "ppl0005",
@@ -437,7 +1151,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0010"
   },
   {
     "id": "ppl0006",
@@ -450,7 +1164,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0011"
   },
   {
     "id": "ppl0015",
@@ -463,7 +1177,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0012"
   },
   {
     "id": "ppl0016",
@@ -476,7 +1190,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0013"
   },
   {
     "id": "ppl0030",
@@ -489,6 +1203,6 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0014"
   }
 ]

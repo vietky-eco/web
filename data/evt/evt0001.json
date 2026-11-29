@@ -3,7 +3,7 @@
   "type": "event",
   "title": "Thống nhất đất nước, lập Đại Cồ Việt (968)",
   "status": "draft",
-  "summary": "Năm 968, Đinh Bộ Lĩnh kết thúc tình trạng cát cứ, lên ngôi hoàng đế, đặt quốc hiệu Đại Cồ Việt và chọn Hoa Lư làm kinh đô.",
+  "summary": "Năm 968, Đinh Bộ Lĩnh lên ngôi hoàng đế, đặt quốc hiệu Đại Cồ Việt và chọn Hoa Lư làm kinh đô. Trước đó không lâu, đất nước vẫn còn bị chia cắt bởi những thế lực cát cứ, mỗi nơi do một thủ lĩnh nắm giữ. Từ một lực lượng được gây dựng ở Hoa Lư, Đinh Bộ Lĩnh đã làm thế nào để thống nhất đất nước và mở đầu một triều đại mới?",
   "time": {
     "sortYear": 968,
     "label": "968"
@@ -11,7 +11,7 @@
   "periodIds": [
     "per0001"
   ],
-  "articleId": null,
+  "articleId": "art0001",
   "sourceIds": [
     "src0001"
   ],
@@ -19,6 +19,10 @@
     {
       "targetId": "evt0002",
       "label": "Biến cố kế vị cuối thời Đinh"
+    },
+    {
+      "targetId": "plc0001",
+      "label": "Tìm hiểu thêm về kinh đô Hoa Lư"
     }
   ],
   "personIds": [
@@ -27,5 +31,6 @@
   "placeIds": [
     "plc0001"
   ],
-  "editorialNotes": "Đối chiếu ngày 2026-11-06: BTLSQG, Nhà Đinh với sự nghiệp thống nhất đất nước; đoạn mở đầu về năm 968, Đinh Bộ Lĩnh và Hoa Lư: https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html\nBản nháp chờ nhóm review nội dung; chuẩn hóa bản ghi Source/sourceIds trong IE104-64. Không coi ghi chú này là phê duyệt công bố."
+  "editorialNotes": "Đối chiếu ngày 2026-11-06: BTLSQG, Nhà Đinh với sự nghiệp thống nhất đất nước; đoạn mở đầu về năm 968, Đinh Bộ Lĩnh và Hoa Lư: https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html\nBản nháp chờ nhóm review nội dung; chuẩn hóa bản ghi Source/sourceIds trong IE104-64. Không coi ghi chú này là phê duyệt công bố.\n\n=== Bản ghi kế hoạch từ tab Sự kiện (evt) ===\nDòng workbook: 6\nNgười phụ trách: Chưa phân công\nTrạng thái trong bảng: Chưa viết\nNội dung chính trong bảng: Đinh Bộ Lĩnh kết thúc cục diện cát cứ, xưng hoàng đế, đặt quốc hiệu Đại Cồ Việt và đóng đô ở Hoa Lư.\nGhi chú gốc trong bảng:\nHồ sơ: Có nguồn tham khảo, chờ duyệt.\nẢnh đại diện: img0002. Dùng img0025 khi chưa có tệp.\nThời kỳ: per0001\nNhân vật: ppl0001\nĐịa danh: plc0001\nBài: art0001, art0005, art0010, art0017, art0076\nTimeline: tml0002, tml0004, tml0009\nẢnh: img0002\nBản đồ: map0011\nNguồn: src0001\nTham chiếu ngược: sty0005.",
+  "coverImageId": "img0006"
 }

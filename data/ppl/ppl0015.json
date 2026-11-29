@@ -5,10 +5,30 @@
   "periodIds": [
     "per0003"
   ],
-  "articleId": null,
+  "articleId": "art0012",
+  "avatarImageId": "img0032",
+  "coverImageId": "img0032",
   "status": "draft",
   "sourceIds": [
     "src0005"
+  ],
+  "related": [
+    {
+      "targetId": "evt0011",
+      "label": "Ban hành Hình thư (1042)"
+    },
+    {
+      "targetId": "evt0031",
+      "label": "Dựng chùa Diên Hựu (1049)"
+    },
+    {
+      "targetId": "ppl0003",
+      "label": "Lý Công Uẩn (Lý Thái Tổ)"
+    },
+    {
+      "targetId": "plc0002",
+      "label": "Thăng Long"
+    }
   ],
   "editorialNotes": "Đối chiếu ngày 2026-11-06: BTLSQG, Thể chế chính trị ở Việt Nam thế kỷ XI–XIII dưới thời Lý; mở đầu về 1009/Hoa Lư và phần pháp chế về Hình thư 1042: https://baotanglichsu.vn/VI/Articles/3096/7063/the-che-chinh-tri-o-viet-nam-the-ky-xi-xiii-duoi-thoi-ly.html\nBản nháp chờ nhóm review nội dung; sourceIds đã gắn với bản ghi nguồn. Việc truy xuất được nguồn không phải phê duyệt công bố.\nKhông tự thêm ngày sinh, ngày mất hoặc quan hệ gia đình ngoài nội dung đã đối chiếu.\nRà soát nguồn ngày 2026-11-06: src0005, phần pháp chế về Lý Thái Tông và Hình thư năm 1042.",
   "title": "Lý Thái Tông",

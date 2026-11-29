@@ -5,10 +5,27 @@
   "periodIds": [
     "per0001"
   ],
-  "articleId": null,
+  "articleId": "art0003",
+  "avatarImageId": "img0029",
+  "coverImageId": "img0029",
   "status": "draft",
   "sourceIds": [
-    "src0001"
+    "src0001",
+    "src0002"
+  ],
+  "related": [
+    {
+      "targetId": "evt0001",
+      "label": "Thống nhất đất nước, lập Đại Cồ Việt (968)"
+    },
+    {
+      "targetId": "evt0002",
+      "label": "Biến cố cung đình nhà Đinh (979)"
+    },
+    {
+      "targetId": "plc0001",
+      "label": "Kinh đô Hoa Lư"
+    }
   ],
   "editorialNotes": "Đối chiếu ngày 2026-11-06: BTLSQG, Nhà Đinh với sự nghiệp thống nhất đất nước; đoạn mở đầu về năm 968, Đinh Bộ Lĩnh và Hoa Lư: https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html\nBản nháp chờ nhóm review nội dung; chuẩn hóa bản ghi Source/sourceIds trong IE104-64. Không coi ghi chú này là phê duyệt công bố.\nKhông tự thêm ngày sinh, ngày mất hoặc quan hệ gia đình ngoài nội dung đã đối chiếu.",
   "title": "Đinh Bộ Lĩnh (Đinh Tiên Hoàng)",
