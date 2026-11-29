@@ -37,21 +37,25 @@
 <body id="top" class="vk-info-page">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="vk-info-main">
-    <p class="vk-info-eyebrow">TƯ LIỆU &amp; THAM KHẢO</p>
-    <h1>Nguồn tư liệu</h1>
-    <p>Nguồn tham khảo giúp người đọc tìm hiểu thêm và đối chiếu thông tin trong các sự kiện, câu chuyện và hồ sơ nhân vật trên Việt Ký.</p>
-    <section aria-labelledby="source-list-title">
-      <h2 id="source-list-title">Danh mục tham khảo</h2>
-      <p class="vk-info-note">Danh mục nguồn đang được biên soạn. Hiện chưa có tài liệu tham khảo được công bố tại đây.</p>
+  <main id="main-content" class="vk-info-main vk-sources-main">
+    <nav class="vk-sources-breadcrumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><span>Nguồn tư liệu</span></nav>
+    <header class="vk-sources-intro">
+      <h1>Nguồn tư liệu</h1>
+      <p>Những tài liệu giúp bạn đối chiếu thông tin và tiếp tục tìm hiểu câu chuyện đằng sau mỗi bài viết.</p>
+    </header>
+    <section aria-labelledby="source-list-title" class="vk-sources-section">
+      <div class="vk-sources-heading"><div><h2 id="source-list-title">Danh mục tham khảo</h2><p>Tìm theo tên tài liệu, tác giả hoặc cơ quan công bố.</p></div></div>
+      <label class="vk-sources-search" for="source-query">Tìm nguồn tư liệu</label>
+      <input id="source-query" class="vk-sources-input" type="search" placeholder="Ví dụ: Bảo tàng Lịch sử quốc gia" autocomplete="off" disabled />
+      <p id="source-status" class="vk-sources-status" role="status" aria-live="polite">Đang tải danh mục nguồn…</p>
+      <div id="source-preview"></div>
+      <ul id="source-list" class="vk-sources-list"></ul>
+      <noscript><p>Bật JavaScript để tìm và xem danh mục nguồn.</p></noscript>
     </section>
-    <section aria-labelledby="source-guide-title">
-      <h2 id="source-guide-title">Thông tin cần có cho mỗi nguồn</h2>
-      <ul>
-        <li>Tên tài liệu, tác giả hoặc cơ quan công bố và năm xuất bản nếu có.</li>
-        <li>Đường dẫn đến bản gốc; số trang hoặc mục được trích dẫn khi cần.</li>
-        <li>Với hình ảnh: xuất xứ, người sở hữu và thông tin quyền sử dụng nếu có.</li>
-      </ul>
+    <section aria-labelledby="source-guide-title" class="vk-sources-guide">
+      <h2 id="source-guide-title">Đọc nguồn như thế nào?</h2>
+      <p>Mỗi mục cung cấp tên tài liệu, tác giả hoặc cơ quan công bố, cùng đường dẫn hoặc vị trí tra cứu khi có. Bạn có thể mở nguồn gốc để tìm thêm bối cảnh và đối chiếu nhận định.</p>
+      <p>Với hình ảnh, hãy kiểm tra xuất xứ và quyền sử dụng trong thông tin của từng tài nguyên. Việc có tên trong danh mục không thay thế việc đọc và đánh giá nguồn gốc.</p>
     </section>
   </main>
   <div class="back-to-top-anchor"></div>
@@ -59,6 +63,7 @@
   <div id="site-scroll-progress"></div>
   <script src="/js/components/back-to-top.js" defer></script>
   <script type="module" src="/js/core/component-loader.js?v=2"></script>
+  <script type="module" src="/js/pages/sources.js"></script>
 
 </body>
 </html>
