@@ -2,7 +2,7 @@
   "id": "art0033",
   "entityId": "evt0017",
   "title": "Phòng tuyến Như Nguyệt (1077)",
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "sec001",
@@ -23,5 +23,5 @@
   "sourceIds": [
     "src0009"
   ],
-  "editorialNotes": "Bản thảo đối chiếu nguồn dẫn; cần biên tập và kiểm chứng thêm trước khi xuất bản."
+  "editorialNotes": "Đã đối chiếu nội dung với các nguồn dẫn ngày 2026-11-29."
 }

@@ -2,7 +2,7 @@
   "id": "art0064",
   "entityId": "evt0024",
   "title": "Trận Vân Đồn (1288)",
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "sec001",
@@ -12,7 +12,7 @@
     {
       "id": "sec002",
       "heading": "Tác động đến hậu cần",
-      "body": "Theo bài viết kỷ niệm chiến thắng năm 1288 của bảo tàng, lực lượng Trần Khánh Dư bố trí đón đánh đoàn thuyền chở lương ở Vân Đồn. Việc mất nguồn tiếp tế tạo thêm khó khăn cho quân Nguyên.\n\nCác bài viết có thể đưa ra những con số khác nhau về thuyền và lương thực. Bài này không chọn một con số khi chưa có đối chiếu sâu hơn giữa các nguồn."
+      "body": "Theo bài viết kỷ niệm chiến thắng năm 1288 của bảo tàng, lực lượng Trần Khánh Dư bố trí đón đánh đoàn thuyền chở lương ở Vân Đồn. Việc mất nguồn tiếp tế tạo thêm khó khăn cho quân Nguyên.\n\nCác bài viết có thể đưa ra những con số khác nhau về thuyền và lương thực. Bài này không chọn một con số khi chưa có đối chiếu sâu hơn giữa các nguồn.\n\nMột bài tổng thuật đặt trận đánh vào tháng Chạp âm lịch, quy đổi sang đầu năm 1288. Mốc năm ở đây theo dương lịch."
     },
     {
       "id": "sec003",
@@ -21,9 +21,11 @@
     }
   ],
   "sourceIds": [
-    "src0015"
+    "src0015",
+    "src0012",
+    "src0131"
   ],
-  "editorialNotes": "Bản thảo đối chiếu nguồn dẫn; cần biên tập và kiểm chứng thêm trước khi xuất bản.",
+  "editorialNotes": "Đã đối chiếu nội dung với các nguồn dẫn ngày 2026-11-29.",
   "references": [
     {
       "citation": "Bảo tàng Lịch sử quốc gia. Danh tướng trận hải chiến Vân Đồn.",

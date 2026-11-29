@@ -64,8 +64,16 @@ test("trang thường hiển thị timeline mặc định trên localhost và t�
   await page.goto(`${timelinePath}?preview=0`);
   await expect(page.locator(".period-scroll")).toBeVisible();
   await expect(page.locator('[data-event-id="evt0009"]')).toBeVisible();
-  await expect(page.locator('[data-event-id="evt0025"]')).toHaveCount(0);
-  await expect(page.locator(".tl-card-media img")).toHaveCount(0);
+  await expect(page.locator('[data-event-id="evt0025"]')).toBeVisible();
+  await expect(page.locator('[data-event-id="evt0035"]')).toHaveCount(0);
+  await expect(page.locator('[data-event-id="evt0009"] img')).toHaveCount(0);
+  const citadel = page.locator('[data-event-id="evt0026"]');
+  await expect(citadel.locator("img")).toHaveAttribute("src", "/assets/img/img0038.webp");
+  await expect(citadel.getByText("Ảnh: Loi Nguyen Duc · CC BY 2.0")).toBeVisible();
+  await citadel.locator("a").click();
+  await expect(page.locator("#detail-cover figcaption a", { hasText: "CC BY 2.0" }))
+    .toHaveAttribute("href", "https://creativecommons.org/licenses/by/2.0/");
+  await expect(page.locator(".vk-detail-draft-notice")).toHaveCount(0);
 });
 
 test("đổi từ kỳ trống sang kỳ có sự kiện phục hồi danh sách", async ({ page }) => {

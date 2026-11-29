@@ -132,6 +132,12 @@ export function renderTimeline(container, events, imagesById = new Map(), pathsB
       img.loading = index < 6 ? "eager" : "lazy";
       img.decoding = "async";
       figure.append(img);
+      if (mediaRecord.licenseUrl && mediaRecord.credit && mediaRecord.license) {
+        copy.append(timelineNode(
+          document, "small", "tl-card-description",
+          `Ảnh: ${mediaRecord.credit} · ${mediaRecord.license}`,
+        ));
+      }
       card.classList.add("tl-card--has-media");
       card.append(copy, figure);
     } else {

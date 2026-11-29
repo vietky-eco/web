@@ -2,7 +2,7 @@
   "id": "art0058",
   "entityId": "evt0022",
   "title": "Chiến thắng Hàm Tử (1285)",
-  "status": "draft",
+  "status": "published",
   "sections": [
     {
       "id": "sec001",
@@ -23,5 +23,5 @@
   "sourceIds": [
     "src0013"
   ],
-  "editorialNotes": "Bản thảo đối chiếu nguồn dẫn; cần biên tập và kiểm chứng thêm trước khi xuất bản."
+  "editorialNotes": "Đã đối chiếu nội dung với các nguồn dẫn ngày 2026-11-29."
 }
