@@ -1,4 +1,3 @@
-
 {
   "cleanUrls": true,
   "trailingSlash": false,
@@ -62,6 +61,10 @@
     {
       "source": "/chuyen-muc",
       "destination": "/pages/category"
+    },
+    {
+      "source": "/cau-chuyen",
+      "destination": "/pages/story"
     },
     {
       "source": "/chi-tiet",

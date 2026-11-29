@@ -5,6 +5,7 @@ import {
   loadSlugIndex,
 } from "../core/detail-routes.js";
 import { renderArticle } from "../engine/article-renderer.js";
+import { renderStoryLinks } from "../components/story-links.js";
 import { initArticleContents } from "../components/article-contents.js";
 import { initArticleGlossary } from "../components/article-glossary.js";
 import { initArticleAudio, isValidArticleAudio } from "../components/article-audio.js";
@@ -296,6 +297,7 @@ async function initDetail() {
       entity.title;
     articleElement.hidden = false;
     document.getElementById("detail-back").hidden = false;
+    renderStoryLinks(articleElement, entity, article);
     initArticleContents(articleElement);
     if (article?.glossary?.length) {
       articleElement.classList.add("vk-detail-article--glossary");
