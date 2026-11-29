@@ -1,0 +1,34 @@
+{
+  "id": "art0051",
+  "entityId": "evt0003",
+  "title": "Lê Hoàn lên ngôi (980)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Biến động tại Hoa Lư",
+      "body": "Năm 979, Đinh Tiên Hoàng và Đinh Liễn bị sát hại; Đinh Toàn còn nhỏ lên kế vị. Bài viết về Lê Đại Hành do Bảo tàng Lịch sử quốc gia đăng lại cho biết Lê Hoàn giữ vai trò nhiếp chính trong bối cảnh triều đình có tranh chấp quyền lực.\n\nCùng thời gian đó, nhà Tống chuẩn bị tiến đánh Đại Cồ Việt. Tình hình kế vị và nguy cơ chiến tranh tạo nên bối cảnh của việc chuyển ngôi sau đó."
+    },
+    {
+      "id": "sec002",
+      "heading": "Lê Hoàn được tôn lên ngôi",
+      "body": "Theo nguồn được dẫn, Thái hậu Dương Vân Nga cùng các tướng lĩnh và triều thần tôn Lê Hoàn lên làm vua. Ông là người mở đầu triều Tiền Lê; cách gọi này giúp phân biệt với nhà Lê về sau.\n\nNguồn của Ủy ban Nhà nước về người Việt Nam ở nước ngoài ghi mốc lên ngôi là năm 980. Sự kiện chuyển quyền diễn ra sau biến cố năm 979, không phải cùng một thời điểm."
+    },
+    {
+      "id": "sec003",
+      "heading": "Một triều đại trước thử thách",
+      "body": "Đầu năm 981, quân Tống tiến đánh Đại Cồ Việt; Lê Hoàn lãnh đạo cuộc kháng chiến. Bài về việc lên ngôi vì vậy có liên hệ với sự kiện năm 981 nhưng không thay thế câu chuyện về cuộc chiến ấy.\n\nNhững lời đối thoại hoặc động cơ cụ thể được kể trong các tác phẩm về sau cần được phân biệt với thông tin có thể đối chiếu trong sử liệu."
+    }
+  ],
+  "sourceIds": [
+    "src0002"
+  ],
+  "editorialNotes": "Bản thảo theo nguồn dẫn; cần nhóm biên tập rà soát trước khi xuất bản.",
+  "references": [
+    {
+      "citation": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài. Thế thứ các triều đại trong buổi đầu kỷ nguyên độc lập.",
+      "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+      "locator": "Phần về nhà Đinh và Tiền Lê."
+    }
+  ]
+}

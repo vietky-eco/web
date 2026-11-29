@@ -1,0 +1,28 @@
+{
+  "id": "art0052",
+  "entityId": "evt0006",
+  "title": "Lý Công Uẩn lên ngôi (1009)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Từ cuối Tiền Lê đến đầu triều Lý",
+      "body": "Năm 1009, sau khi Lê Long Đĩnh qua đời, Lý Công Uẩn lên ngôi tại Hoa Lư. Nghiên cứu về thể chế thời Lý do Bảo tàng Lịch sử quốc gia đăng tải lấy mốc này để mở đầu phần trình bày về triều Lý.\n\nSự kiện đánh dấu chuyển giao quyền lực từ Tiền Lê sang Lý. Việc thay đổi triều đại cần được nhìn trong bối cảnh triều đình đương thời, không chỉ qua một tên vua."
+    },
+    {
+      "id": "sec002",
+      "heading": "Lý Công Uẩn và triều đình mới",
+      "body": "Khi lên ngôi, Lý Công Uẩn trở thành Lý Thái Tổ, vị vua mở đầu triều Lý. Những thông tin về thân thế, vai trò trước khi lên ngôi và các nhân vật liên quan được ghi lại trong nhiều loại tư liệu.\n\nĐọc các nguồn cạnh nhau giúp phân biệt điều được ghi chép với những chi tiết mang tính truyền thuyết hoặc diễn giải về sau."
+    },
+    {
+      "id": "sec003",
+      "heading": "Một năm trước cuộc dời đô",
+      "body": "Lý Thái Tổ lên ngôi tại Hoa Lư năm 1009; quyết định chuyển kinh đô ra Đại La gắn với năm 1010. Hai mốc gần nhau nhưng là hai sự kiện khác nhau.\n\nBài về cuộc dời đô cho phép tìm hiểu tiếp vì sao Đại La được lựa chọn và cách Thăng Long trở thành trung tâm triều đình."
+    }
+  ],
+  "sourceIds": [
+    "src0004",
+    "src0005"
+  ],
+  "editorialNotes": "Bản thảo theo nguồn dẫn; cần nhóm biên tập rà soát trước khi xuất bản."
+}
