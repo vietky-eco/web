@@ -145,7 +145,7 @@ async function init() {
     const loadedImages = await Promise.all(
       imageIds.map(async id => [id, await loadContent(id).catch(() => null)]),
     );
-    imagesById = new Map(loadedImages.filter(([, img]) => Boolean(img?.path)));
+    imagesById = new Map(loadedImages.filter(([, img]) => Boolean(img?.path) && visible(img)));
     if (periods.length > slots) {
       for (const period of periods) {
         const dot = document.createElement("span");

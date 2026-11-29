@@ -38,7 +38,7 @@ export async function initTimeline() {
     const loadedImages = await Promise.all(
       imageIds.map(async id => [id, await loadContent(id).catch(() => null)]),
     );
-    const imagesById = new Map(loadedImages.filter(([, img]) => Boolean(img?.path)));
+    const imagesById = new Map(loadedImages.filter(([, img]) => Boolean(img?.path) && (preview || img.status === "published")));
     renderTimeline(container, visible, imagesById, pathsById);
     if (!preview && !visible.length) {
       container.querySelector("[data-timeline-empty]").textContent = "Chưa có sự kiện được công bố.";
