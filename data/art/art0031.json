@@ -1,0 +1,27 @@
+{
+  "id": "art0031",
+  "entityId": "evt0011",
+  "title": "Ban hành Hình thư (1042)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Hình thư ra đời",
+      "body": "Năm 1042, dưới triều Lý Thái Tông, triều đình cho biên soạn và ban hành Hình thư. Nghiên cứu về thể chế thời Lý được Bảo tàng Lịch sử quốc gia đăng tải nêu đây là một mốc trong việc tổ chức pháp chế của triều đình.\n\nĐể hiểu sự kiện, cần đặt nó trong bối cảnh nhà Lý xây dựng bộ máy cai trị và giải quyết những việc xét xử, quản lý trong nước."
+    },
+    {
+      "id": "sec002",
+      "heading": "Một bộ luật trong lịch sử",
+      "body": "Việc biên soạn quy định thành sách gắn với nhu cầu làm rõ căn cứ xét xử. Hình thư vì vậy thường được nhắc đến khi tìm hiểu quá trình hình thành pháp luật thành văn thời quân chủ.\n\nKhông nên suy từ tên gọi một bộ sách rằng mọi quy định đều được áp dụng giống nhau trong mọi thời điểm hay địa phương; điều đó cần tư liệu cụ thể hơn."
+    },
+    {
+      "id": "sec003",
+      "heading": "Giới hạn của nguồn còn lại",
+      "body": "Hình thư không còn nguyên văn để đọc như một bộ luật hoàn chỉnh. Những điều ta biết phải dựa vào ghi chép và nghiên cứu về sau, với phạm vi thông tin không giống một bản gốc đầy đủ.\n\nBài này không phục dựng các điều khoản hoặc trình bày những quy định trong nguồn khác như nguyên văn Hình thư. Người đọc có thể mở nghiên cứu được dẫn để xem cách tác giả trình bày mốc năm 1042."
+    }
+  ],
+  "sourceIds": [
+    "src0005"
+  ],
+  "editorialNotes": "Bản thảo dựa trên nguồn dẫn; chờ biên tập và kiểm chứng trước khi công bố."
+}
