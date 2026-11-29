@@ -1,0 +1,61 @@
+{
+  "id": "art0030",
+  "entityId": "per0004",
+  "title": "Hồ sơ triều đại: Thời Trần (1225–1400)",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0024",
+  "context": "Trần Cảnh lên ngôi, mở đầu vương triều Trần. Triều đại này gắn với ba cuộc kháng chiến chống quân Mông – Nguyên và sự phát triển của văn hóa Đại Việt.",
+  "contextImageId": "img0035",
+  "contextImageAfterParagraph": 1,
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Củng cố vương triều và chế độ Thái thượng hoàng",
+      "body": "Triều Trần đặt ra thông lệ truyền ngôi sớm để vua cha làm Thái thượng hoàng cùng nhiếp chính, nhờ đó rèn luyện vị quân chủ kế vị và giữ sự ổn định triều chính suốt nhiều thế hệ.\n\nTriều đình tổ chức lại hành chính, đắp đê quai vạc bảo vệ nông nghiệp đồng bằng Bắc Bộ và phát triển lực lượng quân sự theo mô hình “ngụ binh ư nông”.",
+      "imageId": "img0016",
+      "imageAfterParagraph": 2
+    },
+    {
+      "id": "sec002",
+      "heading": "Ba lần đại thắng quân Mông – Nguyên (1258, 1285, 1288)",
+      "body": "Năm 1258, quân dân nhà Trần chủ động rút khỏi Thăng Long thực hiện kế “vườn không nhà trống”, sau đó phản công giành thắng lợi vang dội tại bến Đông Bộ Đầu.\n\nĐến hai cuộc kháng chiến năm 1285 và 1288, dưới sự thống lĩnh của Hưng Đạo Đại vương Trần Quốc Tuấn cùng ý chí đồng lòng từ hội nghị Bình Than, Diên Hồng và Hịch tướng sĩ, quân Trần liên tiếp lập công ở Hàm Tử, Chương Dương, Vân Đồn rồi nhấn chìm đoàn chiến thuyền Ô Mã Nhi trên sông Bạch Đằng bằng trận địa cọc gỗ năm 1288.",
+      "imageId": "img0021",
+      "imageAfterParagraph": 2
+    },
+    {
+      "id": "sec003",
+      "heading": "Văn hóa Đông A và chữ Nôm, Thiền phái Trúc Lâm",
+      "body": "Sau chiến tranh, văn hóa Đại Việt dưới thời Trần phát triển đậm bản sắc dân tộc với sự ra đời của Thiền phái Trúc Lâm Yên Tử do Phật hoàng Trần Nhân Tông sáng lập, cùng bước phát triển của văn học chữ Hán, chữ Nôm và quốc sử (Đại Việt sử ký của Lê Văn Hưu).",
+      "imageId": "img0022",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec004",
+      "heading": "Khủng hoảng cuối thế kỷ XIV và bước chuyển năm 1400",
+      "body": "Nửa sau thế kỷ XIV, triều Trần suy yếu bởi thiên tai, mất mùa và chiến tranh liên miên. Hồ Quý Ly từng bước thâu tóm quyền lực, cho xây dựng Thành Tây Đô ở Thanh Hóa năm 1397 và đến năm 1400 chính thức lập nên nhà Hồ.",
+      "imageId": "img0038",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0011",
+    "src0015",
+    "src0032"
+  ],
+  "glossary": [
+    {
+      "term": "Hào khí Đông A",
+      "description": "Chiết tự chữ Trần (陳 gồm bộ Đông 東 và chữ A 阿), chỉ tinh thần quật cường và đoàn kết của quân dân thời Trần."
+    },
+    {
+      "term": "Ngụ binh ư nông",
+      "description": "Chính sách gửi binh ở nông thôn: thời bình luân phiên canh tác sản xuất, khi có chiến tranh tập hợp nhanh chóng."
+    },
+    {
+      "term": "Thái thượng hoàng",
+      "description": "Danh vị dành cho vua cha sau khi nhường ngôi cho con, tiếp tục cố vấn triều chính."
+    }
+  ],
+  "editorialNotes": "Hồ sơ tổng hợp triều Trần (1225–1400) đối chiếu theo src0011, src0015 và src0032."
+}

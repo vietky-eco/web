@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Những con người để lại dấu ấn" />
+  <meta name="description" content="Khám phá chín nhân vật lịch sử tiêu biểu qua bốn thời kỳ Đinh, Tiền Lê, Lý và Trần cùng tranh minh họa và tư liệu đối chiếu." />
   <meta name="theme-color" content="#E1CFB8" />
   <title>Nhân vật lịch sử | Việt Ký</title>
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Nhân vật lịch sử | Việt Ký" />
-  <meta property="og:description" content="Những con người để lại dấu ấn" />
+  <meta property="og:description" content="Những con người để lại dấu ấn qua bốn thời kỳ Đinh, Tiền Lê, Lý và Trần." />
   <meta property="og:url" content="https://vietky.tdmdev.top/chuyen-su/nhan-vat" />
   <meta property="og:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
   <meta property="og:locale" content="vi_VN" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Nhân vật lịch sử | Việt Ký" />
-  <meta name="twitter:description" content="Những con người để lại dấu ấn" />
+  <meta name="twitter:description" content="Những con người để lại dấu ấn qua bốn thời kỳ Đinh, Tiền Lê, Lý và Trần." />
   <meta name="twitter:image" content="https://vietky.tdmdev.top/assets/images/og-cover.jpg" />
 
   <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
@@ -32,31 +32,174 @@
   <link rel="stylesheet" href="/css/components/footer.css" />
   <link rel="stylesheet" href="/css/components/scroll-progress.css" />
   <link rel="stylesheet" href="/css/components/back-to-top.css" />
-  <link rel="stylesheet" href="/css/pages/information.css" />
+  <link rel="stylesheet" href="/css/pages/people.css" />
 </head>
-<body id="top" class="vk-info-page">
+<body id="top" class="vk-people-body">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="vk-info-main">
-    <p class="vk-info-eyebrow">CHUYỆN SỬ</p>
-    <h1>Nhân vật lịch sử</h1>
-    <p>Những con người để lại dấu ấn</p>
-    <h2>Cùng chuyên mục</h2>
-    <nav aria-label="Cùng chuyên mục">
-      <ul>
-        <li><a href="/chuyen-su/dong-thoi-gian">Dòng thời gian</a></li>
-        <li><a href="/chuyen-su/cac-thoi-ky">Các thời kỳ</a></li>
-        <li><a href="/chuyen-su/su-kien">Sự kiện lịch sử</a></li>
-      </ul>
-    </nav>
-    <p class="vk-info-note">
-      Nội dung đang được biên soạn. Các bài viết sẽ được bổ sung tại đây.
-    </p>
+
+  <main id="main-content" class="vk-people-page">
+    <div class="vk-people-container">
+      <nav class="vk-people-breadcrumb" aria-label="Đường dẫn trang">
+        <ol>
+          <li><a href="/">Trang chủ</a></li>
+          <li><span class="vk-people-sep" aria-hidden="true">/</span></li>
+          <li><a href="/kham-pha#chuyen-su">Chuyện sử</a></li>
+          <li><span class="vk-people-sep" aria-hidden="true">/</span></li>
+          <li><span aria-current="page">Nhân vật lịch sử</span></li>
+        </ol>
+      </nav>
+
+      <header class="vk-people-hero">
+        <div class="vk-people-hero-copy">
+          <h1 class="vk-people-title">Nhân vật lịch sử</h1>
+          <p class="vk-people-lead">
+            Những con người tiêu biểu trong lịch sử Việt Nam qua bốn triều đại Đinh, Tiền Lê, Lý và Trần, góp phần dựng xây và giữ vững nền độc lập đất nước.
+          </p>
+        </div>
+        <div class="vk-people-search-wrap">
+          <label for="people-filter-input" class="vk-people-search-label">Tìm kiếm nhân vật</label>
+          <input
+            id="people-filter-input"
+            class="vk-people-search-input"
+            type="search"
+            placeholder="Tìm theo tên, triều đại hoặc dấu ấn…"
+            autocomplete="off"
+          />
+        </div>
+      </header>
+
+      <section class="vk-people-stage" aria-label="Trưng bày và lựa chọn nhân vật lịch sử">
+        <article id="people-spotlight" class="vk-spotlight" aria-live="polite">
+          <div class="vk-spotlight-frame">
+            <figure class="vk-spotlight-media">
+              <img id="spotlight-image" src="" alt="" decoding="async" />
+            </figure>
+            <div class="vk-spotlight-body">
+              <span id="spotlight-role" class="vk-spotlight-role"></span>
+              <h2 id="spotlight-name" class="vk-spotlight-name">Đang tải…</h2>
+              <p id="spotlight-era" class="vk-spotlight-era"></p>
+              <p id="spotlight-summary" class="vk-spotlight-summary"></p>
+              <ul id="spotlight-tags" class="vk-spotlight-tags" aria-label="Dấu mốc tiêu biểu"></ul>
+              <a id="spotlight-cta" class="vk-spotlight-cta" href="/chuyen-su/nhan-vat/dinh-bo-linh">
+                Xem chi tiết <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <div class="vk-selector-column">
+          <div class="vk-filter-panel" aria-label="Bộ lọc nhân vật">
+            <div class="vk-filter-group">
+              <span class="vk-filter-group-label" id="filter-period-label">Thời kỳ</span>
+              <div id="people-period-filters" class="vk-people-filters" role="group" aria-labelledby="filter-period-label">
+                <button type="button" class="vk-people-filter is-active" data-period="all" aria-pressed="true">
+                  Tất cả
+                </button>
+              </div>
+            </div>
+            <div class="vk-filter-group">
+              <span class="vk-filter-group-label" id="filter-role-label">Vai trò</span>
+              <div id="people-role-filters" class="vk-people-filters vk-people-filters--compact" role="group" aria-labelledby="filter-role-label">
+                <button type="button" class="vk-people-filter vk-people-filter--role is-active" data-role="all" aria-pressed="true">
+                  Mọi vai trò
+                </button>
+                <button type="button" class="vk-people-filter vk-people-filter--role" data-role="monarch" aria-pressed="false">
+                  Vua &amp; Lập triều
+                </button>
+                <button type="button" class="vk-people-filter vk-people-filter--role" data-role="general" aria-pressed="false">
+                  Danh tướng
+                </button>
+                <button type="button" class="vk-people-filter vk-people-filter--role" data-role="reformer" aria-pressed="false">
+                  Pháp chế &amp; Cải cách
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div id="people-carousel-wrap" class="vk-plaque-carousel">
+            <button
+              type="button"
+              id="plaque-prev"
+              class="vk-plaque-nav vk-plaque-nav--prev"
+              aria-label="Xem các nhân vật trước"
+            >
+              <span aria-hidden="true">‹</span>
+            </button>
+
+            <div
+              id="people-plaques"
+              class="vk-plaque-track"
+              role="listbox"
+              aria-label="Danh sách thẻ nhân vật"
+            ></div>
+
+            <button
+              type="button"
+              id="plaque-next"
+              class="vk-plaque-nav vk-plaque-nav--next"
+              aria-label="Xem các nhân vật tiếp theo"
+            >
+              <span aria-hidden="true">›</span>
+            </button>
+          </div>
+
+          <div id="people-empty" class="vk-people-empty" hidden>
+            <h2>Không tìm thấy nhân vật phù hợp</h2>
+            <p>Thử đổi thời kỳ, vai trò hoặc xóa từ khóa tìm kiếm.</p>
+            <button type="button" id="people-reset-btn" class="vk-people-reset-btn">
+              Đặt lại bộ lọc
+            </button>
+          </div>
+
+          <div class="vk-plaque-footer">
+            <div class="vk-plaque-progress" aria-hidden="true">
+              <span id="plaque-progress-fill" class="vk-plaque-progress-fill"></span>
+            </div>
+            <p id="people-count" class="vk-people-count" role="status" aria-live="polite">
+              Đang tải…
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="vk-era-directory" aria-labelledby="directory-title">
+        <div class="vk-era-directory-head">
+          <p class="vk-people-eyebrow">TRA CỨU NHANH THEO BỐN THỜI KỲ</p>
+          <h2 id="directory-title">Toàn bộ nhân vật theo triều đại</h2>
+        </div>
+        <div id="people-era-directory" class="vk-era-directory-grid"></div>
+      </section>
+
+      <section class="vk-people-crossnav" aria-labelledby="crossnav-title">
+        <div class="vk-people-crossnav-head">
+          <p class="vk-people-eyebrow">CÙNG CHUYÊN MỤC</p>
+          <h2 id="crossnav-title">Tiếp tục khám phá Chuyện sử</h2>
+        </div>
+        <nav class="vk-people-crossnav-grid" aria-label="Cùng chuyên mục">
+          <a class="vk-people-crossnav-card" href="/chuyen-su/dong-thoi-gian">
+            <strong>Dòng thời gian</strong>
+            <span>Lịch sử theo trình tự thời gian từ 968 đến 1400</span>
+          </a>
+          <a class="vk-people-crossnav-card" href="/chuyen-su/cac-thoi-ky">
+            <strong>Các thời kỳ</strong>
+            <span>Những giai đoạn và triều đại tiêu biểu</span>
+          </a>
+          <a class="vk-people-crossnav-card" href="/chuyen-su/su-kien">
+            <strong>Sự kiện lịch sử</strong>
+            <span>Những biến cố và dấu mốc quan trọng</span>
+          </a>
+        </nav>
+      </section>
+    </div>
   </main>
+
   <div class="back-to-top-anchor"></div>
   <div id="site-footer"></div>
   <div id="site-scroll-progress"></div>
+
   <script src="/js/components/back-to-top.js" defer></script>
   <script type="module" src="/js/core/component-loader.js?v=2"></script>
+  <script type="module" src="/js/pages/people.js"></script>
 </body>
 </html>

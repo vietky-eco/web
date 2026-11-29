@@ -1,0 +1,67 @@
+{
+  "id": "art0003",
+  "entityId": "ppl0001",
+  "title": "Đinh Bộ Lĩnh (Đinh Tiên Hoàng)",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0029",
+  "context": "Đinh Bộ Lĩnh là nhân vật trung tâm trong bước chuyển từ thời kỳ phân tán cuối nhà Ngô sang nhà nước quân chủ thống nhất ở thế kỷ X.\n\nSau khi Ngô Quyền mất năm 944 và Ngô Xương Văn tử trận năm 965, chính quyền trung ương suy yếu, nhiều thủ lĩnh địa phương nổi lên cát cứ. Từ căn cứ ban đầu tại vùng núi Hoa Lư, Đinh Bộ Lĩnh từng bước tập hợp lực lượng, chấm dứt loạn mười hai sứ quân và lập nên vương triều Đinh.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Từ căn cứ Hoa Lư đến Vạn Thắng Vương",
+      "body": "Giữa bối cảnh đất nước chia cắt bởi các thế lực cát cứ, Đinh Bộ Lĩnh xây dựng lực lượng tại vùng Hoa Lư, dựa vào địa thế hiểm trở và sự ủng hộ của cư dân địa phương.\n\nĐể mở rộng phạm vi hoạt động ra đồng bằng, ông cùng con trai là Đinh Liễn tìm đến liên kết với Trần Lãm (còn gọi là Trần Minh Công) ở Bố Hải Khẩu. Theo Đại Việt sử ký toàn thư, Trần Lãm nhận Đinh Bộ Lĩnh làm con nuôi và giao quyền cầm quân. Sau khi Trần Lãm qua đời, Đinh Bộ Lĩnh đưa quân về củng cố căn cứ Hoa Lư.\n\nTrong quá trình thống nhất đất nước, ông kết hợp cả thu phục lẫn đánh dẹp: những sứ quân như Phạm Bạch Hổ, Ngô Nhật Khánh, Ngô Xương Xí lần lượt quy phục, trong khi các lực lượng chống đối như Đỗ Cảnh Thạc, Nguyễn Siêu, Kiều Công Hãn bị đánh bại. Qua những thắng lợi liên tiếp, ông được tôn là Vạn Thắng Vương và đến năm 967 đã dẹp yên các thế lực cát cứ.",
+      "imageId": "img0003",
+      "imageAfterParagraph": 3
+    },
+    {
+      "id": "sec002",
+      "heading": "Lên ngôi hoàng đế và dựng nước Đại Cồ Việt",
+      "body": "Năm 968, Đinh Bộ Lĩnh lên ngôi, xưng Đại Thắng Minh Hoàng đế — sử sách gọi là Đinh Tiên Hoàng — đặt quốc hiệu Đại Cồ Việt và chọn Hoa Lư làm kinh đô.\n\nTriều đình mới từng bước được tổ chức với việc xây dựng cung điện, quy định phẩm hàm quan lại và phân công những người có công giữ các vị trí trọng yếu: Nguyễn Bặc làm Định Quốc công, Lê Hoàn giữ chức Thập đạo tướng quân, Đinh Liễn được phong Nam Việt vương.\n\nNăm 970, Đinh Tiên Hoàng đặt niên hiệu Thái Bình và cho đúc tiền Thái Bình Hưng Bảo, khẳng định quyền tự chủ của quốc gia. Đến năm 973, triều Đinh thiết lập quan hệ bang giao với nhà Tống.",
+      "imageId": "img0005",
+      "imageAfterParagraph": 3
+    },
+    {
+      "id": "sec003",
+      "heading": "Cuối triều Đinh và dấu ấn trong lịch sử",
+      "body": "Năm 978, Đinh Tiên Hoàng lập người con nhỏ là Đinh Hạng Lang làm hoàng thái tử, phong Đinh Toàn làm Vệ vương. Mâu thuẫn về ngôi kế vị dẫn đến việc Đinh Liễn sai người sát hại Hạng Lang vào mùa xuân năm 979.\n\nCuối năm 979, Đinh Tiên Hoàng và Đinh Liễn bị sát hại tại kinh đô Hoa Lư. Đinh Toàn khi ấy mới sáu tuổi lên nối ngôi, còn Lê Hoàn giữ vai trò nhiếp chính trước khi triều Đinh khép lại vào năm 980.\n\nDù vương triều Đinh chỉ tồn tại trong thời gian ngắn, sự nghiệp chấm dứt tình trạng cát cứ và xây dựng nhà nước Đại Cồ Việt của Đinh Bộ Lĩnh đã đặt nền móng cho thể chế quốc gia độc lập, thống nhất của các triều đại tiếp theo.",
+      "imageId": "img0006",
+      "imageAfterParagraph": 3
+    }
+  ],
+  "sourceIds": [
+    "src0001",
+    "src0002"
+  ],
+  "references": [
+    {
+      "citation": "Ngô Sĩ Liên và các sử thần triều Lê. Đại Việt sử ký toàn thư – Bản kỷ, quyển I, Kỷ nhà Đinh.",
+      "url": "https://thuvien.vietnamthuquan.eu/TacPham/dai-viet-su-ky-toan-thu-2585/chuong-10",
+      "locator": "Ghi chép về việc Đinh Bộ Lĩnh lên ngôi năm 968, đặt quốc hiệu Đại Cồ Việt, tổ chức triều đình và biến cố năm 979."
+    },
+    {
+      "citation": "Trần Trọng Kim. Việt Nam sử lược, Quyển III: Tự chủ thời đại, Chương I và II.",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/viet-nam-su-luoc/quyen-iii-tu-chu-thoi-dai-chuong-i-ii.html",
+      "locator": "Quá trình Đinh Bộ Lĩnh dẹp loạn mười hai sứ quân và lên ngôi lập nhà Đinh."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "cát cứ",
+      "description": "Tình trạng các thủ lĩnh nắm quyền và cai quản riêng từng vùng."
+    },
+    {
+      "term": "Vạn Thắng Vương",
+      "description": "Danh hiệu Đinh Bộ Lĩnh được tôn xưng sau những chiến thắng liên tiếp."
+    },
+    {
+      "term": "niên hiệu",
+      "description": "Tên dùng để ghi năm dưới thời trị vì của một vị vua."
+    },
+    {
+      "term": "Thập đạo tướng quân",
+      "description": "Chức chỉ huy quân đội mà Lê Hoàn nắm giữ dưới triều Đinh."
+    }
+  ],
+  "editorialNotes": "Bản nháp hồ sơ nhân vật Đinh Bộ Lĩnh (Đinh Tiên Hoàng), đối chiếu src0001, src0002, Đại Việt sử ký toàn thư và Việt Nam sử lược. Bổ sung trình bày immersive, tranh minh họa nhân vật img0029 làm ảnh đại diện, kèm lược đồ img0003, tiền Thái Bình Hưng Bảo img0005 và cảnh quan Hoa Lư img0006."
+}

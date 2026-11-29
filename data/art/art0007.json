@@ -1,0 +1,71 @@
+{
+  "id": "art0007",
+  "entityId": "ppl0002",
+  "title": "Lê Hoàn (Lê Đại Hành)",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0030",
+  "context": "Lê Hoàn là vị tướng trụ cột dưới triều Đinh và là người sáng lập vương triều Tiền Lê trong bước ngoặt đầy thử thách cuối thế kỷ X.\n\nDưới triều Đinh Tiên Hoàng, ông giữ chức Thập đạo tướng quân, thống lĩnh quân đội của nhà nước Đại Cồ Việt. Khi biến cố cung đình năm 979 xảy ra và Đinh Toàn mới sáu tuổi lên nối ngôi, Lê Hoàn đảm nhận vai trò nhiếp chính giữa lúc triều đình phân hóa và nhà Tống chuẩn bị đưa quân sang xâm lược.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Từ Thập đạo tướng quân đến ngôi hoàng đế năm 980",
+      "body": "Sau cái chết của Đinh Tiên Hoàng và Đinh Liễn cuối năm 979, nội bộ triều đình Hoa Lư rơi vào khủng hoảng. Một số đại thần như Nguyễn Bặc, Đinh Điền lo ngại quyền lực tập trung vào tay Lê Hoàn nên đã dấy binh chống lại nhưng thất bại.\n\nGiữa năm 980, nhân tình hình Đại Cồ Việt bất ổn, triều đình nhà Tống chuẩn bị xuất quân xuống phía Nam theo đề nghị của Hầu Nhân Bảo.\n\nTrước nguy cơ ngoại xâm cận kề, các tướng lĩnh trong triều đồng lòng suy tôn Lê Hoàn làm người lãnh đạo tối cao để giữ nước. Được Dương Thái hậu thuận tình trao long bào, Lê Hoàn lên ngôi hoàng đế năm 980, mở đầu triều Tiền Lê, tiếp tục đặt kinh đô tại Hoa Lư.",
+      "imageId": "img0008",
+      "imageAfterParagraph": 3
+    },
+    {
+      "id": "sec002",
+      "heading": "Lãnh đạo cuộc kháng chiến chống Tống năm 981",
+      "body": "Đầu năm 981, quân Tống tiến vào Đại Cồ Việt theo cả đường bộ và đường thủy dưới sự chỉ huy của Hầu Nhân Bảo, Tôn Toàn Hưng, Lưu Trừng và Trần Khâm Tộ.\n\nLê Hoàn trực tiếp chỉ huy kháng chiến, chủ động tổ chức phòng ngự tại các tuyến sông núi phía Bắc thay vì cố thủ ở Hoa Lư. Dù gặp bất lợi trong một số trận đầu trước thủy quân đối phương, ông vẫn kiên trì cầm cự, làm chậm bước tiến và chia cắt sự phối hợp giữa các cánh quân Tống.\n\nBước ngoặt diễn ra khi Lê Hoàn dùng kế trá hàng nhử Hầu Nhân Bảo vào bẫy và tiêu diệt viên chủ tướng này. Quân Tống mất chỉ huy chủ chốt phải rút lui, bị quân Đại Cồ Việt truy kích và bắt sống hai tướng Quách Quân Biện, Triệu Phụng Huân, giữ vững nền độc lập của đất nước.",
+      "imageId": "img0015",
+      "imageAfterParagraph": 3
+    },
+    {
+      "id": "sec003",
+      "heading": "Ổn định triều chính, bang giao và kinh tế nông nghiệp",
+      "body": "Sau thắng lợi năm 981, Lê Đại Hành chủ động nối lại bang giao với nhà Tống, trao trả tù binh để tránh chiến tranh kéo dài, đồng thời giữ vững chủ quyền của Đại Cồ Việt. Năm 982, ông mở cuộc tiến quân xuống phương Nam nhằm xử lý xung đột biên giới với Champa.\n\nỞ trong nước, triều Tiền Lê chú trọng khôi phục sản xuất và giao thương: sử sách ghi nhận việc nhà vua trực tiếp cày tịch điền ở Đọi Sơn năm 987 để khuyến khích nghề nông, đào vét kênh ngòi phục vụ vận chuyển và đúc tiền Thiên Phúc trấn bảo.\n\nTriều đại của Lê Đại Hành đã bảo vệ trọn vẹn thành quả thống nhất từ thời Đinh, tạo bước đệm ổn định trước khi triều Lý mở ra giai đoạn phát triển lâu dài ở thế kỷ XI."
+    }
+  ],
+  "sourceIds": [
+    "src0002",
+    "src0003",
+    "src0018"
+  ],
+  "references": [
+    {
+      "citation": "Hoàng Phương (2013). Những vua chúa đánh trận siêu đẳng trong sử Việt (2). Bảo tàng Lịch sử quốc gia, đăng lại từ kienthuc.net.vn.",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/14210/nhung-vua-chua-djanh-tran-sieu-djang-trong-su-viet-2.html",
+      "locator": "Mục Lê Đại Hành, ghi nhận vai trò nhiếp chính năm 979 và cuộc kháng chiến chống Tống năm 981."
+    },
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia. Lễ Tịch điền trong thư tịch cũ.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/7691/le-tich-djien-trong-thu-tich-cu.html",
+      "locator": "Ghi chép về nghi lễ cày tịch điền năm 987 dưới thời vua Lê Đại Hành tại Đọi Sơn."
+    },
+    {
+      "citation": "Trần Trọng Kim. Việt Nam sử lược – Tự chủ thời đại, Chương III: Nhà Tiền Lê.",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/viet-nam-su-luoc/tu-chu-thoi-dai-chuong-iii.html",
+      "locator": "Bối cảnh Lê Hoàn lên ngôi năm 980, kháng chiến năm 981 và trị vì thời Tiền Lê."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "nhiếp chính",
+      "description": "Người điều hành việc triều chính khi vị vua đương vị còn nhỏ tuổi."
+    },
+    {
+      "term": "Hầu Nhân Bảo",
+      "description": "Viên quan nhà Tống đề xuất và giữ vai trò chủ chốt trong cuộc tiến công Đại Cồ Việt năm 980–981."
+    },
+    {
+      "term": "trá hàng",
+      "description": "Chiến thuật giả vờ quy hàng để đánh lạc hướng và tạo thời cơ tiêu diệt đối phương."
+    },
+    {
+      "term": "lễ tịch điền",
+      "description": "Nghi lễ nhà vua tự mình xuống ruộng cày đầu năm để khuyến khích sản xuất nông nghiệp."
+    }
+  ],
+  "editorialNotes": "Hồ sơ nhân vật Lê Hoàn (Lê Đại Hành), đối chiếu src0002, src0003, src0018 và Việt Nam sử lược. Dùng tranh minh họa nhân vật img0030 làm ảnh bìa, kèm ảnh đền thờ Hoa Lư img0008 và cửa sông Bạch Đằng img0015; không dùng ảnh tượng thờ làm chân dung chính."
+}

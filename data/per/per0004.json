@@ -2,6 +2,16 @@
   "id": "per0004",
   "type": "period",
   "summary": "Thời kỳ triều Trần, gắn với các cuộc kháng chiến chống Mông Cổ và quân Nguyên. Mốc kết thúc năm 1400 gắn với việc Hồ Quý Ly lập nhà Hồ.",
+  "articleId": "art0030",
+  "coverImageId": "img0024",
+  "personIds": ["ppl0005", "ppl0006", "ppl0030"],
+  "related": [
+    { "targetId": "ppl0006", "label": "Trần Quốc Tuấn (Trần Hưng Đạo)" },
+    { "targetId": "evt0009", "label": "Trận Bạch Đằng (1288)" },
+    { "targetId": "plc0003", "label": "Sông Bạch Đằng" },
+    { "targetId": "evt0007", "label": "Kháng chiến chống quân Mông Cổ (1258)" },
+    { "targetId": "plc0005", "label": "Thành Tây Đô" }
+  ],
   "status": "draft",
   "sourceIds": [
     "src0011",

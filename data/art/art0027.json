@@ -1,0 +1,60 @@
+{
+  "id": "art0027",
+  "entityId": "per0001",
+  "title": "Hồ sơ triều đại: Thời Đinh (968–980)",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0006",
+  "context": "Sau khi Ngô Quyền mất năm 944 và chính quyền Cổ Loa suy yếu, đất nước rơi vào tình trạng phân tán quyền lực với mười hai thế lực sứ quân cát cứ khắp các vùng đồng bằng và trung du Bắc Bộ.\n\nGiữa bối cảnh chia cắt kéo dài hơn hai thập niên, Đinh Bộ Lĩnh dựa vào địa thế hiểm trở vùng Hoa Lư cùng sự ủng hộ của Trần Lãm ở Bố Hải Khẩu đã lần lượt khuất phục và thu phục các sứ quân, đặt nền móng cho nhà nước quân chủ trung ương tập quyền đầu tiên mang quốc hiệu riêng.",
+  "contextImageId": "img0003",
+  "contextImageAfterParagraph": 2,
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Đặt quốc hiệu Đại Cồ Việt và định đô Hoa Lư",
+      "body": "Năm 968, sau khi dẹp yên mười hai sứ quân, Đinh Bộ Lĩnh lên ngôi hoàng đế, xưng Đại Thắng Minh Hoàng đế, đặt quốc hiệu là Đại Cồ Việt và chọn vùng thung lũng núi đá Hoa Lư làm kinh đô.\n\nHai năm sau (970), triều đình đặt niên hiệu Thái Bình — khẳng định tư thế một quốc gia độc lập ngang hàng về danh xưng với các triều đại phương Bắc.",
+      "imageId": "img0001",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec002",
+      "heading": "Tổ chức triều chính, quân đội và tiền tệ bản địa",
+      "body": "Triều Đinh từng bước thiết lập hệ thống quan chức văn võ và phân công các trọng thần như Nguyễn Bặc giữ chức Định Quốc công, Lê Hoàn làm Thập đạo tướng quân, Đinh Liễn giữ tước Nam Việt vương.\n\nĐặc biệt, năm 970 vua cho đúc đồng tiền Thái Bình Hưng Bảo — mẫu tiền đồng mang niên hiệu riêng sớm nhất còn biết trong lịch sử tiền tệ Việt Nam, đồng thời sản xuất gạch thành khắc chữ “Đại Việt quốc quân thành chuyên” để xây đắp kinh đô.",
+      "imageId": "img0005",
+      "imageAfterParagraph": 2
+    },
+    {
+      "id": "sec003",
+      "heading": "Đời sống tín ngưỡng và dấu tích cột kinh Phật",
+      "body": "Dưới thời Đinh, Phật giáo giữ vai trò quan trọng trong sinh hoạt tinh thần của triều đình và dân chúng. Các cột kinh Phật bằng đá khắc chú Phạn ngữ dựng ở Hoa Lư năm 973–979 là minh chứng khảo cổ quý giá cho trình độ điêu khắc đá và đời sống tôn giáo thế kỷ X.",
+      "imageId": "img0009",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec004",
+      "heading": "Biến cố năm 979 và bước chuyển sang Tiền Lê",
+      "body": "Cuối năm 979, Đinh Tiên Hoàng và con trưởng Đinh Liễn bị sát hại. Ngôi báu truyền cho ấu đế Đinh Toàn mới sáu tuổi khiến nội bộ triều đình Hoa Lư phân hóa trước nguy cơ uy hiếp từ nhà Tống ở phương Bắc.\n\nTrước tình thế cấp bách năm 980, Thái hậu Dương Vân Nga cùng triều thần suy tôn Thập đạo tướng quân Lê Hoàn lên ngôi, khép lại 12 năm trị vì của nhà Đinh và mở đầu triều Tiền Lê.",
+      "imageId": "img0010",
+      "imageAfterParagraph": 2
+    }
+  ],
+  "sourceIds": [
+    "src0001",
+    "src0002"
+  ],
+  "glossary": [
+    {
+      "term": "Đại Cồ Việt",
+      "description": "Quốc hiệu do Đinh Tiên Hoàng đặt năm 968, dùng xuyên suốt qua thời Đinh, Tiền Lê và đầu thời Lý đến năm 1054."
+    },
+    {
+      "term": "Thái Bình Hưng Bảo",
+      "description": "Tiền đồng đúc từ năm 970 dưới triều Đinh, mặt lưng mang chữ “Đinh”."
+    },
+    {
+      "term": "Thập đạo tướng quân",
+      "description": "Chức võ quan đứng đầu quân đội toàn quốc dưới thời Đinh, do Lê Hoàn đảm nhiệm."
+    }
+  ],
+  "editorialNotes": "Hồ sơ tổng hợp triều Đinh (968–980) đối chiếu theo src0001 và src0002."
+}

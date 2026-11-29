@@ -1,0 +1,56 @@
+{
+  "id": "art0021",
+  "entityId": "cul0001",
+  "title": "Gạch “Đại Việt quốc quân thành chuyên”",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0002",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Chất liệu đất nung và dòng minh văn",
+      "body": "Hiện vật là loại gạch đất nung hình chữ nhật thế kỷ X. Trên mặt hoặc cạnh gạch có khung chữ nhật đúc nổi hàng chữ Hán “Đại Việt quốc quân thành chuyên” (gạch xây thành quân nước Đại Việt), nét chữ rõ ràng và cân đối.",
+      "imageId": "img0002",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec002",
+      "heading": "Công năng trong kiến trúc thành lũy",
+      "body": "Gạch được sản xuất theo quy cách đồng nhất để làm vật liệu xây dựng các đoạn tường thành và công trình phòng thủ tại Hoa Lư thời Đinh – Tiền Lê.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec003",
+      "heading": "Lưu giữ và trưng bày",
+      "body": "Các mẫu gạch in chữ này được thu thập qua khảo cổ học tại vùng Cố đô Hoa Lư, hiện lưu giữ và giới thiệu tại Bảo tàng Lịch sử quốc gia cùng khu trưng bày di tích Hoa Lư.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0035",
+    "src0036"
+  ],
+  "references": [
+    {
+      "citation": "Bảo tàng Lịch sử quốc gia (2017). Gạch in chữ “Đại Việt quốc quân thành chuyên”, gạch in chữ “Giang Tây quân”.",
+      "url": "https://baotanglichsu.vn/VI/Articles/1002/28151/gach-in-chu-djai-viet-quoc-quan-thanh-chuyen-gach-in-chu-giang-tay-quan.html",
+      "locator": "Mô tả hiện vật đất nung thế kỷ X và công dụng của gạch in chữ."
+    },
+    {
+      "citation": "Nguyễn Thanh Quang (2010). Đại Việt quốc quân thành chuyên.JPG. Wikimedia Commons. CC BY-SA 3.0.",
+      "url": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%A1i_Vi%E1%BB%87t_qu%E1%BB%91c_qu%C3%A2n_th%C3%A0nh_chuy%C3%AAn.JPG",
+      "locator": "Mục Summary và Licensing."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Thành chuyên",
+      "description": "Gạch đất nung chuyên dùng để xây tường thành hoặc công trình phòng thủ."
+    },
+    {
+      "term": "Minh văn",
+      "description": "Hàng chữ Hán được đúc nổi, in hoặc khắc trực tiếp trên hiện vật khảo cổ."
+    }
+  ],
+  "editorialNotes": "Trình bày súc tích theo hướng hồ sơ hiện vật bảo tàng, không kể chuyện bối cảnh."
+}

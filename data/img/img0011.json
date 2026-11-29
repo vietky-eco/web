@@ -1,0 +1,24 @@
+{
+  "id": "img0011",
+  "title": "Tượng thờ Lê Hoàn tại Hoa Lư",
+  "status": "draft",
+  "sourceIds": [
+    "src0048"
+  ],
+  "path": "assets/img/img0011.webp",
+  "alt": "Tượng thờ Lê Hoàn (Lê Đại Hành) trong đền thờ tại Hoa Lư",
+  "width": 720,
+  "height": 960,
+  "caption": "Tượng thờ Lê Hoàn tại đền thờ vua Lê Đại Hành, Hoa Lư.",
+  "credit": "Kien1980v",
+  "license": "Phạm vi công cộng",
+  "kind": "photograph",
+  "subjectIds": [
+    "evt0002"
+  ],
+  "articleIds": [
+    "art0002"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Ảnh thu nhỏ chiều cao 960px và chuyển sang WebP."
+}

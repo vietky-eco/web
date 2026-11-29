@@ -1,6 +1,7 @@
 import { loadCatalog } from "../core/catalog-loader.js";
 import { loadContent } from "../core/content-loader.js";
-import { loadTimelineEvents, renderTimeline } from "../features/timeline.js";
+import { indexDetailPaths, loadSlugIndex } from "../core/detail-routes.js";
+import { sortEvents, renderTimeline } from "../features/timeline.js";
 
 const $ = selector => document.querySelector(selector);
 const list = $("#timeline");
@@ -8,12 +9,15 @@ const count = $("#event-count");
 const rail = $(".periods");
 const dots = $(".dots");
 const slots = 4;
-const preview = (["localhost", "127.0.0.1", "[::1]"].includes(location.hostname) &&
-  new URLSearchParams(location.search).get("preview") === "1") ||
-  /^vietky-git-feature-ie104-21-tim-[^.]+\.vercel\.app$/.test(location.hostname);
+const canPreview = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname) ||
+  /^vietky-[a-z0-9-]+\.vercel\.app$/.test(location.hostname);
+const params = new URLSearchParams(location.search);
+const preview = canPreview && params.get("preview") !== "0";
 const visible = record => preview || record.status === "published";
 let periods = [];
 let placesById = new Map();
+let imagesById = new Map();
+let pathsById = new Map();
 let events = [];
 let current = 0;
 let firstVisible = 0;
@@ -78,13 +82,7 @@ function select(index) {
   renderOverview(period);
   $(".timeline-page-events-empty").hidden = inPeriod.length > 0;
   if (inPeriod.length) {
-    renderTimeline(list, inPeriod);
-    list.querySelectorAll("details").forEach(card => {
-      card.name = "period-scroll-events";
-      const link = card.querySelector(".tl-card-link");
-      link.setAttribute("aria-label", link.textContent);
-      link.textContent = "Xem chi tiết";
-    });
+    renderTimeline(list, inPeriod, imagesById, pathsById);
   } else {
     list.replaceChildren();
     list.hidden = true;
@@ -95,7 +93,12 @@ function select(index) {
 
 async function init() {
   try {
-    const catalog = (await loadCatalog()).filter(visible);
+    const [rawCatalog, slugIndex] = await Promise.all([
+      loadCatalog(),
+      loadSlugIndex().catch(() => ({})),
+    ]);
+    pathsById = indexDetailPaths(slugIndex);
+    const catalog = rawCatalog.filter(visible);
     placesById = new Map(catalog.filter(record => record.type === "place").map(place => [place.id, place]));
     const periodIds = catalog.filter(r => r.type === "period").map(r => r.id);
     periods = (await Promise.all(periodIds.map(loadContent))).filter(visible).sort((a,b) => a.order-b.order);
@@ -103,7 +106,18 @@ async function init() {
       count.textContent = "Chưa có thời kỳ được công bố.";
       return;
     }
-    events = (await loadTimelineEvents(catalog.filter(r => r.type === "event").map(r => r.id))).filter(visible);
+    const loadedEvents = await Promise.all(
+      catalog.filter(record => record.type === "event").map(record => loadContent(record.id))
+    );
+    // Giữ dữ liệu chưa xác định năm ngoài trục, không suy ra năm từ tiêu đề.
+    events = sortEvents(loadedEvents.filter(event =>
+      visible(event) && Number.isInteger(event.time?.sortYear)
+    ));
+    const imageIds = [...new Set(events.map(event => event.coverImageId).filter(Boolean))];
+    const loadedImages = await Promise.all(
+      imageIds.map(async id => [id, await loadContent(id).catch(() => null)]),
+    );
+    imagesById = new Map(loadedImages.filter(([, img]) => Boolean(img?.path)));
     if (periods.length > slots) {
       for (const period of periods) {
         const dot = document.createElement("span");
@@ -115,7 +129,9 @@ async function init() {
     }
     $(".previous").hidden = $(".next").hidden = periods.length === 1;
     $(".period-scroll").hidden = false;
-    select(Math.max(0, periods.findIndex(p => p.id === "per0004")));
+    const requestedPeriod = periods.findIndex(period => period.id === params.get("period"));
+    const defaultPeriod = periods.findIndex(period => period.id === "per0004");
+    select(requestedPeriod >= 0 ? requestedPeriod : Math.max(0, defaultPeriod));
   } catch {
     count.textContent = "Không thể tải dòng thời gian. Vui lòng tải lại trang.";
   }

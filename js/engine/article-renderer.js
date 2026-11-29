@@ -108,7 +108,7 @@ export function renderArticle(
   container,
   entity,
   article = null,
-  { sources = [], related = [], people = [], cover = null, sectionImages = new Map() } = {},
+  { sources = [], related = [], people = [], cover = null, sectionImages = new Map(), meta = "" } = {},
 ) {
   if (typeof entity?.title !== "string" || !entity.title.trim()) {
     throw new Error("Tư liệu chưa có tiêu đề hợp lệ.");
@@ -119,7 +119,7 @@ export function renderArticle(
   get("detail-title").textContent = entity.title;
   get("detail-summary").textContent = entity.summary ?? "";
   get("detail-summary").hidden = !entity.summary;
-  const date = entity.time?.label ?? entity.date;
+  const date = entity.time?.label ?? entity.date ?? (meta || undefined);
   get("detail-meta").textContent = typeof date === "string" ? date : "";
   get("detail-meta").hidden = !get("detail-meta").textContent;
   renderImageFigure(get("detail-cover"), cover);
@@ -147,7 +147,10 @@ export function renderArticle(
 
   const sourceList = get("detail-source-list");
   sourceList.replaceChildren();
-  const references = [...(content.references ?? []), ...sources];
+  const contentRefs = content.references ?? [];
+  const refUrls = new Set(contentRefs.map(item => item.url).filter(Boolean));
+  const uniqueSources = sources.filter(source => !source.url || !refUrls.has(source.url));
+  const references = [...contentRefs, ...uniqueSources];
   for (const source of references) {
     const item = element(doc, "li");
     if (source.unavailable) {

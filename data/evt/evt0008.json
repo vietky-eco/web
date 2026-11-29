@@ -1,9 +1,9 @@
 {
   "id": "evt0008",
   "type": "event",
-  "title": "Kháng chiến chống Nguyên (1285)",
+  "title": "Kháng chiến chống quân Nguyên (1285)",
   "status": "draft",
-  "summary": "Đại Việt chống cuộc xâm lược của nhà Nguyên. Đề cương gồm chuẩn bị lực lượng, rút lui chiến lược và các đợt phản công năm 1285.",
+  "summary": "Đại Việt chống cuộc xâm lược của quân Nguyên. Đề cương gồm chuẩn bị lực lượng, rút lui chiến lược và các đợt phản công năm 1285.",
   "sourceIds": [
     "src0012",
     "src0013",
@@ -22,5 +22,6 @@
   "time": {
     "sortYear": 1285,
     "label": "1285"
-  }
+  },
+  "coverImageId": "img0027"
 }

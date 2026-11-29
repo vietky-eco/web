@@ -1,0 +1,24 @@
+{
+  "id": "img0024",
+  "title": "Hiện vật cọc nhọn gỗ Bạch Đằng năm 1288",
+  "status": "draft",
+  "sourceIds": [
+    "src0061"
+  ],
+  "path": "assets/img/img0024.webp",
+  "alt": "Ba chiếc cọc gỗ lớn vót nhọn một đầu trưng bày theo chiều đứng trong phòng triển lãm Bảo tàng Lịch sử Quốc gia",
+  "width": 720,
+  "height": 960,
+  "caption": "Hiện vật cọc gỗ vót nhọn đầu gắn với trận Bạch Đằng năm 1288, đang lưu giữ và trưng bày tại Bảo tàng Lịch sử Quốc gia.",
+  "credit": "Bình Giang",
+  "license": "Phạm vi công cộng",
+  "kind": "photograph",
+  "subjectIds": [
+    "evt0009"
+  ],
+  "articleIds": [
+    "art0006"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Ảnh chụp hiện vật lịch sử tại bảo tàng, giữ tỷ lệ đứng 720x960 và chuyển sang WebP."
+}

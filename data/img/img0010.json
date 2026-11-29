@@ -1,0 +1,24 @@
+{
+  "id": "img0010",
+  "title": "Tượng thờ Đinh Toàn tại Hoa Lư",
+  "status": "draft",
+  "sourceIds": [
+    "src0047"
+  ],
+  "path": "assets/img/img0010.webp",
+  "alt": "Tượng thờ vua Đinh Toàn trong đền thờ tại khu di tích Hoa Lư",
+  "width": 720,
+  "height": 960,
+  "caption": "Tượng thờ Đinh Toàn tại khu di tích Cố đô Hoa Lư.",
+  "credit": "Kien1980v",
+  "license": "Phạm vi công cộng",
+  "kind": "photograph",
+  "subjectIds": [
+    "evt0002"
+  ],
+  "articleIds": [
+    "art0002"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Ảnh thu nhỏ chiều cao 960px và chuyển sang WebP."
+}

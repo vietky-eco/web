@@ -1,0 +1,25 @@
+{
+  "id": "img0021",
+  "title": "Tranh trưng bày chiến thắng Bạch Đằng năm 1288 tại Bảo tàng Lịch sử TP.HCM",
+  "status": "draft",
+  "sourceIds": [
+    "src0058"
+  ],
+  "path": "assets/img/img0021.webp",
+  "alt": "Bức tranh trưng bày trong bảo tàng mô tả chiến thuyền quân Nguyên mắc kẹt và bốc cháy giữa trận địa cọc nhọn trên sông Bạch Đằng năm 1288",
+  "width": 1280,
+  "height": 853,
+  "caption": "Tranh trưng bày diễn biến trận chiến thắng quân Nguyên trên sông Bạch Đằng năm 1288 tại Bảo tàng Lịch sử Thành phố Hồ Chí Minh. Tư liệu trưng bày hiện đại, không phải hiện vật thế kỷ XIII.",
+  "credit": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "kind": "photograph",
+  "subjectIds": [
+    "evt0009"
+  ],
+  "articleIds": [
+    "art0006"
+  ],
+  "reviewStatus": "pending",
+  "editorialNotes": "Ảnh chụp tranh trưng bày tại bảo tàng năm 2013, thu nhỏ chiều ngang 1280px và chuyển sang WebP."
+}
