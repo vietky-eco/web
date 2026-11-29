@@ -233,7 +233,9 @@
   margin: 0;
   height: 100%;
   min-height: 0;
+  border-radius: 6px;
   overflow: hidden;
+  background: color-mix(in srgb, var(--vk-paper-aged) 28%, #fffdf9);
 }
 
 .tl-item:not(.tl-item--left) .tl-card--has-media .tl-card-media {
@@ -245,11 +247,13 @@
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: radial-gradient(
-    ellipse at center,
-    transparent 55%,
-    color-mix(in srgb, var(--vk-paper-aged) 26%, transparent) 100%
-  );
+  background:
+    linear-gradient(135deg, rgb(246 239 226 / 18%), rgb(235 223 200 / 22%)),
+    radial-gradient(
+      ellipse at center,
+      transparent 48%,
+      color-mix(in srgb, var(--vk-paper) 42%, transparent) 100%
+    );
 }
 
 .tl-card-media img {
@@ -258,12 +262,13 @@
   height: 100%;
   object-fit: cover;
   object-position: center;
-  filter: sepia(0.08) saturate(0.92);
+  transform: scale(1.01);
+  filter: sepia(0.14) saturate(0.78) contrast(0.96) brightness(1.01);
   transition: transform var(--vk-motion-slow) var(--vk-ease), filter var(--vk-motion-fast) var(--vk-ease);
 }
 
 .tl-card-media--portrait img {
-  object-position: 50% 8%;
+  object-position: 50% 10%;
 }
 
 /* Soft horizontal + vertical edge feather melting photo straight onto the parchment card */
@@ -329,7 +334,7 @@
 
   .tl-card:hover .tl-card-media img {
     transform: scale(1.03);
-    filter: sepia(0.02) saturate(1);
+    filter: sepia(0.09) saturate(0.86) contrast(0.98) brightness(1.01);
   }
 }
 
@@ -371,7 +376,8 @@
   .tl-item:not(.tl-item--left) .tl-card--has-media .tl-card-media {
     order: 0;
     min-height: 0;
-    height: 145px;
+    aspect-ratio: 16 / 9;
+    height: auto;
   }
   .tl-item--left .tl-card-media img,
   .tl-item:not(.tl-item--left) .tl-card-media img,

@@ -13,6 +13,7 @@ test("preview hiển thị sự kiện có năm và giữ sự kiện chưa rõ 
   expect((await undated.json()).time).toBeUndefined();
   const count = await page.locator("[data-timeline-item]").count();
   await expect(page.locator("#event-count")).toHaveText(`${count} sự kiện`);
+  await expect(page.locator('[data-event-id="evt0009"] img')).toHaveAttribute("src", "/assets/img/img0057.webp");
   await page.locator('[data-event-id="evt0009"] a').click();
   await expect(page).toHaveURL("/chuyen-su/su-kien/tran-bach-dang-1288");
   await expect(page.locator("#detail-title")).toHaveText("Trận Bạch Đằng (1288)");
@@ -42,6 +43,8 @@ test("mobile đổi thời kỳ được và không tràn ngang", async ({ page 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto(`${timelinePath}?preview=1`);
   await expect(page.locator(".period-scroll")).toBeVisible();
+  const media = page.locator('[data-event-id="evt0009"] .tl-card-media');
+  await expect(media).toHaveCSS("aspect-ratio", "16 / 9");
   await page.getByRole("button", { name: "Chọn thời kỳ sau" }).click();
   await expect(page.locator("#period-name")).toHaveText("Thời Đinh");
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
