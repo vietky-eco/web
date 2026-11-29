@@ -30,7 +30,11 @@ let server;
 let origin;
 
 before(async () => {
-  const samples = new Map(sampleIds.map(id => [
+  const relatedIds = sampleIds.filter(id => id.startsWith("evt")).flatMap(id => {
+    const event = JSON.parse(readFileSync(new URL(`../data/evt/${id}.json`, import.meta.url)));
+    return [...event.sourceIds, ...event.periodIds, ...event.related.map(item => item.targetId)];
+  });
+  const samples = new Map([...new Set([...sampleIds, ...relatedIds])].map(id => [
     "/data/" + id.slice(0, 3) + "/" + id + ".json",
     readFileSync(new URL("../data/" + id.slice(0, 3) + "/" + id + ".json", import.meta.url))
   ]));

@@ -8,6 +8,7 @@ import { renderArticle } from "../engine/article-renderer.js";
 import { initArticleContents } from "../components/article-contents.js";
 import { initArticleGlossary } from "../components/article-glossary.js";
 import { initArticleAudio, isValidArticleAudio } from "../components/article-audio.js";
+import { initArticleStages, isValidStageExplorer } from "../components/article-stages.js";
 
 const CATEGORIES = {
   "/chuyen-su/su-kien": ["Sự kiện lịch sử", "CHUYỆN SỬ"],
@@ -101,6 +102,7 @@ async function loadArticleImages(article) {
     article?.coverImageId,
     article?.contextImageId,
     ...(article?.sections ?? []).map(section => section.imageId),
+    ...(article?.stageExplorer?.stages ?? []).map(stage => stage.imageId),
   ]);
   ids.delete(undefined);
   const images = await Promise.all([...ids].map(async id => {
@@ -126,6 +128,83 @@ function showError(error) {
   document.getElementById("detail-back").hidden = true;
 }
 
+function initImmersiveSpreads(articleElement) {
+  const doc = articleElement.ownerDocument;
+  let spreadCount = 0;
+  for (const container of articleElement.querySelectorAll("#detail-context, #detail-content > section")) {
+    const portraitFigure = container.querySelector(":scope > figure.vk-detail-inline-image--portrait");
+    const paragraphs = [...container.querySelectorAll(":scope > p")];
+    if (!portraitFigure || paragraphs.length < 2) continue;
+    const spread = doc.createElement("div");
+    spread.className = "vk-immersive-spread";
+    if (spreadCount % 2 === 1) spread.classList.add("vk-immersive-spread--reverse");
+    spreadCount++;
+
+    const proseCol = doc.createElement("div");
+    proseCol.className = "vk-immersive-spread-prose";
+    for (const p of paragraphs) proseCol.append(p);
+
+    const mediaCol = doc.createElement("div");
+    mediaCol.className = "vk-immersive-spread-media";
+    mediaCol.append(portraitFigure);
+
+    spread.append(proseCol, mediaCol);
+    container.append(spread);
+  }
+}
+
+function initPersonDossierHighlights(articleElement, entity, related, article) {
+  const intro = articleElement.querySelector(".vk-detail-intro");
+  if (!intro) return;
+  intro.querySelector(".vk-person-dossier")?.remove();
+  if (entity.type !== "person") return;
+
+  const doc = articleElement.ownerDocument;
+  const dossier = doc.createElement("div");
+  dossier.className = "vk-person-dossier";
+
+  const stats = doc.createElement("div");
+  stats.className = "vk-person-dossier-facts";
+  const sectionsCount = article?.sections?.length ?? 0;
+  const facts = [];
+  if (sectionsCount) facts.push(`${sectionsCount} phần tiểu sử`);
+  if (related.length) facts.push(`${related.length} tư liệu liên kết`);
+  if (article?.glossary?.length) facts.push(`${article.glossary.length} thuật ngữ chú giải`);
+
+  for (const text of facts) {
+    const badge = doc.createElement("span");
+    badge.className = "vk-person-fact";
+    badge.textContent = text;
+    stats.append(badge);
+  }
+  if (facts.length) dossier.append(stats);
+
+  if (related.length) {
+    const nav = doc.createElement("nav");
+    nav.className = "vk-person-milestones";
+    nav.setAttribute("aria-label", "Dấu mốc và địa danh liên quan");
+
+    const label = doc.createElement("p");
+    label.className = "vk-person-milestones-label";
+    label.textContent = "Dấu mốc & Địa danh gắn liền";
+    nav.append(label);
+
+    const list = doc.createElement("div");
+    list.className = "vk-person-milestone-chips";
+    for (const item of related.slice(0, 4)) {
+      const chip = doc.createElement("a");
+      chip.className = "vk-person-milestone-chip";
+      chip.href = item.href;
+      chip.textContent = item.label;
+      list.append(chip);
+    }
+    nav.append(list);
+    dossier.append(nav);
+  }
+
+  if (dossier.hasChildNodes()) intro.append(dossier);
+}
+
 async function initDetail() {
   try {
     const { id, index, path } = await resolveRoute();
@@ -139,11 +218,19 @@ async function initDetail() {
     const relatedIds = new Set((entity.related ?? []).map(item => item.targetId));
     const personIds = [...new Set(entity.personIds ?? [])]
       .filter(personId => personId !== entity.id && !relatedIds.has(personId));
-    const [sources, images, people] = await Promise.all([
+    const [sources, images, people, periods] = await Promise.all([
       loadSources(entity, article),
       loadArticleImages(article),
       Promise.all(personIds.map(personId => loadContent(personId).catch(() => null))),
+      entity.type === "person" && !entity.time?.label && entity.periodIds?.length
+        ? Promise.all(entity.periodIds.map(periodId => loadContent(periodId).catch(() => null)))
+        : Promise.resolve([]),
     ]);
+    const periodMeta = periods
+      .filter(period => period?.title)
+      .sort((a, b) => (a.order ?? 99) - (b.order ?? 99))
+      .map(period => period.title)
+      .join(" · ");
     const pathsById = indexDetailPaths(index);
     const related = (entity.related ?? []).map((item) => ({
       label: item.label || item.targetId,
@@ -157,7 +244,29 @@ async function initDetail() {
         .map(person => ({ label: person.title, href: detailPath(person.id, pathsById) })),
       cover: images.get(article?.coverImageId),
       sectionImages: images,
+      meta: periodMeta,
     });
+    if (entity.type === "culture" && ["phong-tuc", "tin-nguong", "nghe-thuat", "le-hoi", "di-tich"].includes(entity.categoryId) && entity.status !== "published") {
+      const notice = document.createElement("p");
+      notice.className = "vk-detail-draft-notice";
+      notice.textContent = "Bản thảo đang chờ rà soát. Nội dung và nguồn tham khảo có thể được cập nhật.";
+      articleElement.querySelector("#detail-summary").after(notice);
+    }
+    document.body.classList.toggle("vk-detail-page--hoa-lu", entity.id === "plc0001");
+    document.body.classList.toggle("vk-detail-page--person", entity.type === "person");
+    initPersonDossierHighlights(articleElement, entity, related, article);
+    const coverImage = document.getElementById("detail-cover-image");
+    if (coverImage) coverImage.loading = entity.type === "person" ? "eager" : "lazy";
+    document.body.classList.toggle(
+      "vk-detail-page--sidebar",
+      ["plc0001", "evt0001", "evt0002", "ppl0001", "evt0004", "evt0010"].includes(entity.id) ||
+      Boolean(article?.sections?.length) ||
+      article?.presentation === "immersive",
+    );
+    document.body.classList.toggle(
+      "vk-detail-page--immersive",
+      article?.presentation === "immersive",
+    );
     updateCategory(path, id);
     document.title = `${entity.title} | Việt Ký`;
     document.querySelector('meta[name="description"]').content =
@@ -173,6 +282,12 @@ async function initDetail() {
     }
     if (isValidArticleAudio(article?.audio)) {
       initArticleAudio(articleElement, article.audio);
+    }
+    if (article?.presentation === "immersive") {
+      initImmersiveSpreads(articleElement);
+    }
+    if (isValidStageExplorer(article?.stageExplorer)) {
+      initArticleStages(articleElement, article.stageExplorer, images);
     }
   } catch (error) {
     showError(error);

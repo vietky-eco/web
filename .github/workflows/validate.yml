@@ -26,7 +26,12 @@ jobs:
 
       - name: Validate JS and JSON
         id: validation
-        run: node scripts/check-repo.mjs
+        run: |
+          node scripts/check-repo.mjs
+          node scripts/build-catalog.js --check
+          node scripts/build-source-index.mjs --check
+          node scripts/validate-content.js
+          node --test tests/*.test.js
 
       - name: Install dependencies
         id: install

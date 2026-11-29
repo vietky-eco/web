@@ -138,73 +138,19 @@
   text-wrap: balance;
 }
 
-.vk-footer-newsletter {
-  display: flex;
-  align-items: center;
-  gap: var(--vk-space-2);
-  width: 100%;
-  max-width: 36rem;
-  min-height: clamp(48px, 3vw, 56px);
-  margin-inline: auto;
-  padding: var(--vk-space-1) var(--vk-space-1) var(--vk-space-1) var(--vk-space-4);
-  border: var(--vk-stroke) solid var(--vk-footer-border);
-  border-radius: var(--vk-radius-pill);
-}
-
-.vk-footer-newsletter:focus-within {
-  outline: var(--vk-stroke-strong) solid var(--vk-paper-aged);
-  outline-offset: 4px;
-}
-
-.vk-footer-newsletter input {
-  flex: 1;
-  min-width: 0;
-  width: 100%;
-  padding: var(--vk-space-2) 0;
-  border: 0;
-  outline: none;
-  background: transparent;
-  color: var(--vk-footer-text);
-  font: var(--vk-weight-regular) clamp(var(--vk-type-caption), .9vw, var(--vk-type-body)) / var(--vk-leading-body) var(--vk-sans);
-}
-
-.vk-footer-newsletter input::placeholder {
-  color: var(--vk-footer-muted);
-  opacity: 1;
-}
-
-.vk-footer-subscribe {
+.vk-footer-explore {
   display: inline-flex;
-  flex: 0 0 auto;
-  align-self: stretch;
   align-items: center;
   justify-content: center;
-  gap: var(--vk-space-2);
-  min-width: clamp(88px, 7vw, 120px);
-  padding: var(--vk-space-2) var(--vk-space-3);
-  border: 0;
+  gap: var(--vk-space-3);
+  min-height: 48px;
+  padding: .7rem 1.25rem;
+  border: 1px solid var(--vk-footer-border);
   border-radius: var(--vk-radius-pill);
-  background: var(--vk-paper);
-  color: var(--vk-footer-bg);
-  font: var(--vk-weight-medium) clamp(var(--vk-type-caption), .85vw, var(--vk-type-label)) / var(--vk-leading-body) var(--vk-sans);
-  white-space: nowrap;
+  font-weight: var(--vk-weight-medium);
+  text-decoration: none;
 }
-
-.vk-footer-subscribe:not(:disabled):hover {
-  background: var(--vk-paper-aged);
-}
-
-.vk-footer-icon {
-  display: block;
-  flex: 0 0 auto;
-  width: 20px;
-  height: 20px;
-  background: currentColor;
-  mask: var(--vk-footer-icon-image) center / contain no-repeat;
-}
-
-.vk-footer-mail-icon { --vk-footer-icon-image: url("../../assets/images/footer/mail.svg"); }
-.vk-footer-bell-plus-icon { --vk-footer-icon-image: url("../../assets/images/footer/bell-plus.svg"); }
+.vk-footer-explore:hover { background: var(--vk-paper); color: var(--vk-footer-bg); }
 
 .vk-footer-about {
   display: flex;
@@ -281,7 +227,7 @@
   }
 }
 
-/* Mobile: bản tin trước, hai nhóm liên kết cạnh nhau, thương hiệu ở cuối. */
+/* Mobile: lời mời trước, hai nhóm liên kết cạnh nhau, thương hiệu ở cuối. */
 @media (max-width: 800px) {
   .site-footer {
     --vk-footer-gutter: clamp(var(--vk-space-4), 5vw, var(--vk-space-6));
@@ -311,27 +257,6 @@
     margin-inline: 0;
     font-size: var(--vk-type-body);
     text-wrap: pretty;
-  }
-
-  .vk-footer-newsletter {
-    max-width: none;
-    min-height: 56px;
-    padding-left: var(--vk-space-3);
-  }
-
-  .vk-footer-newsletter input {
-    font-size: var(--vk-type-body);
-  }
-
-  .vk-footer-subscribe {
-    min-width: 88px;
-    padding-inline: var(--vk-space-3);
-    font-size: var(--vk-type-label);
-  }
-
-  .vk-footer-subscribe .vk-footer-icon {
-    width: 16px;
-    height: 16px;
   }
 
   .vk-footer-project {
@@ -387,10 +312,6 @@
 }
 
 @media (max-width: 359px) {
-  .vk-footer-newsletter > .vk-footer-icon {
-    display: none;
-  }
-
   .vk-footer-project {
     font-size: var(--vk-type-body);
   }

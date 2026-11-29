@@ -12,9 +12,20 @@ async function attachSampleArticle(page, entity = "evt/evt0001", articleId = "ar
   });
 }
 
+test("Hoa Lư và bài 968 có sidebar desktop, một cột mobile", async ({ page }) => {
+  for (const path of [firstPath, hoaLuPath]) {
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto(path);
+    await expect(page.locator(".vk-detail-reading")).toHaveCSS("display", "grid");
+    await expect(page.locator(".vk-detail-contents")).toHaveCSS("position", "sticky");
+    await page.setViewportSize({ width: 390, height: 844 });
+    await expect(page.locator(".vk-detail-reading")).not.toHaveCSS("display", "grid");
+    await expect(page.locator(".vk-detail-contents")).toHaveCSS("position", "static");
+  }
+});
+
 test("ảnh bài viết có chú thích và bài vẫn đọc được khi ảnh lỗi", async ({ page }) => {
   await attachSampleArticle(page);
-  await attachSampleArticle(page, "plc/plc0001", "art0081");
   await page.goto(firstPath);
   const map = page.locator("#detail-context > p + figure:has(+ p)");
   await map.scrollIntoViewIfNeeded();
@@ -34,14 +45,32 @@ test("ảnh bài viết có chú thích và bài vẫn đọc được khi ảnh
   await expect(page.locator("#detail-cover")).toBeHidden();
   await page.getByRole("link", { name: "Tìm hiểu thêm về kinh đô Hoa Lư" }).click();
   await expect(page).toHaveURL(hoaLuPath);
+  await expect(page.locator("#detail-content > section")).toHaveCount(4);
+  await expect(page.locator("#detail-cover img")).toBeVisible();
+  await expect(page.locator(".vk-detail-audio")).toHaveCount(0);
+  await expect.poll(() => page.locator("#detail-cover img").evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
+  const coverBox = await page.locator("#detail-cover img").boundingBox();
+  const coverNatural = await page.locator("#detail-cover img").evaluate(img => ({ w: img.naturalWidth, h: img.naturalHeight }));
+  expect(Math.abs((coverBox.width / coverBox.height) - (coverNatural.w / coverNatural.h))).toBeLessThan(0.05);
   const inlineFigure = page.locator("#sec002 figure");
   await inlineFigure.scrollIntoViewIfNeeded();
   await expect.poll(() => inlineFigure.getByRole("img").evaluate(image => image.naturalWidth)).toBeGreaterThan(0);
+  const brickBox = await inlineFigure.locator("img").boundingBox();
+  expect(brickBox.width).toBeGreaterThanOrEqual(240);
+  expect(brickBox.width).toBeLessThanOrEqual(280);
   await expect(inlineFigure.getByRole("link", { name: "Ảnh: Nguyễn Thanh Quang" })).toHaveAttribute(
     "href", /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/,
   );
   await expect(inlineFigure.getByRole("link", { name: "CC BY-SA 3.0" })).toHaveAttribute(
     "href", "https://creativecommons.org/licenses/by-sa/3.0/",
+  );
+
+  const excavation = page.locator("#sec004 figure");
+  await excavation.scrollIntoViewIfNeeded();
+  await expect.poll(() => excavation.getByRole("img").evaluate(image => image.naturalWidth)).toBe(953);
+  await expect(excavation.locator("figcaption")).toContainText("2024");
+  await expect(excavation.getByRole("link", { name: "CC BY-NC-ND 4.0" })).toHaveAttribute(
+    "href", "https://creativecommons.org/licenses/by-nc-nd/4.0/",
   );
 
   await page.route("**/assets/img/img0006.webp", route => route.fulfill({ status: 404 }));
@@ -116,7 +145,7 @@ test("trình phát Nghe câu chuyện hỗ trợ phát, tạm dừng, tua, tốc
   await expect(player.getByRole("button", { name: "Phát câu chuyện" })).toBeVisible();
   expect(await audio.evaluate(el => el.paused)).toBe(true);
 
-  await page.goto(secondPath);
+  await page.goto(personPath);
   await expect(page.locator("#detail-article")).toBeVisible();
   await expect(page.locator(".vk-detail-audio")).toHaveCount(0);
 });
@@ -334,4 +363,56 @@ test("không tràn ngang trên mobile", async ({ page }) => {
   await page.goto(firstPath);
   await expect(page.locator("#detail-article")).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+});
+
+
+test("Trận Bạch Đằng (1288): chế độ immersive, lược đồ tương tác, phóng to và responsive", async ({ page }) => {
+  const errors = [];
+  page.on("pageerror", err => errors.push(err.message));
+
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto("/chuyen-su/su-kien/tran-bach-dang-1288");
+  await expect(page.locator("#detail-article")).toBeVisible();
+  await expect(page.locator("body")).toHaveClass(/vk-detail-page--immersive/);
+  await expect(page.locator("body")).toHaveClass(/vk-detail-page--sidebar/);
+  await expect(page.locator(".vk-detail-audio")).toBeVisible();
+  await expect(page.locator("#detail-content > section")).toHaveCount(4);
+
+  const coverImg = page.locator("#detail-cover img");
+  await expect(coverImg).toBeVisible();
+  await expect.poll(() => coverImg.evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
+
+  for (const selector of ["#detail-context img", "#sec001 img", "#sec002 img", "#sec003 img"]) {
+    const img = page.locator(selector);
+    await img.scrollIntoViewIfNeeded();
+    await expect.poll(() => img.evaluate(el => el.naturalWidth)).toBeGreaterThan(0);
+  }
+
+  const explorer = page.locator("#detail-stage-explorer");
+  await explorer.scrollIntoViewIfNeeded();
+  await expect(explorer).toBeVisible();
+  await expect(explorer.locator(".vk-stage-progress")).toHaveText("1 / 4");
+
+  await explorer.locator(".vk-stage-nav--next").click();
+  await expect(explorer.locator(".vk-stage-progress")).toHaveText("2 / 4");
+  await expect(explorer.locator(".vk-stage-step-title")).toContainText("Vân Đồn");
+
+  await explorer.locator(".vk-stage-tab").nth(3).click();
+  await expect(explorer.locator(".vk-stage-progress")).toHaveText("4 / 4");
+  await expect(explorer.locator(".vk-stage-image")).toHaveAttribute("src", "/assets/img/img0028.webp");
+  await expect.poll(() => explorer.locator(".vk-stage-image").evaluate(el => el.naturalWidth)).toBe(1440);
+
+  await explorer.locator(".vk-stage-zoom").click();
+  const dialog = explorer.locator(".vk-stage-dialog[open]");
+  await expect(dialog).toBeVisible();
+  await expect.poll(() => dialog.locator(".vk-stage-dialog-image").evaluate(el => el.naturalWidth)).toBe(1440);
+  await dialog.locator(".vk-stage-dialog-close").click();
+  await expect(explorer.locator(".vk-stage-dialog[open]")).toHaveCount(0);
+
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect(explorer).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  expect(errors).toEqual([]);
 });

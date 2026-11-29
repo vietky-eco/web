@@ -32,22 +32,25 @@
   <link rel="stylesheet" href="/css/components/footer.css" />
   <link rel="stylesheet" href="/css/components/scroll-progress.css" />
   <link rel="stylesheet" href="/css/components/back-to-top.css" />
-  <link rel="stylesheet" href="/css/pages/information.css" />
+  <link rel="stylesheet" href="/css/pages/quiz.css" />
 </head>
-<body class="vk-info-page" id="top">
+<body id="top">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="vk-info-main">
-    <p class="vk-info-eyebrow">THỬ SỨC CÙNG VIỆT KÝ</p>
-    <h1>Trắc nghiệm</h1>
-    <p>Ôn lại những dấu mốc lịch sử và nét văn hóa Việt Nam qua các câu hỏi ngắn.</p>
-    <p class="vk-info-note">Bộ câu hỏi đang được biên soạn. Trong lúc chờ, bạn có thể tìm hiểu thêm qua các chuyên mục.</p>
-    <a href="/kham-pha">Khám phá các chuyên mục →</a>
+  <main id="main-content" class="quiz-main">
+    <header class="quiz-intro"><p class="quiz-kicker">THỬ SỨC CÙNG VIỆT KÝ</p><h1>Một chút tò mò.<br /><em>Thêm một chuyện xưa.</em></h1><p>Ôn lại những dấu mốc lịch sử qua các câu hỏi ngắn, cùng lời giải thích và nguồn để đọc thêm.</p></header>
+    <section class="quiz-area" aria-label="Trắc nghiệm lịch sử">
+      <div id="quiz-status" class="quiz-status" role="status">Đang tải bộ câu hỏi…</div>
+      <div id="quiz-app" hidden></div>
+      <noscript><p>Hãy bật JavaScript để chơi trắc nghiệm. Bạn có thể <a href="/kham-pha">khám phá các chuyên mục</a>.</p></noscript>
+    </section>
+    <p class="quiz-return"><a href="/kham-pha">← Khám phá các chuyên mục</a></p>
   </main>
   <div class="back-to-top-anchor"></div>
   <div id="site-footer"></div>
   <div id="site-scroll-progress"></div>
   <script src="/js/components/back-to-top.js" defer></script>
+  <script type="module" src="/js/pages/quiz.js"></script>
   <script type="module" src="/js/core/component-loader.js?v=2"></script>
 </body>
 </html>

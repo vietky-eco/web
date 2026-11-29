@@ -1,5 +1,282 @@
 [
   {
+    "id": "cul0001",
+    "type": "culture",
+    "title": "Gạch “Đại Việt quốc quân thành chuyên”",
+    "summary": "Hiện vật gạch đất nung thời Đinh – Tiền Lê thế kỷ X phát hiện tại Hoa Lư, trên thân gạch có in nổi hàng chữ Hán “Đại Việt quốc quân thành chuyên”.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [
+      "per0001",
+      "per0002"
+    ],
+    "status": "draft",
+    "articleId": "art0021",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0002",
+    "type": "culture",
+    "title": "Tiền đồng Thái Bình Hưng Bảo",
+    "summary": "Đồng tiền đúc thời Đinh, gắn với niên hiệu Thái Bình (970) dưới triều Đinh Tiên Hoàng tại kinh đô Hoa Lư.",
+    "year": null,
+    "periodId": "per0001",
+    "periodIds": [
+      "per0001"
+    ],
+    "status": "draft",
+    "articleId": "art0022",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0003",
+    "type": "culture",
+    "title": "Cột kinh Phật thời Đinh tại Hoa Lư",
+    "summary": "Hệ thống cột đá khắc kinh Phật dựng vào thời Đinh tại khu vực Cố đô Hoa Lư, phản ánh đời sống tín ngưỡng và điêu khắc đá thế kỷ X.",
+    "year": null,
+    "periodId": "per0001",
+    "periodIds": [
+      "per0001"
+    ],
+    "status": "draft",
+    "articleId": "art0023",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0004",
+    "type": "culture",
+    "title": "Bản in chữ Hán Chiếu dời đô (Thiên đô chiếu)",
+    "summary": "Trang bản in chữ Hán ghi lại văn bản Thiên đô chiếu (năm 1010) được lưu truyền trong hệ thống thư tịch và mộc bản cổ.",
+    "year": null,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "articleId": "art0024",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0005",
+    "type": "culture",
+    "title": "Đầu chim phượng đất nung thời Lý",
+    "summary": "Hiện vật trang trí kiến trúc bằng đất nung thời Lý khai quật tại khu vực Hoàng thành Thăng Long, thể hiện nghệ thuật tạo hình cung đình.",
+    "year": null,
+    "periodId": "per0003",
+    "periodIds": [
+      "per0003"
+    ],
+    "status": "draft",
+    "articleId": "art0025",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0006",
+    "type": "culture",
+    "title": "Cọc gỗ trận Bạch Đằng (1288)",
+    "summary": "Hiện vật cọc gỗ lớn vót nhọn một đầu phát hiện từ bãi cọc hạ lưu sông Bạch Đằng, hiện trưng bày tại Bảo tàng Lịch sử Quốc gia.",
+    "year": null,
+    "periodId": "per0004",
+    "periodIds": [
+      "per0004"
+    ],
+    "status": "draft",
+    "articleId": "art0026",
+    "categoryId": "hien-vat"
+  },
+  {
+    "id": "cul0007",
+    "type": "culture",
+    "title": "Tết Nguyên đán: thời khắc mở đầu năm mới",
+    "summary": "Từ tất niên đến những ngày đầu năm, Tết gắn với sinh hoạt gia đình và nhiều tập quán địa phương.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0082",
+    "categoryId": "phong-tuc"
+  },
+  {
+    "id": "cul0008",
+    "type": "culture",
+    "title": "Ngày giỗ và việc tưởng nhớ tổ tiên",
+    "summary": "Ngày giỗ là dịp nhiều gia đình tưởng nhớ người đã khuất và gặp gỡ họ hàng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0083",
+    "categoryId": "phong-tuc"
+  },
+  {
+    "id": "cul0009",
+    "type": "culture",
+    "title": "Tín ngưỡng thờ cúng Hùng Vương ở Phú Thọ",
+    "summary": "Thực hành tưởng nhớ Hùng Vương kết nối các không gian thờ tự và sinh hoạt cộng đồng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0084",
+    "categoryId": "tin-nguong"
+  },
+  {
+    "id": "cul0010",
+    "type": "culture",
+    "title": "Thực hành tín ngưỡng thờ Mẫu Tam phủ",
+    "summary": "Một truyền thống tín ngưỡng gắn với không gian thờ tự, nghi lễ và cộng đồng thực hành.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0085",
+    "categoryId": "tin-nguong"
+  },
+  {
+    "id": "cul0011",
+    "type": "culture",
+    "title": "Dân ca Quan họ Bắc Ninh",
+    "summary": "Những câu hát đối đáp tạo nên mối gắn bó giữa các cộng đồng vùng Quan họ.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0086",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0012",
+    "type": "culture",
+    "title": "Hát Xoan Phú Thọ",
+    "summary": "Hát, múa và nhịp phách cùng tạo nên một thực hành diễn xướng gắn với cộng đồng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0087",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0013",
+    "type": "culture",
+    "title": "Đờn ca tài tử Nam Bộ",
+    "summary": "Một nghệ thuật âm nhạc gắn với sinh hoạt, sự ngẫu hứng và truyền dạy giữa các thế hệ.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0088",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0014",
+    "type": "culture",
+    "title": "Ca trù: tiếng hát và không gian diễn xướng",
+    "summary": "Ca trù có nhiều hình thức gắn với thờ tự, giải trí và những cuộc hát thi.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0089",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0015",
+    "type": "culture",
+    "title": "Hội Gióng ở đền Phù Đổng và đền Sóc",
+    "summary": "Hai không gian lễ hội gắn với câu chuyện Thánh Gióng và cộng đồng thực hành.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0090",
+    "categoryId": "le-hoi"
+  },
+  {
+    "id": "cul0016",
+    "type": "culture",
+    "title": "Tết Trung thu: đêm trăng và sinh hoạt cộng đồng",
+    "summary": "Tết Trung thu gắn với ngắm trăng, đồ chơi và những cuộc vui của nhiều thế hệ.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0091",
+    "categoryId": "le-hoi"
+  },
+  {
+    "id": "cul0017",
+    "type": "culture",
+    "title": "Thành nhà Hồ: tường đá giữa cảnh quan",
+    "summary": "Di sản thành đá ở Thanh Hóa gắn với quy hoạch đô thành cuối thế kỷ XIV.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0092",
+    "categoryId": "di-tich"
+  },
+  {
+    "id": "cul0018",
+    "type": "culture",
+    "title": "Hoàng thành Thăng Long: những lớp thời gian",
+    "summary": "Các công trình và dấu tích khảo cổ giúp đọc lịch sử lâu dài của khu trung tâm Hoàng thành.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0093",
+    "categoryId": "di-tich"
+  },
+  {
+    "id": "cul0019",
+    "type": "culture",
+    "title": "Thánh địa Mỹ Sơn: đền tháp và dấu tích Champa",
+    "summary": "Quần thể đền tháp ở Quảng Nam cho thấy dấu tích kiến trúc và đời sống tôn giáo Champa.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0094",
+    "categoryId": "di-tich"
+  },
+  {
+    "id": "cul0020",
+    "type": "culture",
+    "title": "Nhã nhạc: âm nhạc trong nghi lễ cung đình",
+    "summary": "Nhã nhạc gắn với nghi lễ cung đình và hành trình gìn giữ âm nhạc qua thời gian.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0095",
+    "categoryId": "nghe-thuat"
+  },
+  {
+    "id": "cul0021",
+    "type": "culture",
+    "title": "Thực hành Then của người Tày, Nùng, Thái",
+    "summary": "Then kết hợp nghi lễ, lời hát và đàn tính trong đời sống tinh thần của cộng đồng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0096",
+    "categoryId": "tin-nguong"
+  },
+  {
+    "id": "cul0022",
+    "type": "culture",
+    "title": "Phố cổ Hội An: dấu vết một thương cảng",
+    "summary": "Kiến trúc và mạng lưới đường phố Hội An lưu giữ dấu vết giao lưu của một thương cảng.",
+    "year": null,
+    "periodId": null,
+    "periodIds": [],
+    "status": "draft",
+    "articleId": "art0097",
+    "categoryId": "di-tich"
+  },
+  {
     "id": "evt0001",
     "type": "event",
     "title": "Thống nhất đất nước, lập Đại Cồ Việt (968)",
@@ -23,7 +300,7 @@
     "id": "evt0002",
     "type": "event",
     "title": "Biến cố cung đình nhà Đinh (979)",
-    "summary": "Năm 979, Đinh Tiên Hoàng và Đinh Liễn bị sát hại. Đinh Toàn còn nhỏ lên nối ngôi; Lê Hoàn giữ vai trò nhiếp chính trong bối cảnh triều đình biến động.",
+    "summary": "Chỉ hơn một thập kỷ sau khi Đại Cồ Việt ra đời, triều đình Hoa Lư phải đối mặt với một biến cố lớn. Đinh Tiên Hoàng và con trưởng Đinh Liễn bị sát hại, ngôi báu được truyền cho một hoàng tử mới sáu tuổi. Điều gì đã xảy ra trong những năm cuối của triều Đinh, khiến quyền lực chuyển sang tay Lê Hoàn?",
     "year": 979,
     "periodId": "per0001",
     "periodIds": [
@@ -34,7 +311,7 @@
       "sortYear": 979,
       "label": "979"
     },
-    "articleId": null,
+    "articleId": "art0002",
     "placeIds": [
       "plc0001"
     ]
@@ -63,7 +340,7 @@
     "id": "evt0004",
     "type": "event",
     "title": "Kháng chiến chống Tống (981)",
-    "summary": "Năm 981, Lê Hoàn lãnh đạo quân Đại Cồ Việt chống cuộc tiến công của nhà Tống và giành thắng lợi, bảo vệ nền độc lập.",
+    "summary": "Vừa lên ngôi hoàng đế, Lê Hoàn đã phải đối mặt với một thử thách lớn: quân Tống chuẩn bị tiến đánh Đại Cồ Việt. Trong hoàn cảnh triều đình còn nhiều biến động, vị vua mới đã làm thế nào để bảo vệ nền độc lập mà các thế hệ trước vừa gây dựng?",
     "year": 981,
     "periodId": "per0002",
     "periodIds": [
@@ -74,7 +351,7 @@
       "sortYear": 981,
       "label": "981"
     },
-    "articleId": null,
+    "articleId": "art0004",
     "placeIds": [
       "plc0003"
     ]
@@ -119,7 +396,7 @@
   {
     "id": "evt0007",
     "type": "event",
-    "title": "Kháng chiến chống Mông Cổ (1258)",
+    "title": "Kháng chiến chống quân Mông Cổ (1258)",
     "summary": "Năm 1258, quân Mông Cổ tiến vào Đại Việt. Sau khi rút lui bảo toàn lực lượng, quân Trần dưới sự chỉ huy của Trần Thái Tông phản công ở Đông Bộ Đầu, buộc đối phương rút khỏi Thăng Long.",
     "year": 1258,
     "periodId": "per0004",
@@ -140,8 +417,8 @@
   {
     "id": "evt0008",
     "type": "event",
-    "title": "Kháng chiến chống Nguyên (1285)",
-    "summary": "Đại Việt chống cuộc xâm lược của nhà Nguyên. Đề cương gồm chuẩn bị lực lượng, rút lui chiến lược và các đợt phản công năm 1285.",
+    "title": "Kháng chiến chống quân Nguyên (1285)",
+    "summary": "Đại Việt chống cuộc xâm lược của quân Nguyên. Đề cương gồm chuẩn bị lực lượng, rút lui chiến lược và các đợt phản công năm 1285.",
     "year": 1285,
     "periodId": "per0004",
     "periodIds": [
@@ -160,7 +437,7 @@
     "id": "evt0009",
     "type": "event",
     "title": "Trận Bạch Đằng (1288)",
-    "summary": "Năm 1288, quân Trần do Trần Hưng Đạo chỉ huy đánh bại đạo quân thủy Nguyên rút qua sông Bạch Đằng, sử dụng trận địa cọc kết hợp với thủy triều và quân mai phục.",
+    "summary": "Sau nhiều tháng tiến quân vào Đại Việt, quân Nguyên buộc phải tìm đường rút lui. Tuy nhiên, tại vùng cửa sông Bạch Đằng, quân dân nhà Trần đã chuẩn bị một trận đánh có ý nghĩa quyết định. Bằng cách tận dụng địa hình, thủy triều và sự phối hợp giữa các lực lượng, Trần Hưng Đạo đã góp phần kết thúc cuộc xâm lược Đại Việt lần thứ ba của nhà Nguyên.",
     "year": 1288,
     "periodId": "per0004",
     "periodIds": [
@@ -171,7 +448,7 @@
       "sortYear": 1288,
       "label": "1288"
     },
-    "articleId": null,
+    "articleId": "art0006",
     "placeIds": [
       "plc0003"
     ]
@@ -180,7 +457,7 @@
     "id": "evt0010",
     "type": "event",
     "title": "Dời đô ra Thăng Long (1010)",
-    "summary": "Năm 1010, vua Lý Thái Tổ dời đô từ Hoa Lư ra Thăng Long, mở đầu thời kỳ kinh đô đặt tại đây dưới triều Lý.",
+    "summary": "Trong hơn bốn mươi năm, Hoa Lư là nơi các triều đại đầu tiên xây dựng và bảo vệ nhà nước Đại Cồ Việt. Thế nhưng, chỉ một năm sau khi lên ngôi, Lý Thái Tổ quyết định rời kinh đô cũ để đến thành Đại La. Vì sao nhà vua lựa chọn vùng đất này làm nơi xây dựng cơ nghiệp lâu dài?",
     "year": 1010,
     "periodId": "per0003",
     "periodIds": [
@@ -191,7 +468,7 @@
       "sortYear": 1010,
       "label": "1010"
     },
-    "articleId": null,
+    "articleId": "art0005",
     "placeIds": [
       "plc0001",
       "plc0002"
@@ -677,7 +954,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0027"
   },
   {
     "id": "per0002",
@@ -687,7 +965,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0028"
   },
   {
     "id": "per0003",
@@ -697,7 +976,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0029"
   },
   {
     "id": "per0004",
@@ -707,7 +987,8 @@
     "year": null,
     "periodId": null,
     "periodIds": [],
-    "status": "draft"
+    "status": "draft",
+    "articleId": "art0030"
   },
   {
     "id": "plc0001",
@@ -722,7 +1003,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0081"
   },
   {
     "id": "plc0002",
@@ -736,7 +1017,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0015"
   },
   {
     "id": "plc0003",
@@ -750,7 +1031,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0016"
   },
   {
     "id": "plc0005",
@@ -763,7 +1044,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0017"
   },
   {
     "id": "plc0006",
@@ -777,7 +1058,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0018"
   },
   {
     "id": "plc0008",
@@ -790,7 +1071,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0019"
   },
   {
     "id": "plc0018",
@@ -803,7 +1084,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0020"
   },
   {
     "id": "ppl0001",
@@ -816,7 +1097,7 @@
       "per0001"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0003"
   },
   {
     "id": "ppl0002",
@@ -830,7 +1111,7 @@
       "per0002"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0007"
   },
   {
     "id": "ppl0003",
@@ -844,7 +1125,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0008"
   },
   {
     "id": "ppl0004",
@@ -857,7 +1138,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0009"
   },
   {
     "id": "ppl0005",
@@ -870,7 +1151,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0010"
   },
   {
     "id": "ppl0006",
@@ -883,7 +1164,7 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0011"
   },
   {
     "id": "ppl0015",
@@ -896,7 +1177,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0012"
   },
   {
     "id": "ppl0016",
@@ -909,7 +1190,7 @@
       "per0003"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0013"
   },
   {
     "id": "ppl0030",
@@ -922,6 +1203,6 @@
       "per0004"
     ],
     "status": "draft",
-    "articleId": null
+    "articleId": "art0014"
   }
 ]

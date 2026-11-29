@@ -5,10 +5,34 @@
   "periodIds": [
     "per0004"
   ],
-  "articleId": null,
+  "articleId": "art0011",
+  "avatarImageId": "img0036",
+  "coverImageId": "img0036",
   "status": "draft",
   "sourceIds": [
     "src0015"
+  ],
+  "related": [
+    {
+      "targetId": "evt0020",
+      "label": "Hội nghị Bình Than (1282)"
+    },
+    {
+      "targetId": "evt0036",
+      "label": "Hịch tướng sĩ trong chuẩn bị kháng chiến chống Nguyên"
+    },
+    {
+      "targetId": "evt0008",
+      "label": "Kháng chiến chống Nguyên (1285)"
+    },
+    {
+      "targetId": "evt0009",
+      "label": "Trận Bạch Đằng (1288)"
+    },
+    {
+      "targetId": "plc0003",
+      "label": "Sông Bạch Đằng"
+    }
   ],
   "editorialNotes": "Đối chiếu ngày 2026-11-06: BTLSQG đăng lại kienthuc.net.vn, 10 trận thủy chiến kinh điển trong sử Việt (2); mục Trận Bạch Đằng năm 1288: https://baotanglichsu.vn/vi/Articles/2001/66590/10-tran-thuy-chien-kinh-djien-trong-su-viet-2.html\nBản nháp chờ nhóm review nội dung; sourceIds đã gắn với bản ghi nguồn. Việc truy xuất được nguồn không phải phê duyệt công bố.\nKhông tự thêm ngày sinh, ngày mất hoặc quan hệ gia đình ngoài nội dung đã đối chiếu.\nĐối chiếu bổ sung ngày 2026-11-06: BTLSQG, Tìm hiểu về những chiếc cọc Bạch Đằng (năm 1288) hiện đang trưng bày ở Bảo tàng Lịch sử quốc gia; đoạn về Trần Hưng Đạo/Trần Quốc Tuấn và thủy triều: https://baotanglichsu.vn/VI/Articles/3096/18594/tim-hieu-ve-nhung-chiec-coc-bach-djang-nam-1288-hien-djang-trung-bay-o-bao-tang-lich-su-quoc-gia.html\nRà soát nguồn ngày 2026-11-06: src0015, phần Trần Hưng Đạo chỉ huy trận Bạch Đằng 1288; URL đối chiếu bổ sung về Trần Quốc Tuấn trong ghi chú được giữ nguyên.",
   "title": "Trần Quốc Tuấn (Trần Hưng Đạo)",

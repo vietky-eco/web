@@ -6,10 +6,29 @@
     "per0003",
     "per0004"
   ],
-  "articleId": null,
+  "articleId": "art0018",
+  "coverImageId": "img0039",
   "status": "draft",
   "sourceIds": [
     "src0007"
+  ],
+  "related": [
+    {
+      "targetId": "evt0013",
+      "label": "Dựng Văn Miếu (1070)"
+    },
+    {
+      "targetId": "evt0015",
+      "label": "Lập Quốc Tử Giám (1076)"
+    },
+    {
+      "targetId": "ppl0016",
+      "label": "Lý Thánh Tông"
+    },
+    {
+      "targetId": "plc0002",
+      "label": "Kinh thành Thăng Long"
+    }
   ],
   "editorialNotes": "Đối chiếu ngày 2026-11-06: Trung tâm Hoạt động VHKH Văn Miếu – Quốc Tử Giám, Nội tự Văn Miếu – Quốc Tử Giám; đoạn khởi dựng 1070 dưới triều Lý Thánh Tông: https://vanmieu.gov.vn/vi/inner-temple\nBản nháp chờ nhóm review nội dung; sourceIds đã gắn với bản ghi nguồn. Việc truy xuất được nguồn không phải phê duyệt công bố.\nKhông suy diễn tọa độ, ranh giới hiện đại hoặc đồng nhất toàn bộ kiến trúc hiện còn với niên đại khởi dựng.\nRà soát nguồn ngày 2026-11-06: src0007, đoạn vị trí phía nam kinh thành Thăng Long và khởi dựng Văn Miếu năm 1070 dưới triều Lý Thánh Tông.",
   "title": "Văn Miếu",

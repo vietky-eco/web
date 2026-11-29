@@ -1,0 +1,59 @@
+{
+  "id": "art0013",
+  "entityId": "ppl0016",
+  "title": "Lý Thánh Tông",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0033",
+  "context": "Lý Thánh Tông (tên húy là Lý Nhật Tôn) là vị hoàng đế thứ ba của triều Lý, trị vì từ năm 1054 đến năm 1072.\n\nTriều đại của ông gắn liền với hai dấu mốc có ý nghĩa sâu rộng về chủ quyền và văn hiến: quyết định đổi quốc hiệu từ Đại Cồ Việt sang Đại Việt năm 1054 và việc khởi dựng Văn Miếu tại Thăng Long năm 1070.",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Đặt quốc hiệu Đại Việt năm 1054",
+      "body": "Ngay sau khi lên ngôi năm 1054, Lý Thánh Tông quyết định đổi quốc hiệu của đất nước từ Đại Cồ Việt thành Đại Việt.\n\nViệc lựa chọn tên gọi Đại Việt thể hiện sự trưởng thành và vị thế tự cường của một quốc gia độc lập có nền tảng chính trị, kinh tế và văn hóa ổn định sau gần một thế kỷ tự chủ kể từ thời Đinh – Tiền Lê.\n\nQuốc hiệu Đại Việt từ đó được duy trì qua nhiều triều đại tiếp theo, trở thành tên gọi gắn bó mật thiết với bản sắc lịch sử dân tộc.",
+      "imageId": "img0016",
+      "imageAfterParagraph": 3
+    },
+    {
+      "id": "sec002",
+      "heading": "Khởi dựng Văn Miếu năm 1070 và mở mang học thuật",
+      "body": "Dù Phật giáo giữ ảnh hưởng sâu đậm trong đời sống tinh thần thời Lý, Lý Thánh Tông vẫn nhận rõ vai trò của Nho học trong việc đào tạo nhân tài và tổ chức bộ máy hành chính.\n\nNăm 1070, nhà vua cho xây dựng Văn Miếu tại phía nam kinh thành Thăng Long để thờ Khổng Tử và các bậc tiên hiền, đồng thời cho các hoàng tử tới đây học tập.\n\nCông trình này là tiền thân trực tiếp của Quốc Tử Giám được lập vào năm 1076 dưới triều vua kế vị Lý Nhân Tông, đặt nền móng cho truyền thống khoa cử và tôn sư trọng đạo ở Đại Việt."
+    },
+    {
+      "id": "sec003",
+      "heading": "Chính sự khoan hòa và dấu ấn trị vì",
+      "body": "Trong việc trị nước, Lý Thánh Tông nổi tiếng bởi nhiều chính sách khoan dung với dân chúng và tù nhân; sử sách chép những câu chuyện nhà vua quan tâm tới cảnh ngộ người nghèo khó trong mùa đông giá rét hay giảm nhẹ hình phạt.\n\nỞ mặt đối ngoại, triều đình dưới thời ông vừa giữ vững cương vực phía Nam qua cuộc tiến quân năm 1069, vừa tích cực củng cố nội lực đất nước trước nguy cơ xung đột từ phương Bắc.\n\nVới tầm nhìn kết hợp giữa ý thức chủ quyền quốc gia và trọng dụng học thuật, Lý Thánh Tông được xem là một trong những vị minh quân tiêu biểu của triều Lý."
+    }
+  ],
+  "sourceIds": [
+    "src0006",
+    "src0007"
+  ],
+  "references": [
+    {
+      "citation": "Vũ Tiến Đức (2013). Những năm Ngọ trong sử Việt có gì đặc biệt? Bảo tàng Lịch sử quốc gia, đăng lại từ kienthuc.net.vn.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/15550/nhung-nam-ngo-trong-su-viet-co-gi-djac-biet.html",
+      "locator": "Mục Những năm Ngọ ý nghĩa về nội trị, ghi nhận sự kiện đổi quốc hiệu Đại Việt năm 1054."
+    },
+    {
+      "citation": "Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám. Nội tự Văn Miếu – Quốc Tử Giám.",
+      "url": "https://vanmieu.gov.vn/vi/inner-temple",
+      "locator": "Tư liệu về việc khởi dựng Văn Miếu năm 1070 dưới triều Lý Thánh Tông."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Đại Việt",
+      "description": "Quốc hiệu do vua Lý Thánh Tông đặt năm 1054 thay cho Đại Cồ Việt."
+    },
+    {
+      "term": "Văn Miếu",
+      "description": "Nơi thờ Khổng Tử và các bậc hiền triết được khởi dựng năm 1070 tại Thăng Long."
+    },
+    {
+      "term": "Quốc Tử Giám",
+      "description": "Trường học cao cấp của triều đình đặt bên cạnh Văn Miếu từ năm 1076."
+    }
+  ],
+  "editorialNotes": "Hồ sơ nhân vật Lý Thánh Tông, đối chiếu src0006 và src0007. Dùng tranh minh họa nhân vật img0033 làm ảnh bìa và ảnh Đoan Môn Hoàng thành Thăng Long img0016 minh họa bối cảnh kinh đô."
+}

@@ -32,31 +32,29 @@
   <link rel="stylesheet" href="/css/components/footer.css" />
   <link rel="stylesheet" href="/css/components/scroll-progress.css" />
   <link rel="stylesheet" href="/css/components/back-to-top.css" />
-  <link rel="stylesheet" href="/css/pages/information.css" />
+  <link rel="stylesheet" href="/css/pages/map.css" />
 </head>
-<body id="top" class="vk-info-page">
+<body id="top">
   <a class="vk-skip-link" href="#main-content">Đến nội dung chính</a>
   <div id="site-header"></div>
-  <main id="main-content" class="vk-info-main">
-    <p class="vk-info-eyebrow">DẤU XƯA</p>
-    <h1>Bản đồ lịch sử</h1>
-    <p>Lịch sử qua không gian địa lý</p>
-    <h2>Cùng chuyên mục</h2>
-    <nav aria-label="Cùng chuyên mục">
-      <ul>
-        <li><a href="/dau-xua/dia-danh">Địa danh lịch sử</a></li>
-        <li><a href="/dau-xua/di-tich">Di tích &amp; Kiến trúc</a></li>
-        <li><a href="/dau-xua/hien-vat">Hiện vật lịch sử</a></li>
-      </ul>
-    </nav>
-    <p class="vk-info-note">
-      Nội dung đang được biên soạn. Các bài viết sẽ được bổ sung tại đây.
-    </p>
+  <main id="main-content" class="map-main">
+    <header class="map-intro"><p class="map-label">DẤU XƯA / ĐỊA DANH</p><h1>Đi tìm dấu xưa<br /><em>qua địa danh.</em></h1><p>Chọn một địa danh để đọc câu chuyện và tìm hiểu những dấu mốc gắn với nơi ấy.</p></header>
+    <section class="map-explorer" aria-labelledby="map-title">
+      <div class="map-heading"><div><p class="map-label">KHÁM PHÁ ĐỊA DANH</p><h2 id="map-title">Những nơi lưu dấu lịch sử</h2></div><p>Các điểm được đặt theo tọa độ di sản hiện nay. Bản đồ không mô tả ranh giới lịch sử.</p></div>
+      <div id="map-status" class="map-status" role="status">Đang tải địa danh…</div>
+      <div id="map-content" class="map-layout" hidden>
+        <div class="map-surface"><h3>Bản đồ tọa độ địa danh</h3><svg id="map-diagram" viewBox="0 0 720 430" role="group" aria-label="Bản đồ tọa độ các điểm di sản, dùng phím Tab để chọn"></svg><p>Trục là kinh độ và vĩ độ; điểm đại diện cho di sản hiện nay, không phải phạm vi toàn bộ địa danh. Không dùng để đo khoảng cách.</p></div>
+        <div class="map-side"><label for="map-place-select">Chọn địa danh</label><select id="map-place-select"></select><div id="map-details" class="map-details" aria-live="polite"></div></div>
+      </div>
+      <noscript><p>Cần bật JavaScript để chọn địa danh. Bạn có thể xem <a href="/dau-xua/dia-danh">danh mục địa danh</a>.</p></noscript>
+      <p class="map-more"><a href="/dau-xua/dia-danh">Xem danh mục địa danh →</a></p>
+    </section>
   </main>
   <div class="back-to-top-anchor"></div>
   <div id="site-footer"></div>
   <div id="site-scroll-progress"></div>
   <script src="/js/components/back-to-top.js" defer></script>
+  <script type="module" src="/js/pages/map.js"></script>
   <script type="module" src="/js/core/component-loader.js?v=2"></script>
 </body>
 </html>

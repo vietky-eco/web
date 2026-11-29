@@ -1,0 +1,56 @@
+{
+  "id": "art0024",
+  "entityId": "cul0004",
+  "title": "Bản in chữ Hán Chiếu dời đô (Thiên đô chiếu)",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0018",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Hình thức trang sách khắc bản cổ",
+      "body": "Tư liệu là trang bản in chữ Hán đóng theo khổ sách truyền thống gập đôi giữa trang (có đường biên khung, cột dòng thẳng hàng và dấu triện đỏ ở góc trên).",
+      "imageId": "img0018",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec002",
+      "heading": "Nội dung văn bản Thiên đô chiếu",
+      "body": "Trang in lưu giữ nguyên văn bài Thiên đô chiếu (Chiếu dời đô) ban hành năm 1010 dưới triều Lý Thái Tổ, trình bày lý do chuyển kinh đô từ Hoa Lư ra thành Đại La.",
+      "imageAfterParagraph": 1
+    },
+    {
+      "id": "sec003",
+      "heading": "Giá trị văn bản học",
+      "body": "Bản chụp chữ Hán là nguồn đối chiếu trực tiếp giúp bảo toàn nguyên văn Hán tự của một văn kiện hành chính quan trọng đầu thế kỷ XI.",
+      "imageAfterParagraph": 1
+    }
+  ],
+  "sourceIds": [
+    "src0004",
+    "src0055"
+  ],
+  "references": [
+    {
+      "citation": "Chiếu dời đô (Thiên đô chiếu) trong sử liệu chữ Hán. Wikimedia Commons. Phạm vi công cộng.",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%81%B7%E9%83%BD%E8%A9%94.jpg",
+      "locator": "Mục Summary và Licensing."
+    },
+    {
+      "citation": "Trường Lương (tổng hợp, 2018). Lý Thái Tổ - người con tinh thần của Phật giáo, vị vua khai mở Thăng Long. Hoàng thành Thăng Long, Trung tâm Bảo tồn di sản Thăng Long – Hà Nội.",
+      "url": "https://hoangthanhthanglong.vn/ly-thai-to-nguoi-con-tinh-than-cua-phat-giao-vi-vua-khai-mo-thang-long/",
+      "locator": "Các đoạn sau phần giới thiệu Lý Thái Tổ: Lê Long Đĩnh mất năm 1009, Lý Công Uẩn lên ngôi tại Hoa Lư; đoạn về quyết định dời đô ra Đại La năm 1010."
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Thiên đô chiếu",
+      "description": "Tên gọi chữ Hán của bản Chiếu dời đô năm 1010."
+    },
+    {
+      "term": "Khắc bản",
+      "description": "Kỹ thuật khắc chữ lên ván gỗ để in sách sử liệu truyền thống."
+    }
+  ],
+  "editorialNotes": "Tập trung vào đặc điểm bản in chữ Hán theo src0055 và mốc 1010 từ src0004."
+}

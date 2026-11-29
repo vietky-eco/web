@@ -1,5 +1,5 @@
 @scope (.period-scroll) {
-:scope { --wine: #850c09; --turn: 350ms; --ease: cubic-bezier(.35,.05,.25,1); font-family: "Times New Roman", Times, serif; margin-inline: auto; }
+:scope { --wine: var(--vk-son, #8B1E1E); --turn: 350ms; --ease: cubic-bezier(.35,.05,.25,1); font-family: "Times New Roman", Times, serif; margin-inline: auto; }
 button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 button:focus-visible { outline: 2px solid #5c170c; outline-offset: 3px; }
 
@@ -31,10 +31,10 @@ button:focus-visible { outline: 2px solid #5c170c; outline-offset: 3px; }
 .pigment {
   position: absolute; inset-block: 0;
   left: calc(var(--active-center) - var(--ink-width) / 2); width: var(--ink-width);
-  background: url("../../assets/period-scroll/ink-bleed.png") center / 100% 100% no-repeat;
+  background: var(--wine);
   mix-blend-mode: multiply;
-  opacity: .87;
-  mask-image: linear-gradient(90deg, transparent, black 7% 93%, transparent);
+  opacity: 1;
+  mask: url("../../assets/period-scroll/ink-bleed.png") center / 100% 100% no-repeat;
   transition: left var(--turn) var(--ease), width var(--turn) var(--ease);
 }
 .roller {

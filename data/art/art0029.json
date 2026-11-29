@@ -1,0 +1,60 @@
+{
+  "id": "art0029",
+  "entityId": "per0003",
+  "title": "Hồ sơ triều đại: Thời Lý (1009–1225)",
+  "status": "draft",
+  "presentation": "immersive",
+  "coverImageId": "img0016",
+  "context": "Năm 1009, Lý Công Uẩn lên ngôi hoàng đế (Lý Thái Tổ), lập nên vương triều Lý tồn tại hơn hai thế kỷ — triều đại đặt nền móng cho nền văn hiến Thăng Long rực rỡ và bộ máy nhà nước phong kiến quy củ.",
+  "contextImageId": "img0017",
+  "contextImageAfterParagraph": 1,
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Chiếu dời đô và kinh thành Thăng Long (1010)",
+      "body": "Chỉ một năm sau khi lên ngôi, Lý Thái Tổ nhận thấy vùng núi Hoa Lư chật hẹp, không đủ thế phát triển lâu dài. Mùa thu năm 1010, ông ban hành Thiên đô chiếu dời kinh đô từ Hoa Lư ra thành Đại La và đổi tên là Thăng Long.\n\nTừ trung tâm đồng bằng sông Hồng rộng mở, triều Lý xây dựng hoàng thành, cung điện, chùa tháp và quy hoạch mạng lưới giao thương khắp bốn phương.",
+      "imageId": "img0018",
+      "imageAfterParagraph": 2
+    },
+    {
+      "id": "sec002",
+      "heading": "Bộ luật Hình thư, Quốc hiệu Đại Việt và Văn Miếu",
+      "body": "Năm 1042, vua Lý Thái Tông ban hành bộ Hình thư — bộ luật thành văn đầu tiên được ghi chép trong sử sách Việt Nam, giúp việc xét xử minh bạch và thống nhất.\n\nNăm 1054, vua Lý Thánh Tông đổi quốc hiệu từ Đại Cồ Việt sang Đại Việt. Năm 1070 triều đình dựng Văn Miếu và năm 1075 mở khoa thi Minh kinh bác học đầu tiên, đặt nền móng cho nền giáo dục khoa cử Nho học.",
+      "imageId": "img0039",
+      "imageAfterParagraph": 2
+    },
+    {
+      "id": "sec003",
+      "heading": "Kháng chiến chống Tống trên phòng tuyến Như Nguyệt",
+      "body": "Trước âm mưu xâm lược của nhà Tống, thái úy Lý Thường Kiệt chủ động xuất quân đánh phá các căn cứ tập kết ở Ung Châu, Khâm Châu, Liêm Châu (1075–1076) rồi rút về xây dựng phòng tuyến kiên cố dọc bờ nam sông Như Nguyệt.\n\nNăm 1077, quân dân Đại Việt chiến đấu trên phòng tuyến Như Nguyệt, góp phần đẩy lui quân Tống.",
+      "imageId": "img0040",
+      "imageAfterParagraph": 2
+    },
+    {
+      "id": "sec004",
+      "heading": "Nghệ thuật kiến trúc và bước chuyển giao năm 1225",
+      "body": "Thời Lý chứng kiến sự thăng hoa của kiến trúc Phật giáo và điêu khắc gốm – đất nung với những tác phẩm tiêu biểu như chùa Một Cột (Diên Hựu), tháp Báo Thiên và tượng đầu chim phượng trang trí mái cung điện.\n\nTừ nửa sau thế kỷ XII, triều đình dần suy yếu bởi biến cố cung đình và cát cứ địa phương, dẫn đến cuộc chuyển giao ngôi báu từ Lý Chiêu Hoàng sang Trần Cảnh vào cuối năm 1225.",
+      "imageId": "img0020",
+      "imageAfterParagraph": 2
+    }
+  ],
+  "sourceIds": [
+    "src0004",
+    "src0005"
+  ],
+  "glossary": [
+    {
+      "term": "Thiên đô chiếu",
+      "description": "Bản chiếu do vua Lý Thái Tổ ban hành năm 1010 nêu rõ lý do dời đô từ Hoa Lư ra thành Đại La (Thăng Long)."
+    },
+    {
+      "term": "Hình thư",
+      "description": "Bộ luật thành văn đầu tiên của Đại Việt được ban hành năm 1042 dưới thời Lý Thái Tông."
+    },
+    {
+      "term": "Đại Việt",
+      "description": "Quốc hiệu chính thức được vua Lý Thánh Tông đặt năm 1054."
+    }
+  ],
+  "editorialNotes": "Hồ sơ tổng hợp triều Lý (1009–1225) đối chiếu theo src0004 và src0005."
+}
