@@ -1,0 +1,558 @@
+/* ============================================================
+   VIỆT KÝ — Trang Giới thiệu (/gioi-thieu)
+   Phong cách Editorial Heritage · Bảo tàng số · Giấy ngà & Đỏ son
+   ============================================================ */
+
+.vk-about-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  color: var(--vk-text);
+  font-family: var(--vk-sans);
+}
+
+.vk-about-main {
+  width: min(100%, var(--vk-container));
+  flex: 1;
+  margin-inline: auto;
+  padding: var(--vk-space-5) var(--vk-gutter) clamp(3.5rem, 6vw, 5.5rem);
+}
+
+.vk-about-main a:focus-visible {
+  outline: 2px solid var(--vk-focus);
+  outline-offset: 4px;
+}
+
+/* Breadcrumb đồng bộ các trang editorial trên Việt Ký */
+.vk-about-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+}
+
+.vk-about-breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.vk-about-breadcrumb a:hover {
+  color: var(--vk-son);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.vk-about-eyebrow {
+  margin: 0;
+  color: var(--vk-son);
+  font-size: var(--vk-type-caption);
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: var(--vk-tracking-label);
+  text-transform: uppercase;
+}
+
+/* ============================================================
+   ACT I · Editorial Manifesto Hero & Dấu triện Việt Ký
+   ============================================================ */
+.vk-about-hero {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: clamp(2.5rem, 6vw, 4.5rem) 0 clamp(4.25rem, 9.5vw, 7.25rem);
+  border-bottom: 1px solid var(--vk-border-strong);
+  overflow: hidden;
+  text-align: center;
+}
+
+.vk-about-hero-wash {
+  position: absolute;
+  inset: 0;
+  background-image: url("/assets/images/home/hero-horizon.webp");
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: min(1160px, 100%) auto;
+  opacity: 0.24;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  -webkit-mask-image:
+    linear-gradient(to bottom, transparent 0%, rgb(0 0 0 / 28%) 34%, rgb(0 0 0 / 88%) 72%, transparent 100%),
+    linear-gradient(to right, transparent 0%, black 14%, black 86%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to bottom, transparent 0%, rgb(0 0 0 / 28%) 34%, rgb(0 0 0 / 88%) 72%, transparent 100%),
+    linear-gradient(to right, transparent 0%, black 14%, black 86%, transparent 100%);
+  mask-composite: intersect;
+}
+
+.vk-about-manifesto {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 46rem;
+  margin-inline: auto;
+}
+
+.vk-about-stamp {
+  display: block;
+  width: clamp(58px, 6.2vw, 74px);
+  height: auto;
+}
+
+.vk-about-tagline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin: 1.35rem 0 0;
+  color: var(--vk-son);
+  font-size: 0.8125rem;
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.vk-about-tagline::before,
+.vk-about-tagline::after {
+  content: "";
+  width: 1.65rem;
+  height: 1px;
+  background: color-mix(in srgb, var(--vk-gold-deep) 65%, transparent);
+}
+
+.vk-about-manifesto h1 {
+  max-width: 15ch;
+  margin: 1rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(2.5rem, 5.4vw, 4.35rem);
+  font-weight: var(--vk-weight-semibold);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.vk-about-preface {
+  max-width: 46ch;
+  margin: 1.35rem 0 0;
+  color: var(--vk-text);
+  font-family: var(--vk-serif);
+  font-size: clamp(1.12rem, 1.65vw, 1.32rem);
+  line-height: 1.62;
+  text-wrap: pretty;
+}
+
+/* ============================================================
+   ACT II–V · Trục 2 cột Editorial kế thừa từ phiên bản main
+   ============================================================ */
+.vk-about-section {
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  padding: clamp(3rem, 5.5vw, 4.75rem) 0;
+  border-bottom: 1px solid var(--vk-border);
+  align-items: start;
+}
+
+.vk-about-section-heading h2 {
+  margin: 0.5rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(1.75rem, 2.9vw, 2.4rem);
+  font-weight: var(--vk-weight-semibold);
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.vk-about-section-heading p.vk-about-section-lead {
+  max-width: 36ch;
+  margin: 0.9rem 0 0;
+  color: var(--vk-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.72;
+}
+
+.vk-about-prose p {
+  max-width: 62ch;
+  margin: 0;
+  color: var(--vk-text);
+  font-size: 1rem;
+  line-height: 1.82;
+}
+
+.vk-about-prose p + p {
+  margin-top: 1.05rem;
+}
+
+.vk-about-inline-link {
+  color: var(--vk-link);
+  font-weight: var(--vk-weight-medium);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.vk-about-inline-link:hover {
+  color: var(--vk-link-hover);
+}
+
+/* Khung ảnh tư liệu nhẹ nhàng, đồng bộ bảo tàng số */
+.vk-about-figure {
+  margin: 1.75rem 0 0;
+}
+
+.vk-about-figure-frame {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 6px;
+  border: 1px solid color-mix(in srgb, var(--vk-ornament) 52%, var(--vk-border));
+  background: var(--vk-surface-muted);
+}
+
+.vk-about-figure-frame img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vk-about-figure figcaption {
+  margin-top: 0.65rem;
+  color: var(--vk-text-muted);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.vk-about-figure figcaption strong {
+  color: var(--vk-ink);
+}
+
+/* Bộ đôi ảnh di sản ở phần Phạm vi nội dung */
+.vk-about-diptych {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+  margin-top: 1.75rem;
+}
+
+.vk-about-diptych .vk-about-figure {
+  margin: 0;
+}
+
+/* Bảng tóm tắt 4 triều đại tối giản ở cột trái (không lặp UI Timeline) */
+.vk-about-dynasty-ledger {
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--vk-ornament) 36%, var(--vk-border));
+}
+
+.vk-about-dynasty-ledger li {
+  display: grid;
+  grid-template-columns: 7.2rem minmax(0, 1fr);
+  gap: 0.35rem 1rem;
+  padding: 0.7rem 0;
+  border-top: 1px solid color-mix(in srgb, var(--vk-ornament) 36%, var(--vk-border));
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.vk-about-dynasty-year {
+  color: var(--vk-son);
+  font-family: var(--vk-serif);
+  font-weight: var(--vk-weight-bold);
+  font-variant-numeric: tabular-nums;
+}
+
+.vk-about-dynasty-ledger strong {
+  color: var(--vk-ink);
+  font-weight: var(--vk-weight-semibold);
+}
+
+/* Danh sách editorial sạch cho Phạm vi & Hành trình khám phá */
+.vk-about-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--vk-border);
+}
+
+.vk-about-list li {
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--vk-border);
+}
+
+.vk-about-list h3 {
+  margin: 0 0 0.35rem;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: 1.3rem;
+  font-weight: var(--vk-weight-semibold);
+  line-height: 1.3;
+}
+
+.vk-about-list p {
+  max-width: 60ch;
+  margin: 0;
+  color: var(--vk-text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.66;
+}
+
+/* Liên kết khám phá kế thừa trực tiếp nhịp .vk-topic-link trên main */
+.vk-about-routes {
+  border-bottom: 1px solid var(--vk-border);
+}
+
+.vk-about-route-link {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--vk-border);
+  color: var(--vk-text);
+  text-decoration: none;
+}
+
+.vk-about-route-link strong {
+  display: block;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: 1.34rem;
+  font-weight: var(--vk-weight-semibold);
+  line-height: 1.3;
+}
+
+.vk-about-route-link small {
+  display: block;
+  max-width: 58ch;
+  margin-top: 0.32rem;
+  color: var(--vk-text-muted);
+  font-size: 0.91rem;
+  line-height: 1.6;
+}
+
+.vk-about-route-tag {
+  flex-shrink: 0;
+  color: var(--vk-son);
+  font-size: var(--vk-type-caption);
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.vk-about-route-link:hover strong {
+  color: var(--vk-son);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Khối lưu ý nguồn tư liệu kết hợp link về /nguon-tu-lieu */
+.vk-about-source-cta {
+  margin-top: 1.5rem;
+  padding-top: 0.25rem;
+}
+
+/* ============================================================
+   ACT VI · Colophon Đội ngũ phát triển (chỉ sử dụng chữ)
+   ============================================================ */
+.vk-about-colophon {
+  padding: clamp(3.25rem, 6vw, 5rem) 0 clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.vk-about-colophon-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+}
+
+.vk-about-colophon-header h2 {
+  margin: 0.5rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(1.75rem, 2.9vw, 2.4rem);
+  font-weight: var(--vk-weight-semibold);
+  line-height: 1.18;
+}
+
+.vk-about-colophon-note {
+  max-width: 44ch;
+  margin: 0;
+  color: var(--vk-text-muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.vk-about-credits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 3.25rem);
+  margin-top: clamp(2rem, 4vw, 2.75rem);
+  padding-top: 2rem;
+  border-top: 1px solid var(--vk-border-strong);
+}
+
+.vk-about-member {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.vk-about-member-role {
+  margin: 0;
+  color: var(--vk-text-muted);
+  font-size: var(--vk-type-caption);
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: var(--vk-tracking-label);
+  text-transform: uppercase;
+}
+
+.vk-about-member-role--lead {
+  color: var(--vk-son);
+}
+
+.vk-about-member h3 {
+  margin: 0.45rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(1.32rem, 1.8vw, 1.55rem);
+  font-weight: var(--vk-weight-semibold);
+  line-height: 1.25;
+}
+
+.vk-about-member-track {
+  margin: 0.35rem 0 0;
+  color: var(--vk-gold-ink);
+  font-size: 0.85rem;
+  font-weight: var(--vk-weight-medium);
+  line-height: 1.45;
+}
+
+.vk-about-member-desc {
+  margin: 0.75rem 0 0;
+  color: var(--vk-text-muted);
+  font-size: 0.92rem;
+  line-height: 1.66;
+}
+
+.vk-about-colophon-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: clamp(2.5rem, 4.5vw, 3.5rem);
+  padding-top: clamp(2rem, 4vw, 2.75rem);
+  border-top: 1px solid var(--vk-border);
+  text-align: center;
+}
+
+.vk-about-colophon-kicker {
+  margin: 0;
+  color: var(--vk-son);
+  font-size: var(--vk-type-caption);
+  font-weight: var(--vk-weight-semibold);
+  letter-spacing: var(--vk-tracking-label);
+  text-transform: uppercase;
+}
+
+.vk-about-colophon-advisor {
+  margin: 0.45rem 0 0;
+  color: var(--vk-ink);
+  font-family: var(--vk-serif);
+  font-size: clamp(1.38rem, 2.1vw, 1.7rem);
+  font-weight: var(--vk-weight-semibold);
+  line-height: 1.25;
+}
+
+.vk-about-colophon-faculty {
+  margin: 0.35rem 0 0;
+  color: var(--vk-text);
+  font-family: var(--vk-serif);
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.vk-about-colophon-rule {
+  width: 2.5rem;
+  height: 1px;
+  margin: 1.15rem 0;
+  background: color-mix(in srgb, var(--vk-gold-deep) 60%, transparent);
+}
+
+.vk-about-colophon-course {
+  margin: 0;
+  color: var(--vk-text-muted);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.vk-about-colophon-course span {
+  display: block;
+}
+
+/* ============================================================
+   Responsive Breakpoints
+   ============================================================ */
+@media (max-width: 960px) {
+  .vk-about-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.75rem;
+  }
+
+  .vk-about-credits-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .vk-about-hero {
+    padding: 2rem 0 3.75rem;
+  }
+
+  .vk-about-hero-wash {
+    background-size: 135% auto;
+    opacity: 0.18;
+  }
+
+  .vk-about-tagline {
+    gap: 0.55rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+  }
+
+  .vk-about-tagline::before,
+  .vk-about-tagline::after {
+    width: 1rem;
+  }
+
+  .vk-about-credits-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .vk-about-diptych {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .vk-about-dynasty-ledger li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.15rem;
+  }
+
+  .vk-about-route-link {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+}
