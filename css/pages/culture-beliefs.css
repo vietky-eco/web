@@ -248,6 +248,33 @@
   text-underline-offset: 0.2em;
 }
 
+.vk-beliefs-next {
+  padding-block: 2rem 2.5rem;
+  border-top: var(--vk-stroke) solid var(--vk-border);
+}
+
+.vk-beliefs-next h2 {
+  margin: 0;
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) clamp(1.5rem, 2.6vw, 2rem)/1.2 var(--vk-serif);
+}
+
+.vk-beliefs-next-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 clamp(1.5rem, 4vw, 3rem);
+  margin-top: 1.5rem;
+}
+
+.vk-beliefs-next-links .vk-topic-link strong {
+  color: var(--vk-son-deep);
+  font: var(--vk-weight-medium) 1.25rem/1.3 var(--vk-serif);
+}
+
+.vk-beliefs-next-links .vk-topic-link:focus-visible {
+  outline: var(--vk-stroke-strong) solid var(--vk-focus);
+  outline-offset: 4px;
+}
 @media (max-width: 700px) {
   .vk-beliefs-container,
   .vk-beliefs-hero-inner {
@@ -304,5 +331,10 @@
 
   .vk-beliefs-related-links a {
     min-height: 48px;
+  }
+}
+@media (max-width: 900px) {
+  .vk-beliefs-next-links {
+    grid-template-columns: 1fr;
   }
 }
