@@ -1,0 +1,27 @@
+{
+  "id": "art0050",
+  "entityId": "evt0026",
+  "title": "Xây thành Tây Đô (1397)",
+  "status": "draft",
+  "sections": [
+    {
+      "id": "sec001",
+      "heading": "Một kinh thành được xây năm 1397",
+      "body": "Theo UNESCO, thành nhà Hồ được xây dựng năm 1397 tại Thanh Hóa. Địa điểm gắn với việc hình thành Tây Đô trong giai đoạn cuối nhà Trần và đầu nhà Hồ.\n\nCần phân biệt năm xây thành với năm 1400, khi Hồ Quý Ly lập nhà Hồ. Tên gọi di sản ngày nay không có nghĩa công trình chỉ được xây sau thời điểm đổi triều."
+    },
+    {
+      "id": "sec002",
+      "heading": "Thành nội và cảnh quan",
+      "body": "UNESCO mô tả thành nội sử dụng những khối đá vôi lớn, trong một cảnh quan giữa sông Mã và sông Bưởi. Hồ sơ xem mối quan hệ giữa địa thế, cách tổ chức không gian và kiến trúc là một phần giá trị của quần thể.\n\nBên cạnh thành nội, di sản còn gồm La Thành và đàn Nam Giao. Nhìn cả quần thể giúp đặt những cổng đá còn thấy vào không gian rộng hơn."
+    },
+    {
+      "id": "sec003",
+      "heading": "Di tích và bằng chứng",
+      "body": "Theo hồ sơ UNESCO, nơi đây giữ vai trò kinh đô từ năm 1398 đến 1407. Những dấu tích trên mặt đất cùng tư liệu khảo cổ cho phép tiếp tục tìm hiểu cách khu vực này được xây dựng và sử dụng.\n\nThành nhà Hồ được ghi danh Di sản thế giới năm 2011. Thông tin về từng hạng mục và niên đại cần được đọc riêng; không nên mặc định mọi dấu tích đều ra đời trong một năm."
+    }
+  ],
+  "sourceIds": [
+    "src0017"
+  ],
+  "editorialNotes": "Bản thảo theo nguồn dẫn; chờ biên tập và kiểm chứng trước khi công bố."
+}
